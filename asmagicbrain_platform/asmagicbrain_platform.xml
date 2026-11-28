@@ -1,0 +1,3 @@
+<mujoco model="asMagicBrain Platform">
+  <include file="platform.xml"/>
+</mujoco>
