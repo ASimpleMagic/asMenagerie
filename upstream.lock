@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/google-deepmind/mujoco_menagerie.git",
+  "tag": "v2026.11.4",
+  "commit": "79a68d43c43bf2a2b281495be4c0fe7759506db2",
+  "mujoco": "4.0.1",
+  "research_source": {
+    "repository": "https://github.com/ASimpleMagic/mujoco_menagerie",
+    "commit": "6ed00358a17d5eb9b01391eb4da8ad225e5f770e"
+  }
+}

@@ -1,0 +1,47 @@
+# asMenagerie
+
+Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMagic Studio.
+
+[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [Full catalog](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) · [Catalog preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.1)
+
+## Research models
+
+| Model | Configuration | MuJoCo Live | Studio | Docs |
+| --- | --- | --- | --- | --- |
+| [asRoBallet](asroballet/) | [Floating ball](asroballet/scene.xml) · [Ball-joint variant](asroballet/scene_ball_joint.xml) | [Floating ball](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asroballet/scene.xml) · [Ball joint](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asroballet/scene_ball_joint.xml) | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Guide](https://docs.asimplemagic.com/asmenagerie/asroballet/) |
+| [asOverDog](asoverdog/) | [Bennett](asoverdog/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asoverdog/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Guide](https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-bennett) |
+| asOverDog | [Planar](asoverdog/scene_planar.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asoverdog/scene_planar.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Guide](https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-planar) |
+| asOverDog | [Spherical](asoverdog/scene_spherical.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asoverdog/scene_spherical.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Guide](https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-spherical) |
+| [asMagiClaw](asmagiclaw/) | [End-Effector](asmagiclaw/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagiclaw/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagiclaw/) |
+| asMagiClaw | [Handheld](asmagiclaw/scene_handheld_umi.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagiclaw/scene_handheld_umi.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagiclaw/) |
+| [asMagicBrain Platform](asmagicbrain_platform/) | [Platform](asmagicbrain_platform/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
+| asMagicBrain Platform | [reBot arm](asmagicbrain_platform/scene_rebot.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_rebot.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
+| asMagicBrain Platform | [Standalone LEAP Hand](asmagicbrain_platform/scene_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
+| asMagicBrain Platform | [reBot arm + LEAP Hand](asmagicbrain_platform/scene_rebot_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_rebot_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
+
+Studio opens these links in the main editor and simulator. For asRoBallet and asOverDog, use **Run policy** to start the published controller. The [Studio sample index](studio-samples.json) records the editable project archives and their entry scenes.
+
+## Published research
+
+[asProSoRo](research/asprosoro/) brings together the six original prototypes and the follow-on MetaFinger, MetaBall, and OmniNeck projects. The [research guide](https://docs.asimplemagic.com/asmenagerie/asprosoro/) and [source archive](https://github.com/ASimpleMagic/asMenagerie/releases/tag/asprosoro-sources-2026-11-28) cover the papers, hardware, code, demos, and learning assets. Studio model validation is pending.
+
+## Repository layout
+
+| Location | Contents |
+| --- | --- |
+| [`main`](https://github.com/ASimpleMagic/asMenagerie/tree/main) | ASimpleMagic’s model packages, Studio archives, research material, and the pinned upstream revision. This is where model changes are developed. |
+| [`full-catalog`](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) | The complete [DeepMind Menagerie `v2026.11.4`](https://github.com/google-deepmind/mujoco_menagerie/tree/v2026.11.4) tree and its Git history, plus the ASimpleMagic packages. |
+| [Existing Menagerie fork](https://github.com/ASimpleMagic/mujoco_menagerie) | The GitHub fork for upstream contributions and published links. |
+
+The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.1) pins the combined source tree. Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
+
+## Build the full catalog
+
+Use Git and [uv](https://docs.astral.sh/uv/). Create a fresh checkout of the upstream revision recorded in [`upstream.lock`](upstream.lock), then run the assembler from this repository.
+
+```sh
+git clone --branch v2026.11.4 --single-branch https://github.com/google-deepmind/mujoco_menagerie.git menagerie-full
+uv run --no-project scripts/assemble_full_catalog.py menagerie-full
+```
+
+The assembler adds the ASimpleMagic files, registers their default scenes, and regenerates the combined license. The original upstream model directories and gallery remain available in the resulting checkout.

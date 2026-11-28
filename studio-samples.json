@@ -1,0 +1,52 @@
+{
+  "asroballet": {
+    "archive": "assets/asroballet-studio.zip",
+    "entry": "scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asroballet"
+  },
+  "asoverdog-bennett": {
+    "archive": "assets/asoverdog-studio.zip",
+    "entry": "scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-bennett"
+  },
+  "asoverdog-planar": {
+    "archive": "assets/asoverdog-studio.zip",
+    "entry": "scene_planar.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-planar"
+  },
+  "asoverdog-spherical": {
+    "archive": "assets/asoverdog-studio.zip",
+    "entry": "scene_spherical.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-spherical"
+  },
+  "asmagiclaw": {
+    "archive": "assets/asmagiclaw-studio.zip",
+    "entry": "scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagiclaw"
+  },
+  "asmagiclaw-handheld": {
+    "archive": "assets/asmagiclaw-studio.zip",
+    "entry": "scene_handheld_umi.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagiclaw-handheld"
+  },
+  "asmagicbrain-platform": {
+    "archive": "assets/asmagicbrain-platform-studio.zip",
+    "entry": "scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-platform"
+  },
+  "asmagicbrain-leap": {
+    "archive": "assets/asmagicbrain-platform-studio.zip",
+    "entry": "scene_leap.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-leap"
+  },
+  "asmagicbrain-rebot": {
+    "archive": "assets/asmagicbrain-rebot-studio.zip",
+    "entry": "scene_rebot.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot"
+  },
+  "asmagicbrain-rebot-leap": {
+    "archive": "assets/asmagicbrain-rebot-studio.zip",
+    "entry": "scene_rebot_leap.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot-leap"
+  }
+}
