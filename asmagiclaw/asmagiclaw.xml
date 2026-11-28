@@ -1,0 +1,20 @@
+<mujoco model="asMagiClaw">
+  <compiler angle="radian" eulerseq="XYZ" inertiagrouprange="0 0" autolimits="true" meshdir="assets"/>
+  <include file="common/mechanism.xml"/>
+  <asset>
+    <mesh name="flange" file="flange.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <body name="shell" pos="0 0 0" quat=".5 .5 .5 .5">
+      <body name="flange" pos="1.1222063577801364e-17 5.8913543780757585e-18 0.06970274022901138"
+        euler="-1.5707963267948974 1.5707963267948961 0">
+        <geom name="flange_geom" mesh="flange" material="white" pos="0 0 0" euler="0 0 0" class="asmagiclaw_visual"/>
+        <geom name="flange_col" mesh="flange" pos="0 0 0" euler="0 0 0" mass="0.005" class="asmagiclaw_collision"/>
+        <inertial mass="0.10657533598329236" pos="0.04813715479370641 4.39437672716328e-06 -9.661346072531165e-05"
+          fullinertia="9.681145153406339e-05 8.710535714740967e-05 0.00010813358992097218 5.569982759213343e-09 -2.059417529170329e-07 6.595873051659914e-10"/>
+      </body>
+      <include file="common/phone_mount.xml"/>
+      <include file="common/gripper.xml"/>
+    </body>
+  </worldbody>
+</mujoco>

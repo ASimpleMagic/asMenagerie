@@ -43,6 +43,14 @@ DISPLAY_NAME_OVERRIDE = {
   'ufactory_xarm7/hand': 'xarm7 Gripper',
   'franka_fr3_v2/fr3v2': 'Franka Robotics FR3 v2',
   'robotiq_2f85_v4/2f85': 'Robotiq 2F-85 v4',
+  'asroballet/asRoBallet_floating_ball': 'asRoBallet Floating Ball',
+  'asroballet/asRoBallet': 'asRoBallet Ball Joint',
+  'asoverdog/asoverdog_bennett': 'asOverDog Bennett',
+  'asoverdog/asoverdog_planar': 'asOverDog Planar',
+  'asoverdog/asoverdog_spherical': 'asOverDog Spherical',
+  'asmagiclaw/asmagiclaw': 'asMagiClaw End-Effector',
+  'asmagiclaw/asmagiclaw_handheld': 'asMagiClaw Handheld',
+  'asmagicbrain_platform/platform': 'asMagicBrain Platform',
 }
 
 
@@ -146,6 +154,14 @@ MODEL_MAP = {
   'fanuc_crx5ia/crx5ia': ModelType.ARM,
   'franka_fr3_duo/fr3_duo': ModelType.DUAL_ARM,
   'dyna_taku/taku': ModelType.MOBILE_MANIPULATOR,
+  'asroballet/asRoBallet_floating_ball': ModelType.HUMANOID,
+  'asroballet/asRoBallet': ModelType.HUMANOID,
+  'asoverdog/asoverdog_bennett': ModelType.QUADRUPED,
+  'asoverdog/asoverdog_planar': ModelType.QUADRUPED,
+  'asoverdog/asoverdog_spherical': ModelType.QUADRUPED,
+  'asmagiclaw/asmagiclaw': ModelType.END_EFFECTOR,
+  'asmagiclaw/asmagiclaw_handheld': ModelType.END_EFFECTOR,
+  'asmagicbrain_platform/platform': ModelType.MISC,
 }
 
 
@@ -166,6 +182,14 @@ PREVIEW_OVERRIDES = {
   'ms_human_700/MS-Human-700': 'ms_human_700/scene.xml',
   'rainbow_robotics_rby1/rby1a_1.2': 'rainbow_robotics_rby1/scene_rby1a_1.2.xml',
   'tetheria_aero_hand_open/right_hand': 'tetheria_aero_hand_open/scene_right.xml',
+  'asroballet/asRoBallet_floating_ball': 'asroballet/scene.xml',
+  'asroballet/asRoBallet': 'asroballet/scene_ball_joint.xml',
+  'asoverdog/asoverdog_bennett': 'asoverdog/scene.xml',
+  'asoverdog/asoverdog_planar': 'asoverdog/scene_planar.xml',
+  'asoverdog/asoverdog_spherical': 'asoverdog/scene_spherical.xml',
+  'asmagiclaw/asmagiclaw': 'asmagiclaw/scene.xml',
+  'asmagiclaw/asmagiclaw_handheld': 'asmagiclaw/scene_handheld_umi.xml',
+  'asmagicbrain_platform/platform': 'asmagicbrain_platform/scene.xml',
 }
 
 

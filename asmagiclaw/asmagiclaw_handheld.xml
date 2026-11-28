@@ -1,0 +1,29 @@
+<mujoco model="asMagiClaw Handheld">
+  <compiler angle="radian" eulerseq="XYZ" inertiagrouprange="0 0" autolimits="true" meshdir="assets"/>
+  <include file="common/mechanism.xml"/>
+  <asset>
+    <mesh name="handle" file="handle.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="trigger" file="trigger.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <body name="shell" pos="0 0 0" quat=".5 .5 .5 .5">
+      <body name="handle" pos="1.1222063577801364e-17 5.8913543780757585e-18 0.06970274022901138"
+        euler="-1.5707963267948974 1.5707963267948961 0">
+        <geom name="handle_geom" mesh="handle" material="white" pos="0 0 0" euler="0 0 0" class="asmagiclaw_visual"/>
+        <geom name="handle_col" mesh="handle" pos="0 0 0" euler="0 0 0" class="asmagiclaw_collision"/>
+        <inertial mass="0.1013743826" pos="0.07852329032149456 -3.2129403301853494e-07 -0.027412159974533456"
+          fullinertia="0.0002218851722 0.000385425982 0.0002425710869 4.637965276e-10 8.223256976e-05 1.486780834e-10"/>
+        <body name="trigger" pos="8.881784197001253e-18 -6.96470283726752e-17 -5.662137425562445e-17"
+          euler="-1.1280157226387006e-26 -7.053317678472085e-16 9.992007221577638e-16">
+          <geom name="trigger_geom" mesh="trigger" material="white" pos="0 0 0" euler="0 0 0"
+            class="asmagiclaw_visual"/>
+          <geom name="trigger_col" mesh="trigger" pos="0 0 0" euler="0 0 0" class="asmagiclaw_collision"/>
+          <inertial mass="0.05390523641" pos="0.09392272192349713 -5.809422311719494e-07 -0.02324460484851605"
+            fullinertia="2.215331541e-05 5.456991343e-05 3.603632749e-05 -2.329051021e-09 2.032487931e-05 8.160356199e-10"/>
+        </body>
+      </body>
+      <include file="common/phone_mount.xml"/>
+      <include file="common/gripper.xml"/>
+    </body>
+  </worldbody>
+</mujoco>
