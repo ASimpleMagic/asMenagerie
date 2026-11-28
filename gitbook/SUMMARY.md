@@ -1,4 +1,9 @@
 # Table of contents
 
-* [asMenagerie Reference](README.md)
+* [asMenagerie](README.md)
+* [asRoBallet](asroballet.md)
+* [asOverDog](asoverdog.md)
+* [asMagiClaw](asmagiclaw.md)
+* [asMagicBrain Platform](asmagicbrain-platform.md)
+* [asProSoRo](asprosoro.md)
 * [Model sources](model-sources.md)

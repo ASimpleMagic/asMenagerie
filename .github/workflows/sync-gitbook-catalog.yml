@@ -1,0 +1,67 @@
+name: Update the GitBook catalog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'studio-samples.json'
+      - 'scripts/render_gitbook_catalog.py'
+      - '.github/workflows/sync-gitbook-catalog.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitbook-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: main
+
+      - name: Validate and update the GitBook catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          catalog=gitbook/README.md
+          for attempt in 1 2 3; do
+            if [[ "$attempt" != 1 ]]; then
+              git fetch --no-tags --depth=1 origin main
+              git checkout --detach FETCH_HEAD
+            fi
+
+            revision="$(gh api --method GET "repos/$GITHUB_REPOSITORY/commits" \
+              -f sha="$(git rev-parse HEAD)" -f path=studio-samples.json \
+              -F per_page=1 --jq '.[0].sha')"
+
+            python3 -B scripts/render_studio_catalog.py --check
+            python3 -B scripts/render_gitbook_catalog.py \
+              --manifest studio-samples.json --revision "$revision" --catalog "$catalog"
+
+            git diff --check -- "$catalog"
+            if git diff --quiet -- "$catalog"; then
+              echo "The GitBook catalog is current."
+              exit 0
+            fi
+
+            git add -- "$catalog"
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Update GitBook catalog from asMenagerie $revision"
+
+            # Refuse to overwrite concurrent GitBook edits. Regenerate from the new tip.
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+          done
+          exit 1
