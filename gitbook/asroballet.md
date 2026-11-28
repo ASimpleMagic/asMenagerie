@@ -6,7 +6,7 @@ description: Run the published station-keeping and velocity-tracking policies fo
 
 asRoBallet balances on a single ball driven by three omni-wheels. The Studio project opens the floating-ball scene paused at the `upright` keyframe with both published ONNX policies ready to run.
 
-**asRoBallet · Floating ball** · `scene.xml` · [Open in Studio](https://asimplemagic.com/?sample=asroballet)
+**asRoBallet · Floating-ball balance** · `scene.xml` · [Open in Studio](https://asimplemagic.com/?sample=asroballet)
 
 The preview shows forward velocity tracking with a 0.18 m/s command.
 
