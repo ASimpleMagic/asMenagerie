@@ -1,7 +1,7 @@
 {
   "asroballet": {
     "system": "asRoBallet",
-    "configuration": "Floating ball",
+    "configuration": "Floating-ball balance",
     "group": "Humanoids",
     "package": "asroballet",
     "projectName": "asRoBallet",
