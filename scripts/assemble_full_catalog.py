@@ -18,7 +18,7 @@ MODELS = {
     "asoverdog/asoverdog_spherical": ("QUADRUPED", "asoverdog/scene_spherical.xml"),
     "asmagiclaw/asmagiclaw": ("END_EFFECTOR", "asmagiclaw/scene.xml"),
     "asmagiclaw/asmagiclaw_handheld": ("END_EFFECTOR", "asmagiclaw/scene_handheld_umi.xml"),
-    "asmagicbrain_platform/platform": ("MISC", "asmagicbrain_platform/scene.xml"),
+    "asmagicbrain_platform/scene": ("MISC", "asmagicbrain_platform/scene.xml"),
 }
 
 NAMES = {
@@ -29,7 +29,7 @@ NAMES = {
     "asoverdog/asoverdog_spherical": "asOverDog Spherical",
     "asmagiclaw/asmagiclaw": "asMagiClaw End-Effector",
     "asmagiclaw/asmagiclaw_handheld": "asMagiClaw Handheld",
-    "asmagicbrain_platform/platform": "asMagicBrain Platform",
+    "asmagicbrain_platform/scene": "asMagicBrain Platform",
 }
 
 def git(checkout: Path, *arguments: str) -> str:

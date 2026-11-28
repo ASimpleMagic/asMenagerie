@@ -50,7 +50,7 @@ DISPLAY_NAME_OVERRIDE = {
   'asoverdog/asoverdog_spherical': 'asOverDog Spherical',
   'asmagiclaw/asmagiclaw': 'asMagiClaw End-Effector',
   'asmagiclaw/asmagiclaw_handheld': 'asMagiClaw Handheld',
-  'asmagicbrain_platform/platform': 'asMagicBrain Platform',
+  'asmagicbrain_platform/scene': 'asMagicBrain Platform',
 }
 
 
@@ -161,7 +161,7 @@ MODEL_MAP = {
   'asoverdog/asoverdog_spherical': ModelType.QUADRUPED,
   'asmagiclaw/asmagiclaw': ModelType.END_EFFECTOR,
   'asmagiclaw/asmagiclaw_handheld': ModelType.END_EFFECTOR,
-  'asmagicbrain_platform/platform': ModelType.MISC,
+  'asmagicbrain_platform/scene': ModelType.MISC,
 }
 
 
@@ -189,7 +189,7 @@ PREVIEW_OVERRIDES = {
   'asoverdog/asoverdog_spherical': 'asoverdog/scene_spherical.xml',
   'asmagiclaw/asmagiclaw': 'asmagiclaw/scene.xml',
   'asmagiclaw/asmagiclaw_handheld': 'asmagiclaw/scene_handheld_umi.xml',
-  'asmagicbrain_platform/platform': 'asmagicbrain_platform/scene.xml',
+  'asmagicbrain_platform/scene': 'asmagicbrain_platform/scene.xml',
 }
 
 
