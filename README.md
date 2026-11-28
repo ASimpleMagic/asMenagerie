@@ -6,6 +6,8 @@ Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMag
 
 ## Research models
 
+<!-- BEGIN STUDIO CATALOG -->
+
 | System · Configuration | MJCF | MuJoCo Live | Studio | Docs |
 | --- | --- | --- | --- | --- |
 | [asRoBallet · Floating ball](asroballet/) | [scene.xml](asroballet/scene.xml) · [Ball-joint variant](asroballet/scene_ball_joint.xml) | [Floating ball](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asroballet/scene.xml) · [Ball joint](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asroballet/scene_ball_joint.xml) | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Guide](https://docs.asimplemagic.com/asmenagerie/asroballet/) |
@@ -19,7 +21,9 @@ Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMag
 | asMagicBrain Platform · Standalone LEAP Hand | [scene_leap.xml](asmagicbrain_platform/scene_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | [scene_rebot_leap.xml](asmagicbrain_platform/scene_rebot_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_rebot_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
 
-Studio opens these links in the main editor and simulator. For asRoBallet and asOverDog, use **Run policy** to start the published controller. The [Studio sample index](studio-samples.json) records the editable project archives and their entry scenes.
+<!-- END STUDIO CATALOG -->
+
+Studio opens these links in the main editor and simulator. For asRoBallet and asOverDog, use **Run policy** to start the published controller. The [Studio catalog](studio-samples.json) supplies the names, launch URLs, archives, and entry scenes for Studio, Docs, and this table.
 
 ## Published research
 
@@ -34,6 +38,12 @@ Studio opens these links in the main editor and simulator. For asRoBallet and as
 | [Existing Menagerie fork](https://github.com/ASimpleMagic/mujoco_menagerie) | The GitHub fork for upstream contributions and published links. |
 
 The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.2) pins the combined source tree. Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
+
+## Update the Studio catalog
+
+Add or rename configurations in [`studio-samples.json`](studio-samples.json). Keep existing sample IDs and URLs when renaming a configuration. Pin each Studio ZIP to the commit that contains it, then regenerate the README table with `python3 scripts/render_studio_catalog.py`. The catalog check verifies the table against the manifest.
+
+Set `ASMENAGERIE_CATALOG_REF` to the same catalog commit when building Studio and Docs for a coordinated release. Both builds read the catalog from `main` by default.
 
 ## Build the full catalog
 

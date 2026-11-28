@@ -1,52 +1,134 @@
 {
   "asroballet": {
+    "system": "asRoBallet",
+    "configuration": "Floating ball",
+    "group": "Humanoids",
+    "package": "asroballet",
+    "projectName": "asRoBallet",
     "archive": "assets/asroballet-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
-    "studio": "https://asimplemagic.com/?sample=asroballet"
+    "studio": "https://asimplemagic.com/?sample=asroballet",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asroballet/",
+    "requirePolicy": true,
+    "previewLabel": "Floating ball",
+    "additionalScenes": [
+      {
+        "entry": "scene_ball_joint.xml",
+        "label": "Ball-joint variant",
+        "previewLabel": "Ball joint"
+      }
+    ]
   },
   "asoverdog-bennett": {
+    "system": "asOverDog",
+    "configuration": "Bennett",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog Bennett",
     "archive": "assets/asoverdog-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
-    "studio": "https://asimplemagic.com/?sample=asoverdog-bennett"
+    "studio": "https://asimplemagic.com/?sample=asoverdog-bennett",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-bennett",
+    "requirePolicy": true
   },
   "asoverdog-planar": {
+    "system": "asOverDog",
+    "configuration": "Planar",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog Planar",
     "archive": "assets/asoverdog-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_planar.xml",
-    "studio": "https://asimplemagic.com/?sample=asoverdog-planar"
+    "studio": "https://asimplemagic.com/?sample=asoverdog-planar",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-planar",
+    "requirePolicy": true
   },
   "asoverdog-spherical": {
+    "system": "asOverDog",
+    "configuration": "Spherical",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog Spherical",
     "archive": "assets/asoverdog-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_spherical.xml",
-    "studio": "https://asimplemagic.com/?sample=asoverdog-spherical"
+    "studio": "https://asimplemagic.com/?sample=asoverdog-spherical",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-spherical",
+    "requirePolicy": true
   },
   "asmagiclaw": {
+    "system": "asMagiClaw",
+    "configuration": "End-effector",
+    "group": "End-effectors",
+    "package": "asmagiclaw",
+    "projectName": "asMagiClaw",
     "archive": "assets/asmagiclaw-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagiclaw"
+    "studio": "https://asimplemagic.com/?sample=asmagiclaw",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/"
   },
   "asmagiclaw-handheld": {
+    "system": "asMagiClaw",
+    "configuration": "Handheld",
+    "group": "End-effectors",
+    "package": "asmagiclaw",
+    "projectName": "asMagiClaw Handheld",
     "archive": "assets/asmagiclaw-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_handheld_umi.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagiclaw-handheld"
+    "studio": "https://asimplemagic.com/?sample=asmagiclaw-handheld",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/"
   },
   "asmagicbrain-platform": {
+    "system": "asMagicBrain Platform",
+    "configuration": "Platform only",
+    "group": "Workbenches",
+    "package": "asmagicbrain_platform",
+    "projectName": "asMagicBrain Platform",
     "archive": "assets/asmagicbrain-platform-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagicbrain-platform"
-  },
-  "asmagicbrain-leap": {
-    "archive": "assets/asmagicbrain-platform-studio.zip",
-    "entry": "scene_leap.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagicbrain-leap"
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-platform",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
   },
   "asmagicbrain-rebot": {
+    "system": "asMagicBrain Platform",
+    "configuration": "reBot arm",
+    "group": "Workbenches",
+    "package": "asmagicbrain_platform",
+    "projectName": "asMagicBrain Platform with reBot Arm",
     "archive": "assets/asmagicbrain-rebot-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_rebot.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot"
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
+  },
+  "asmagicbrain-leap": {
+    "system": "asMagicBrain Platform",
+    "configuration": "Standalone LEAP Hand",
+    "group": "Workbenches",
+    "package": "asmagicbrain_platform",
+    "projectName": "asMagicBrain Platform with standalone LEAP Hand",
+    "archive": "assets/asmagicbrain-platform-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
+    "entry": "scene_leap.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-leap",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
   },
   "asmagicbrain-rebot-leap": {
+    "system": "asMagicBrain Platform",
+    "configuration": "reBot arm with wrist-mounted LEAP Hand",
+    "group": "Workbenches",
+    "package": "asmagicbrain_platform",
+    "projectName": "asMagicBrain Platform with wrist-mounted LEAP Hand",
     "archive": "assets/asmagicbrain-rebot-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_rebot_leap.xml",
-    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot-leap"
+    "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot-leap",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
   }
 }

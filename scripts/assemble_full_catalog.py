@@ -8,6 +8,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from render_studio_catalog import read_catalog, render_readme
+
 ROOT = Path(__file__).resolve().parents[1]
 
 MODELS = {
@@ -88,7 +90,7 @@ def assemble(checkout: Path) -> None:
     })
     readme = checkout / "README.md"
     upstream_readme = readme.read_text(encoding="utf-8")
-    research_readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    research_readme = render_readme((ROOT / "README.md").read_text(encoding="utf-8"), read_catalog())
     research = research_readme.split("## Research models", 1)[1].split("## Repository layout", 1)[0]
 
     for path in directories:
