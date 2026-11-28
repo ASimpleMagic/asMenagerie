@@ -2,7 +2,7 @@
 
 Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMagic Studio.
 
-[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [Full catalog](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) · [Catalog preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.1)
+[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [Full catalog](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) · [Catalog preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.2)
 
 ## Research models
 
@@ -33,7 +33,7 @@ Studio opens these links in the main editor and simulator. For asRoBallet and as
 | [`full-catalog`](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) | The complete [DeepMind Menagerie `v2026.11.4`](https://github.com/google-deepmind/mujoco_menagerie/tree/v2026.11.4) tree and its Git history, plus the ASimpleMagic packages. |
 | [Existing Menagerie fork](https://github.com/ASimpleMagic/mujoco_menagerie) | The GitHub fork for upstream contributions and published links. |
 
-The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.1) pins the combined source tree. Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
+The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.2) pins the combined source tree. Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
 
 ## Build the full catalog
 
