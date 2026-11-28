@@ -41,9 +41,22 @@ The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v
 
 ## Update the Studio catalog
 
-Add or rename configurations in [`studio-samples.json`](studio-samples.json). Keep existing sample IDs and URLs when renaming a configuration. Pin each Studio ZIP to the commit that contains it, then regenerate the README table with `python3 scripts/render_studio_catalog.py`. The catalog check verifies the table against the manifest.
+Add or rename configurations in [`studio-samples.json`](studio-samples.json). Keep existing sample IDs and URLs when renaming a configuration. Pin each Studio ZIP to the commit that contains it.
 
-Set `ASMENAGERIE_CATALOG_REF` to the same catalog commit when building Studio and Docs for a coordinated release. Both builds read the catalog from `main` by default.
+On the computer with the Studio and Docs checkouts, prepare both builds with one command.
+
+```sh
+python3 scripts/prepare_catalog_release.py \
+  --studio-source ../ASimpleMagic-Studio-Web \
+  --docs-source ../Docs \
+  --output ../asmenagerie-release
+```
+
+Use Node.js 22 or newer and install the Docs dependencies with `pnpm install --frozen-lockfile`. Supply the controller-enabled MuJoCo JS/WASM folder with `--controller-runtime` if the Studio checkout has no `editor/.cache/mujoco-controller-4.0.1` copy. The runner uses the normal Studio build and accepts `--node` and vendor archive overrides.
+
+The command regenerates the README, commits the catalog and table together locally, and builds both sites from that catalog commit. It compares the previous public URLs, checks the rendered Docs and README, and opens each launch through Studio's actual loader with the pinned ZIP. Successful runs produce the hosting bundles and `verified-release.json`. Use the staged Studio release URL in the built-in browser to check the simulator before promoting the Studio homepage and publishing Docs.
+
+GitHub checks the generated table and protects existing Studio URLs on pushes and pull requests. Run `python3 scripts/render_studio_catalog.py` to regenerate just the README.
 
 ## Build the full catalog
 

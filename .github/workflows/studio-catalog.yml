@@ -15,4 +15,24 @@ jobs:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
           persist-credentials: false
-      - run: python3 scripts/render_studio_catalog.py --check
+      - name: Validate the manifest and generated README
+        run: python3 -B scripts/render_studio_catalog.py --check
+      - name: Preserve existing Open in Studio URLs
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        if: env.BASE_SHA != '' && env.BASE_SHA != '0000000000000000000000000000000000000000'
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git show "$BASE_SHA:studio-samples.json" > "$RUNNER_TEMP/studio-catalog-baseline.json"
+          PYTHONPATH=scripts python3 -B - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          from check_studio_release import ensure_existing_links
+
+          baseline = json.loads((Path(os.environ["RUNNER_TEMP"]) / "studio-catalog-baseline.json").read_text())
+          catalog = json.loads(Path("studio-samples.json").read_text())
+          ensure_existing_links(catalog, baseline)
+          print(f"Preserved {len(baseline)} existing Open in Studio URLs.")
+          PY
