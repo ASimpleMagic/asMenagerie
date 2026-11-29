@@ -1,0 +1,62 @@
+{
+  "cylinder": {
+    "name": "ProSoRo Cylinder",
+    "repository": "ancorasir/ProSoRo",
+    "revision": "960be98c7bdf1377908af3c5463296626bb10781",
+    "path": "templates/cylinder/template.inp",
+    "sha256": "a5b204ca5298e1cd2b8d08c214cc3ed707fb618b8e9466527bb638ed5d49e712",
+    "license": "LICENSE-ProSoRo",
+    "fixed": "Set-bottom_surface",
+    "driven": "Set-top_surface"
+  },
+  "metafinger": {
+    "name": "MetaFinger",
+    "repository": "prosoro-family/metafinger",
+    "revision": "83cfd942a36b5a090eb677276d5f1c89c5eb941d",
+    "path": "templates/metafinger/metafinger.inp",
+    "sha256": "498ba2413aa8aa6033448d9adfba4960c2ab6822370aff9c5c6eddc917afcc1c",
+    "license": "LICENSE-metafinger",
+    "fixed": "Set-bottom",
+    "driven": "Set-bound"
+  },
+  "metafinger-surf": {
+    "name": "MetaFinger Surf",
+    "repository": "prosoro-family/metafinger",
+    "revision": "83cfd942a36b5a090eb677276d5f1c89c5eb941d",
+    "path": "templates/metafinger_surf/metafinger_surf.inp",
+    "sha256": "7e534352d2e88e977ff30b05912ce673df426820a0fd6cf377cc03d2c5a6390d",
+    "license": "LICENSE-metafinger",
+    "fixed": "Set-bottom",
+    "driven": "Set-bound"
+  },
+  "metaball": {
+    "name": "MetaBall",
+    "repository": "prosoro-family/metaball",
+    "revision": "95f1ca21f7e61986e2f3f9c5f88dead8de735b87",
+    "path": "templates/metaball/metaball.inp",
+    "sha256": "0ad1e0281b650fc57f4b33f92059f7c009dae5fc709ea7d991b0a0407c557055",
+    "license": "LICENSE-metaball",
+    "fixed": "Set-bottom",
+    "driven": "Set-bound"
+  },
+  "metaball-coarsened": {
+    "name": "MetaBall coarsened mesh",
+    "repository": "prosoro-family/metaball",
+    "revision": "95f1ca21f7e61986e2f3f9c5f88dead8de735b87",
+    "path": "templates/metaball_coarsened/metaball.inp",
+    "sha256": "e3f58a1f5ddd4e3155a7396de77a767e647ab0740d33fc408a77a650d0696ae9",
+    "license": "LICENSE-metaball",
+    "fixed": "Set-bottom",
+    "driven": "Set-bound"
+  },
+  "omnineck": {
+    "name": "OmniNeck",
+    "repository": "prosoro-family/omnineck",
+    "revision": "543279b6348259f0458dc68d851c3d81e033e961",
+    "path": "templates/omnineck/omnineck.inp",
+    "sha256": "a63e24f5369c411a47903f31c0fd7f56934a4ca89234a32dd7874f84beb8a58d",
+    "license": "LICENSE-omnineck",
+    "fixed": "Set-bottom",
+    "driven": "Set-bound"
+  }
+}

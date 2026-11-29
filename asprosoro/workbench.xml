@@ -1,0 +1,16 @@
+<mujocoinclude>
+  <asset>
+    <texture name="background" type="skybox" builtin="gradient"
+             rgb1=".34 .43 .51" rgb2=".18 .23 .29" width="128" height="256"/>
+    <texture name="floor_grid" type="2d" builtin="checker" width="128" height="128"
+             rgb1=".34 .37 .41" rgb2=".46 .49 .53"/>
+    <material name="floor" texture="floor_grid" texrepeat="20 20" texuniform="false"
+              reflectance="0" specular=".1"/>
+  </asset>
+  <worldbody>
+    <light name="workbench_light" directional="true" pos="0 0 1" dir="-.2 .2 -1"
+           ambient=".25 .25 .25" diffuse=".8 .8 .8"/>
+    <geom name="floor" type="plane" size=".7 .7 .01" material="floor"
+          contype="0" conaffinity="0"/>
+  </worldbody>
+</mujocoinclude>
