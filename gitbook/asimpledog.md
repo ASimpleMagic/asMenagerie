@@ -17,17 +17,20 @@ Select a card to open its guide.
     <tr>
       <th></th>
       <th></th>
+      <th></th>
       <th data-hidden data-card-target data-type="content-ref"></th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><h3>Side-mounted</h3></td>
+      <td><figure><img src="assets/showcase/asimpledog-side-mounted.webp" alt="Camera orbit around the side-mounted ASimpleDog assembly in its C0 stance"/></figure></td>
       <td>Hip flexion, then hip abduction. <a href="https://asimplemagic.com/?sample=asimpledog-side-mounted">Open in Studio</a></td>
       <td><a href="asimpledog/side-mounted.md">Side-mounted guide</a></td>
     </tr>
     <tr>
       <td><h3>Front-mounted</h3></td>
+      <td><figure><img src="assets/showcase/asimpledog-front-mounted.webp" alt="Camera orbit around the front-mounted ASimpleDog assembly in its C0 stance"/></figure></td>
       <td>Hip abduction, then hip flexion. <a href="https://asimplemagic.com/?sample=asimpledog-front-mounted">Open in Studio</a></td>
       <td><a href="asimpledog/front-mounted.md">Front-mounted guide</a></td>
     </tr>

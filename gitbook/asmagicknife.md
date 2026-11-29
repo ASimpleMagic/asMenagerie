@@ -17,17 +17,20 @@ Select a card to open its guide.
     <tr>
       <th></th>
       <th></th>
+      <th></th>
       <th data-hidden data-card-target data-type="content-ref"></th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><h3>Handheld</h3></td>
+      <td><figure><img src="assets/showcase/asmagicknife-handheld.webp" alt="Camera orbit around the grip, guide frame, and marker on the handheld asMagicKnife assembly"/></figure></td>
       <td>The grip, guide frame, and marker arrangement of the handheld assembly. <a href="https://asimplemagic.com/?sample=asmagicknife-handheld">Open in Studio</a></td>
       <td><a href="asmagicknife/handheld.md">Handheld guide</a></td>
     </tr>
     <tr>
       <td><h3>Robot-arm mounted</h3></td>
+      <td><figure><img src="assets/showcase/asmagicknife-robot-arm-mounted.webp" alt="Camera orbit around the asMagicKnife tool mounted on the simplified reBot wrist"/></figure></td>
       <td>How the tool sits on the wrist in a simplified reBot mounting arrangement. <a href="https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted">Open in Studio</a></td>
       <td><a href="asmagicknife/robot-arm-mounted.md">Robot-arm mounted guide</a></td>
     </tr>

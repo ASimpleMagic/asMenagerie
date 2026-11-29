@@ -28,7 +28,7 @@ Select a card to open its guide.
     </tr>
     <tr>
       <td><h3>Ball-joint variant</h3></td>
-      <td></td>
+      <td><figure><img src="assets/showcase/asroballet-ball-joint.webp" alt="Studio view of asRoBallet above the ball in the ball-joint scene"/></figure></td>
       <td>A spherical joint connects the ball to the base. Inspect the joint and try the manual controls. <code>scene_ball_joint.xml</code> · <a href="https://asimplemagic.com/?sample=asroballet-ball-joint">Open in Studio</a></td>
       <td><a href="asroballet/ball-joint.md">Ball-joint variant guide</a></td>
     </tr>
