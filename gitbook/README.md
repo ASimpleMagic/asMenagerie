@@ -126,10 +126,10 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | Configuration | Supported use | Entry scene | Studio | Guide |
 | --- | --- | --- | --- | --- |
 | asProSoRo · Cylinder | Interactive controls | `scene_cylinder.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder) | [Read guide](asprosoro/cylinder.md) |
-| asProSoRo · Octagonal prism (reconstruction) | Interactive controls | `scene_octagonal_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism) | [Read guide](asprosoro/octagonal-prism.md) |
-| asProSoRo · Quadrangular prism (reconstruction) | Interactive controls | `scene_quadrangular_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism) | [Read guide](asprosoro/quadrangular-prism.md) |
-| asProSoRo · Origami (reconstruction) | Interactive controls | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](asprosoro/origami.md) |
-| asProSoRo · Dome (reconstruction) | Interactive controls | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](asprosoro/dome.md) |
+| asProSoRo · Octagonal prism | Interactive controls | `scene_octagonal_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism) | [Read guide](asprosoro/octagonal-prism.md) |
+| asProSoRo · Quadrangular prism | Interactive controls | `scene_quadrangular_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism) | [Read guide](asprosoro/quadrangular-prism.md) |
+| asProSoRo · Origami | Interactive controls | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](asprosoro/origami.md) |
+| asProSoRo · Dome | Interactive controls | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](asprosoro/dome.md) |
 | asProSoRo · Omni-neck (original hardware) | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](asprosoro/omnineck-original-hardware.md) |
 | asProSoRo · MetaFinger | Interactive controls | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](asprosoro/metafinger.md) |
 | asProSoRo · MetaFinger Surf | Interactive controls | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](asprosoro/metafinger-surf.md) |
@@ -180,7 +180,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at 23a5d16](https://github.com/ASimpleMagic/asMenagerie/blob/23a5d16954f76413fad9f9353795502f71f88f87/studio-samples.json)
+[View studio-samples.json at fceed53](https://github.com/ASimpleMagic/asMenagerie/blob/fceed533881979a2a63f54b11de305a6c78911ac/studio-samples.json)
 
 ## Run the research models
 
