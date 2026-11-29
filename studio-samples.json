@@ -59,6 +59,32 @@
     "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-spherical",
     "requirePolicy": true
   },
+  "asimpledog-side-mounted": {
+    "system": "ASimpleDog Series",
+    "configuration": "Side-mounted",
+    "group": "Quadrupeds",
+    "package": "asimpledog",
+    "projectName": "ASimpleDog Series · Side-mounted",
+    "archive": "assets/asimpledog-studio.zip",
+    "archiveRevision": "1dde9c67a221f4f03c96e4f0a3e3e606ad2786da",
+    "entry": "scene_s_c0.xml",
+    "studio": "https://asimplemagic.com/?sample=asimpledog-side-mounted",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asimpledog/side-mounted",
+    "previewLabel": "Visual preview"
+  },
+  "asimpledog-front-mounted": {
+    "system": "ASimpleDog Series",
+    "configuration": "Front-mounted",
+    "group": "Quadrupeds",
+    "package": "asimpledog",
+    "projectName": "ASimpleDog Series · Front-mounted",
+    "archive": "assets/asimpledog-studio.zip",
+    "archiveRevision": "1dde9c67a221f4f03c96e4f0a3e3e606ad2786da",
+    "entry": "scene_f_c0.xml",
+    "studio": "https://asimplemagic.com/?sample=asimpledog-front-mounted",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asimpledog/front-mounted",
+    "previewLabel": "Visual preview"
+  },
   "asmagiclaw": {
     "system": "asMagiClaw",
     "configuration": "End-effector",
