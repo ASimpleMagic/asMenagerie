@@ -4,7 +4,16 @@ description: Browse published research systems, MuJoCo scenes, and workspaces fr
 
 # asMenagerie
 
-Find a robot or workbench configuration and open it in the Studio editor and simulator.
+Browse robot families in order of modeling scope, from controlling a single tool to assembling a complete workbench. Each family page compares its configurations and links to Studio examples.
+
+## Robot families
+
+| Family | Start with | What the examples add |
+| --- | --- | --- |
+| [asMagiClaw](asmagiclaw.md) | [End-effector](asmagiclaw/end-effector.md) | Control the jaws, then move the handheld tool and its camera together. |
+| [asRoBallet](asroballet.md) | [Floating-ball balance](asroballet/floating-ball.md) | Run a balance policy, command a velocity, and compare two ball models. |
+| [asOverDog](asoverdog.md) | [Bennett](asoverdog/bennett.md) | Compare three closed-chain leg designs using the same gait command. |
+| [asMagicBrain Platform](asmagicbrain-platform.md) | [Platform only](asmagicbrain-platform/platform-only.md) | Inspect the mounting frames, exercise the arm and hand separately, then use both on the same bench. |
 
 ## Published research systems
 
