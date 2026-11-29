@@ -8,6 +8,8 @@ OmniNeck is a compliant joint developed for motion about multiple axes. This sce
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck)
 
+<figure><img src="../assets/asprosoro-omnineck.gif" alt="The follow-on OmniNeck joint bends sideways as its upper anchor shifts above the fixed lower mount."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_omnineck.xml`. Start the simulator with **Run**.

@@ -8,6 +8,8 @@ MetaFinger Surf is the second released finger template. It supplies its own mesh
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf)
 
+<figure><img src="../assets/asprosoro-metafinger-surf.gif" alt="The surface of MetaFinger Surf flexes along the finger’s length as its internal anchor shifts sideways."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_metafinger_surf.xml`. Start the simulator with **Run**.

@@ -8,6 +8,8 @@ The Origami prototype explores how folds change a soft body’s response to moti
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami)
 
+<figure><img src="../assets/asprosoro-origami.gif" alt="Two bands of triangular folds flex as the upper circular mount shifts above the fixed lower mount."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_origami.xml` and select **Run**.

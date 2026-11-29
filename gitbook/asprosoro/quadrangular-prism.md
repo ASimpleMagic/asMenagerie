@@ -8,6 +8,8 @@ This scene approximates the original study’s four-sided silicone prism as a so
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism)
 
+<figure><img src="../assets/asprosoro-quadrangular-prism.gif" alt="The square prism’s broad faces and vertical edges bend as its top moves sideways over a fixed base."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_quadrangular_prism.xml` and select **Run**.

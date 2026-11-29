@@ -8,6 +8,8 @@ The follow-on MetaBall release includes this coarsened template with 1,149 nodes
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened)
 
+<figure><img src="../assets/asprosoro-metaball-coarsened.gif" alt="The lower-resolution MetaBall bends from side to side as its anchor moves over a fixed base."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_metaball_coarsened.xml`. Start the simulator with **Run**.

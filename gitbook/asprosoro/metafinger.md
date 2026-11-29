@@ -8,6 +8,8 @@ MetaFinger is a soft tactile finger. This example holds its mounting surface fix
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger)
 
+<figure><img src="../assets/asprosoro-metafinger.gif" alt="The long MetaFinger body bends sideways as its internal anchor moves and its mounting surface stays fixed."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_metafinger.xml`. Start the simulator with **Run**.

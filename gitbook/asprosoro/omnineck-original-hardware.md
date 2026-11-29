@@ -8,6 +8,8 @@ This scene uses the archived `metastructure.STL` for the original Omni-neck soft
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware)
 
+<figure><img src="../assets/asprosoro-omnineck-original-hardware.gif" alt="The original Omni-neck’s curved ribs bend around the central opening as the upper mount shifts above the fixed base."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_omnineck_original_hardware.xml` and select **Run**.

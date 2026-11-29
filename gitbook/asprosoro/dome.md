@@ -8,6 +8,8 @@ Dome modules served as fingertips in the study’s soft-rigid arm experiment. Th
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome)
 
+<figure><img src="../assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_dome.xml` and select **Run**.

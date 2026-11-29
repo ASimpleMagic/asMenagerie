@@ -8,6 +8,8 @@ MetaBall is a soft end-of-robot module. This example uses its full mesh of 1,360
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball)
 
+<figure><img src="../assets/asprosoro-metaball.gif" alt="The rounded MetaBall deforms around its sides as the anchor moves and the base stays fixed."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_metaball.xml`. Start the simulator with **Run**.

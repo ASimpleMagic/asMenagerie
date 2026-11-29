@@ -8,6 +8,8 @@ This scene approximates the original study’s eight-sided silicone prism. Its r
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism)
 
+<figure><img src="../assets/asprosoro-octagonal-prism.gif" alt="The eight-sided prism’s flat faces bend as its upper mount shifts sideways above a fixed lower mount."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_octagonal_prism.xml` and select **Run**.

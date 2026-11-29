@@ -8,6 +8,8 @@ The Cylinder is the starting point for the family. Studio fixes the bottom surfa
 
 [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder)
 
+<figure><img src="../assets/asprosoro-cylinder.gif" alt="The soft cylinder bends side to side as its top slides above the fixed base."/></figure>
+
 ## Try it in Studio
 
 1. Confirm that **Entry model** is `scene_cylinder.xml`. Start the simulator with **Run**.
