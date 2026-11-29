@@ -22,7 +22,7 @@ Xudong Han, Ning Guo, Ronghan Xu, Fang Wan, and Chaoyang Song introduced the fam
 | Octagonal prism | Prototype photographs, simulation data, and an MVAE checkpoint. | [Octagonal prism](octagonal-prism.md) |
 | Quadrangular prism | Prototype photographs, simulation data, and an MVAE checkpoint. | [Quadrangular prism](quadrangular-prism.md) |
 | Origami | Prototype photographs, simulation data, and an MVAE checkpoint. | [Origami](origami.md) |
-| Omni-neck | Printed assembly STL files, simulation data, and an MVAE checkpoint. | [Omni-neck (original hardware)](omnineck-original-hardware.md) |
+| Omni-neck | Printed assembly STL files, simulation data, and an MVAE checkpoint. | [Original Omni-neck](omnineck-original-hardware.md) |
 | Dome | Prototype photographs, simulation data, and an MVAE checkpoint. | [Dome](dome.md) |
 
 The four reconstructions use estimated geometry and new finite-element meshes. The original Omni-neck scene uses the published hardware STL and a new finite-element mesh. The [follow-on OmniNeck scene](omnineck.md) uses its separately published Abaqus template.

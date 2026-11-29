@@ -6,7 +6,7 @@
   * [Octagonal prism](asprosoro/octagonal-prism.md)
   * [Quadrangular prism](asprosoro/quadrangular-prism.md)
   * [Origami](asprosoro/origami.md)
-  * [Omni-neck (original hardware)](asprosoro/omnineck-original-hardware.md)
+  * [Original Omni-neck](asprosoro/omnineck-original-hardware.md)
   * [Dome](asprosoro/dome.md)
   * [MetaFinger](asprosoro/metafinger.md)
   * [MetaFinger Surf](asprosoro/metafinger-surf.md)

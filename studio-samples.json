@@ -313,10 +313,10 @@
   },
   "asprosoro-omnineck-original-hardware": {
     "system": "asProSoRo",
-    "configuration": "Omni-neck (original hardware)",
+    "configuration": "Original Omni-neck",
     "group": "Soft robots",
     "package": "asprosoro",
-    "projectName": "asProSoRo Omni-neck (original hardware)",
+    "projectName": "asProSoRo Original Omni-neck",
     "archive": "assets/asprosoro-omnineck-original-hardware-studio.zip",
     "archiveRevision": "83a9b0be0f01a621d6de1aed06d8217751df24c3",
     "entry": "scene_omnineck_original_hardware.xml",

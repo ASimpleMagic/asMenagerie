@@ -2,7 +2,7 @@
 description: Bend the original Omni-neck soft body in a scene derived from the published hardware STL.
 ---
 
-# Omni-neck (original hardware)
+# Original Omni-neck
 
 This scene uses the archived `metastructure.STL` for the original Omni-neck soft body. A new tetrahedral mesh preserves the openings in the hardware geometry. The reconstruction simplifies the bonded attachments to fixed and moving bands at the ends. The [follow-on OmniNeck](omnineck.md) uses its own published Abaqus template. [Original Omni-neck CAD](https://drive.google.com/drive/folders/1RevC7MZpQZ_LJiHtaRHkNJbVw2S0oEpt) · [Source archive](https://github.com/ASimpleMagic/asMenagerie/releases/tag/asprosoro-sources-2026-11-28)
 
