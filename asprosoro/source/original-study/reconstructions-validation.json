@@ -1,0 +1,150 @@
+{
+  "mujoco_version": "4.0.1",
+  "tetgen_switches": "pq1.7/7a40Q",
+  "models": [
+    {
+      "surface_path": "source/original-study/prisms/octagonal_prism.stl",
+      "surface_sha256": "a10350621a89a2bd24237075da66f593662c748ede93d4608291de6488425561",
+      "extent_mm": [
+        36.95518112182617,
+        36.95518112182617,
+        40.0
+      ],
+      "surface_volume_mm3": 45254.8338198672,
+      "tetrahedral_volume_mm3": 45254.8338198672,
+      "source_surface_triangles": 1024,
+      "meshed_surface_triangles": 1024,
+      "vertices": 858,
+      "tetrahedra": 3371,
+      "fixed_vertices": 128,
+      "driven_vertices": 130,
+      "configuration": "Octagonal prism",
+      "entry": "scene_octagonal_prism.xml",
+      "young_pa": 171100.0,
+      "poisson_ratio": 0.475,
+      "study_c10_mpa": 0.029,
+      "actuator_kp": 200000.0,
+      "anchor_endpoints_mm": [
+        1.9873876902793512,
+        -1.9873847616425286,
+        -5.9847959921199845e-12
+      ],
+      "peak_free_vertex_displacement_mm": [
+        1.954300411756021,
+        1.9528884760475582
+      ],
+      "minimum_tetrahedron_volume_ratio": 0.9828923585459319,
+      "maximum_residual_displacement_mm": 6.672920985570821e-09,
+      "zero_warnings": true,
+      "bitwise_repeatable_endpoints": true
+    },
+    {
+      "surface_path": "source/original-study/prisms/quadrangular_prism.stl",
+      "surface_sha256": "8ee8f1e8d62aef58df463c762be19c673a251f37f1c88030f881047f8393e0fc",
+      "extent_mm": [
+        28.284271240234375,
+        28.284271240234375,
+        40.0
+      ],
+      "surface_volume_mm3": 31999.999983645976,
+      "tetrahedral_volume_mm3": 31999.999983645976,
+      "source_surface_triangles": 896,
+      "meshed_surface_triangles": 896,
+      "vertices": 675,
+      "tetrahedra": 2501,
+      "fixed_vertices": 104,
+      "driven_vertices": 106,
+      "configuration": "Quadrangular prism",
+      "entry": "scene_quadrangular_prism.xml",
+      "young_pa": 171100.0,
+      "poisson_ratio": 0.475,
+      "study_c10_mpa": 0.029,
+      "actuator_kp": 200000.0,
+      "anchor_endpoints_mm": [
+        1.9916898544129498,
+        -1.9916823054438748,
+        4.193720024026071e-09
+      ],
+      "peak_free_vertex_displacement_mm": [
+        1.9652658782957912,
+        1.9655442053081604
+      ],
+      "minimum_tetrahedron_volume_ratio": 0.9808002882797837,
+      "maximum_residual_displacement_mm": 7.840013542723486e-08,
+      "zero_warnings": true,
+      "bitwise_repeatable_endpoints": true
+    },
+    {
+      "surface_path": "source/original-study/origami/origami.stl",
+      "surface_sha256": "402833da3eeae8fc0f90f564a56532937d340486dd560b0adb87e7ebcd281e91",
+      "extent_mm": [
+        72.0,
+        72.0,
+        40.0
+      ],
+      "surface_volume_mm3": 51496.203455187795,
+      "tetrahedral_volume_mm3": 51496.20345518781,
+      "source_surface_triangles": 544,
+      "meshed_surface_triangles": 544,
+      "vertices": 2245,
+      "tetrahedra": 8041,
+      "fixed_vertices": 260,
+      "driven_vertices": 237,
+      "configuration": "Origami",
+      "entry": "scene_origami.xml",
+      "young_pa": 2873300.0,
+      "poisson_ratio": 0.475,
+      "study_c10_mpa": 0.487,
+      "actuator_kp": 500000.0,
+      "anchor_endpoints_mm": [
+        1.931225714607257,
+        -1.9312822759496724,
+        -2.0816681711721685e-14
+      ],
+      "peak_free_vertex_displacement_mm": [
+        1.9241560569659737,
+        1.922864983898262
+      ],
+      "minimum_tetrahedron_volume_ratio": 0.9756124877132444,
+      "maximum_residual_displacement_mm": 8.305389186118887e-09,
+      "zero_warnings": true,
+      "bitwise_repeatable_endpoints": true
+    },
+    {
+      "surface_path": "source/original-study/dome/dome.stl",
+      "surface_sha256": "3b825b50d66b8c364db8269cca9e0638f503dd4ee91b6bdc8b6966fdb1ebb50e",
+      "extent_mm": [
+        71.11356353759766,
+        71.11356353759766,
+        40.0
+      ],
+      "surface_volume_mm3": 20195.867216953437,
+      "tetrahedral_volume_mm3": 20234.659629571615,
+      "source_surface_triangles": 4288,
+      "meshed_surface_triangles": 1200,
+      "vertices": 1030,
+      "tetrahedra": 2757,
+      "fixed_vertices": 80,
+      "driven_vertices": 16,
+      "configuration": "Dome",
+      "entry": "scene_dome.xml",
+      "young_pa": 2873300.0,
+      "poisson_ratio": 0.475,
+      "study_c10_mpa": 0.487,
+      "actuator_kp": 500000.0,
+      "anchor_endpoints_mm": [
+        1.9842875864103624,
+        -1.9843228783752347,
+        3.7432383581670337e-10
+      ],
+      "peak_free_vertex_displacement_mm": [
+        1.9812391908022386,
+        1.9814340451924786
+      ],
+      "minimum_tetrahedron_volume_ratio": 0.9864941240068605,
+      "maximum_residual_displacement_mm": 8.203724617599838e-09,
+      "zero_warnings": true,
+      "bitwise_repeatable_endpoints": true
+    }
+  ]
+}

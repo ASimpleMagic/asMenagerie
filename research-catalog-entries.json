@@ -1,33 +1,5 @@
 [
   {
-    "system": "asProSoRo",
-    "configuration": "Octagonal prism",
-    "category": "Soft robots",
-    "availability": "Research materials",
-    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
-  },
-  {
-    "system": "asProSoRo",
-    "configuration": "Quadrangular prism",
-    "category": "Soft robots",
-    "availability": "Research materials",
-    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
-  },
-  {
-    "system": "asProSoRo",
-    "configuration": "Origami",
-    "category": "Soft robots",
-    "availability": "Research materials",
-    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
-  },
-  {
-    "system": "asProSoRo",
-    "configuration": "Dome",
-    "category": "Soft robots",
-    "availability": "Research materials",
-    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
-  },
-  {
     "system": "asRoBallet",
     "configuration": "Ball-joint variant",
     "category": "Humanoids",
