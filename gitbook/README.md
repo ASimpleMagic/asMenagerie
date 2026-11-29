@@ -1,16 +1,12 @@
 ---
-description: Browse representative robots from the Design & Learning Research Group, from published systems to prototypes under development.
+description: The Design & Learning Research Group’s library of published robots and prototypes under development.
 ---
 
 # asMenagerie
 
-asMenagerie is the Design & Learning Research Group’s library of representative robotic systems. It brings together published research, current prototypes, and the models you can run in ASimpleMagic Studio. [Experience-Generating Physical Systems](https://ancorasir.com/songcy/research/#rm-systems)
+[Find a Studio model](#studio-configurations) · [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
 
-## Robot families
-
-### Published research systems
-
-Follow the progression from soft sensing and manipulation to legged locomotion and ball balancing. Each card opens the family guide.
+## Published research systems
 
 <table data-view="cards" data-card-size="large">
   <thead>
@@ -49,7 +45,7 @@ Follow the progression from soft sensing and manipulation to legged locomotion a
   </tbody>
 </table>
 
-### Under development
+## Under development
 
 These still previews link to the project material and available workbench examples.
 
