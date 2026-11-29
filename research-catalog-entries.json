@@ -1,0 +1,17 @@
+[
+  {
+    "system": "asMagic App",
+    "category": "Software",
+    "availability": "App or tool",
+    "url": "https://apps.apple.com/us/app/asmagic/id6661033548",
+    "action": "App Store"
+  },
+  {
+    "system": "ASimpleMagic Studio",
+    "category": "Software",
+    "availability": "App or tool",
+    "guide": "https://docs.asimplemagic.com/start-here/quick-start",
+    "url": "https://asimplemagic.com/",
+    "action": "Open Studio"
+  }
+]

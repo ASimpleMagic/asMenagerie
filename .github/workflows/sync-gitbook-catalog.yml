@@ -6,9 +6,11 @@ on:
     paths:
       - 'studio-samples.json'
       - 'scripts/render_gitbook_catalog.py'
+      - 'scripts/render_searchable_gitbook_catalog.py'
+      - 'research-catalog-entries.json'
       - 'scripts/render_studio_catalog.py'
       - 'scripts/test_render_gitbook_catalog.py'
-      - 'gitbook/README.md'
+      - 'gitbook/catalog.md'
       - 'gitbook/SUMMARY.md'
       - 'gitbook/model-sources.md'
       - '.github/workflows/sync-gitbook-catalog.yml'
@@ -41,7 +43,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          catalog=gitbook/README.md
+          catalog=gitbook/catalog.md
           sources=gitbook/model-sources.md
           for attempt in 1 2 3; do
             if [[ "$attempt" != 1 ]]; then
@@ -54,9 +56,9 @@ jobs:
               -F per_page=1 --jq '.[0].sha')"
 
             python3 -B scripts/render_studio_catalog.py --check
-            args=(--manifest studio-samples.json --revision "$revision" --catalog "$catalog" --sources "$sources")
-            python3 -B scripts/render_gitbook_catalog.py "${args[@]}"
-            python3 -B scripts/render_gitbook_catalog.py "${args[@]}" --check
+            args=(--manifest studio-samples.json --research-entries research-catalog-entries.json --revision "$revision" --catalog "$catalog" --sources "$sources")
+            python3 -B scripts/render_searchable_gitbook_catalog.py "${args[@]}"
+            python3 -B scripts/render_searchable_gitbook_catalog.py "${args[@]}" --check
 
             git add -- "$catalog" "$sources"
             git diff --cached --check -- "$catalog" "$sources"

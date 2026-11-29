@@ -1,6 +1,7 @@
 # Table of contents
 
 * [asMenagerie](README.md)
+* [Research systems catalog](catalog.md)
 * [asProSoRo](asprosoro.md)
   * [Cylinder](asprosoro/cylinder.md)
   * [Octagonal prism (reconstruction)](asprosoro/octagonal-prism.md)
