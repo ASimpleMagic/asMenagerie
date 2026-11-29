@@ -16,14 +16,16 @@ The six prototypes from the original ProSoRo study. [Original project site](http
 
 Xudong Han, Ning Guo, Ronghan Xu, Fang Wan, and Chaoyang Song introduced the family in *Advanced Intelligent Systems* in 2025. The study aligns the motion of the internal reference frame, the force and torque measured at the base, and surface displacement in a shared representation. A multimodal variational autoencoder (MVAE) uses that representation to estimate force and shape from marker motion.
 
-| Prototype | Materials for inspection |
-| --- | --- |
-| Cylinder | Printed assembly STL files, Abaqus CAE and INP files, simulation data, and an MVAE checkpoint. |
-| Octagonal prism | Prototype photographs, simulation data, and an MVAE checkpoint. |
-| Quadrangular prism | Prototype photographs, simulation data, and an MVAE checkpoint. |
-| Origami | Prototype photographs, simulation data, and an MVAE checkpoint. |
-| Omni-neck | Printed assembly STL files, simulation data, and an MVAE checkpoint. See also the follow-on OmniNeck release below. |
-| Dome | Prototype photographs, simulation data, and an MVAE checkpoint. |
+| Prototype | Materials for inspection | Studio guide |
+| --- | --- | --- |
+| Cylinder | Printed assembly STL files, a published Abaqus template, simulation data, and an MVAE checkpoint. | [Cylinder](cylinder.md) |
+| Octagonal prism | Prototype photographs, simulation data, and an MVAE checkpoint. | [Octagonal prism (reconstruction)](octagonal-prism.md) |
+| Quadrangular prism | Prototype photographs, simulation data, and an MVAE checkpoint. | [Quadrangular prism (reconstruction)](quadrangular-prism.md) |
+| Origami | Prototype photographs, simulation data, and an MVAE checkpoint. | [Origami (reconstruction)](origami.md) |
+| Omni-neck | Printed assembly STL files, simulation data, and an MVAE checkpoint. | [Omni-neck (original hardware)](omnineck-original-hardware.md) |
+| Dome | Prototype photographs, simulation data, and an MVAE checkpoint. | [Dome (reconstruction)](dome.md) |
+
+The four reconstructions use estimated geometry and new finite-element meshes. The original Omni-neck scene uses the published hardware STL and a new finite-element mesh. The [follow-on OmniNeck scene](omnineck.md) uses its separately published Abaqus template.
 
 The [original repository](https://github.com/ancorasir/ProSoRo/tree/960be98c7bdf1377908af3c5463296626bb10781) has the reproducibility notebook, simulation and training pipeline, and the cylinder template. [ProSoRo-100K](https://huggingface.co/datasets/prosoro/prosoro-100k) and [ProSoRo-MVAE](https://huggingface.co/prosoro/prosoro-mvae) provide a dataset subset and checkpoint for each prototype. The paper’s Supporting Information describes the calibrated finite-element setup. [EVOMIA](https://github.com/ancorasir/EVOMIA) supplies material-identification code and examples.
 

@@ -95,6 +95,66 @@
     "studio": "https://asimplemagic.com/?sample=asprosoro-cylinder",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/cylinder"
   },
+  "asprosoro-octagonal-prism": {
+    "system": "asProSoRo",
+    "configuration": "Octagonal prism (reconstruction)",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Octagonal prism (reconstruction)",
+    "archive": "assets/asprosoro-reconstructions-studio.zip",
+    "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
+    "entry": "scene_octagonal_prism.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-octagonal-prism",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/octagonal-prism"
+  },
+  "asprosoro-quadrangular-prism": {
+    "system": "asProSoRo",
+    "configuration": "Quadrangular prism (reconstruction)",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Quadrangular prism (reconstruction)",
+    "archive": "assets/asprosoro-reconstructions-studio.zip",
+    "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
+    "entry": "scene_quadrangular_prism.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-quadrangular-prism",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/quadrangular-prism"
+  },
+  "asprosoro-origami": {
+    "system": "asProSoRo",
+    "configuration": "Origami (reconstruction)",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Origami (reconstruction)",
+    "archive": "assets/asprosoro-reconstructions-studio.zip",
+    "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
+    "entry": "scene_origami.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-origami",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/origami"
+  },
+  "asprosoro-dome": {
+    "system": "asProSoRo",
+    "configuration": "Dome (reconstruction)",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Dome (reconstruction)",
+    "archive": "assets/asprosoro-reconstructions-studio.zip",
+    "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
+    "entry": "scene_dome.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-dome",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/dome"
+  },
+  "asprosoro-omnineck-original-hardware": {
+    "system": "asProSoRo",
+    "configuration": "Omni-neck (original hardware)",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Omni-neck (original hardware)",
+    "archive": "assets/asprosoro-omnineck-original-hardware-studio.zip",
+    "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
+    "entry": "scene_omnineck_original_hardware.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck-original-hardware"
+  },
   "asprosoro-metafinger": {
     "system": "asProSoRo",
     "configuration": "MetaFinger",
