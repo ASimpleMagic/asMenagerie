@@ -124,6 +124,11 @@ These still previews link to the projects and their research materials.
 | Configuration | Entry scene | Studio | Guide |
 | --- | --- | --- | --- |
 | asProSoRo · Cylinder | `scene_cylinder.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder) | [Read guide](asprosoro/cylinder.md) |
+| asProSoRo · Octagonal prism (reconstruction) | `scene_octagonal_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism) | [Read guide](asprosoro/octagonal-prism.md) |
+| asProSoRo · Quadrangular prism (reconstruction) | `scene_quadrangular_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism) | [Read guide](asprosoro/quadrangular-prism.md) |
+| asProSoRo · Origami (reconstruction) | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](asprosoro/origami.md) |
+| asProSoRo · Dome (reconstruction) | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](asprosoro/dome.md) |
+| asProSoRo · Omni-neck (original hardware) | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](asprosoro/omnineck-original-hardware.md) |
 | asProSoRo · MetaFinger | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](asprosoro/metafinger.md) |
 | asProSoRo · MetaFinger Surf | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](asprosoro/metafinger-surf.md) |
 | asProSoRo · MetaBall | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](asprosoro/metaball.md) |
@@ -161,7 +166,7 @@ These still previews link to the projects and their research materials.
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at 01acb85](https://github.com/ASimpleMagic/asMenagerie/blob/01acb85eac3798b566d3fce8e5a5cf9c54e06ff6/studio-samples.json)
+[View studio-samples.json at c65c799](https://github.com/ASimpleMagic/asMenagerie/blob/c65c799f9813a9d35c84ed0ad7813c45ec75a053/studio-samples.json)
 
 ## Run the research models
 
