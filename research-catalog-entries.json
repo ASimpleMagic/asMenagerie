@@ -9,24 +9,6 @@
     "sample": "asroballet"
   },
   {
-    "system": "ASimpleDog Series",
-    "configuration": "Side-mounted",
-    "category": "Quadrupeds",
-    "availability": "External project",
-    "guide": "https://ancorasir.com/wei2027asimpledogexploring/",
-    "url": "https://asimpledog.pages.dev/#configurations",
-    "action": "Open viewer"
-  },
-  {
-    "system": "ASimpleDog Series",
-    "configuration": "Front-mounted",
-    "category": "Quadrupeds",
-    "availability": "External project",
-    "guide": "https://ancorasir.com/wei2027asimpledogexploring/",
-    "url": "https://asimpledog.pages.dev/#configurations",
-    "action": "Open viewer"
-  },
-  {
     "system": "asMagic App",
     "category": "Software",
     "availability": "App or tool",

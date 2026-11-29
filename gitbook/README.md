@@ -125,8 +125,8 @@ These still previews link to the projects and their research materials.
     </tr>
     <tr>
       <td><strong>ASimpleDog Series</strong></td>
-      <td>Sixteen quadruped configurations for studying limb geometry, turning, and joint loads.</td>
-      <td><a href="https://asimpledog.pages.dev/">ASimpleDog Series</a></td>
+      <td>Compare sixteen nominal quadruped stances across the side- and front-mounted assemblies.</td>
+      <td><a href="asimpledog.md">ASimpleDog Series guide</a></td>
       <td><a href="assets/showcase/asimpledog.webp">ASimpleDog limb configurations and terrain simulations</a></td>
     </tr>
   </tbody>
