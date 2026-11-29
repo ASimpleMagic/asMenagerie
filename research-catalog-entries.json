@@ -1,0 +1,102 @@
+[
+  {
+    "system": "asProSoRo",
+    "configuration": "Octagonal prism",
+    "category": "Soft robots",
+    "availability": "Research materials",
+    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
+  },
+  {
+    "system": "asProSoRo",
+    "configuration": "Quadrangular prism",
+    "category": "Soft robots",
+    "availability": "Research materials",
+    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
+  },
+  {
+    "system": "asProSoRo",
+    "configuration": "Origami",
+    "category": "Soft robots",
+    "availability": "Research materials",
+    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
+  },
+  {
+    "system": "asProSoRo",
+    "configuration": "Dome",
+    "category": "Soft robots",
+    "availability": "Research materials",
+    "guide": "asprosoro/research-and-hardware.md#original-prosoro-study"
+  },
+  {
+    "system": "asRoBallet",
+    "configuration": "Ball-joint variant",
+    "category": "Humanoids",
+    "availability": "Select scene in Studio",
+    "entry": "scene_ball_joint.xml",
+    "guide": "asroballet/ball-joint.md",
+    "sample": "asroballet"
+  },
+  {
+    "system": "asFinger",
+    "configuration": "Parametric pusher",
+    "category": "Manipulation tools",
+    "availability": "External project",
+    "guide": "https://github.com/asEmbodiedAISyst/asFinger",
+    "url": "https://asembodiedaisyst.github.io/asFinger/editor/",
+    "action": "Open editor"
+  },
+  {
+    "system": "asFinger",
+    "configuration": "reBot B601-RS simulation twin",
+    "category": "Manipulation tools",
+    "availability": "External project",
+    "guide": "https://asembodiedaisyst.github.io/asFinger/docs/user/simulation-twin/"
+  },
+  {
+    "system": "asMagicKnife System",
+    "configuration": "Handheld",
+    "category": "Manipulation tools",
+    "availability": "Research materials",
+    "guide": "https://ancorasir.com/zhang2027asmagicknife/"
+  },
+  {
+    "system": "asMagicKnife System",
+    "configuration": "Robot-arm mounted",
+    "category": "Manipulation tools",
+    "availability": "Research materials",
+    "guide": "https://ancorasir.com/zhang2027asmagicknife/"
+  },
+  {
+    "system": "ASimpleDog Series",
+    "configuration": "Side-mounted",
+    "category": "Quadrupeds",
+    "availability": "External project",
+    "guide": "https://ancorasir.com/wei2027asimpledogexploring/",
+    "url": "https://asimpledog.pages.dev/#configurations",
+    "action": "Open viewer"
+  },
+  {
+    "system": "ASimpleDog Series",
+    "configuration": "Front-mounted",
+    "category": "Quadrupeds",
+    "availability": "External project",
+    "guide": "https://ancorasir.com/wei2027asimpledogexploring/",
+    "url": "https://asimpledog.pages.dev/#configurations",
+    "action": "Open viewer"
+  },
+  {
+    "system": "asMagic App",
+    "category": "Software",
+    "availability": "App or tool",
+    "url": "https://apps.apple.com/us/app/asmagic/id6661033548",
+    "action": "App Store"
+  },
+  {
+    "system": "ASimpleMagic Studio",
+    "category": "Software",
+    "availability": "App or tool",
+    "guide": "https://docs.asimplemagic.com/start-here/quick-start",
+    "url": "https://asimplemagic.com/",
+    "action": "Open Studio"
+  }
+]

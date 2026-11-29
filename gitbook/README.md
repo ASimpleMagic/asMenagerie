@@ -4,7 +4,7 @@ description: The Design & Learning Research Group’s library of published robot
 
 # asMenagerie
 
-[Research platforms and tools](#research-tools) · [Find a Studio model](#studio-configurations) · [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
+[Research platforms and tools](#research-tools) · [Browse the research systems catalog](catalog.md) · [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
 
 ## Published research systems
 
@@ -95,7 +95,7 @@ description: The Design & Learning Research Group’s library of published robot
   </tbody>
 </table>
 
-[asMagicBrain Studio configurations](#workbenches) · [asMagicBrain workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/)
+<a href="#workbenches" id="workbenches"></a>[asMagicBrain Studio configurations](asmagicbrain-platform.md#open-in-studio) · [asMagicBrain workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/)
 
 ## Under development
 
@@ -136,49 +136,7 @@ These still previews link to the projects and their research materials.
 
 ## Studio configurations
 
-### Soft robots
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asProSoRo · Cylinder | `scene_cylinder.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder) | [Read guide](asprosoro/cylinder.md) |
-| asProSoRo · MetaFinger | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](asprosoro/metafinger.md) |
-| asProSoRo · MetaFinger Surf | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](asprosoro/metafinger-surf.md) |
-| asProSoRo · MetaBall | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](asprosoro/metaball.md) |
-| asProSoRo · MetaBall coarsened mesh | `scene_metaball_coarsened.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened) | [Read guide](asprosoro/metaball-coarsened.md) |
-| asProSoRo · OmniNeck | `scene_omnineck.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck) | [Read guide](asprosoro/omnineck.md) |
-
-### End-effectors
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asMagiClaw · End-effector | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Read guide](asmagiclaw.md#asmagiclaw-end-effector) |
-| asMagiClaw · Handheld | `scene_handheld_umi.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Read guide](asmagiclaw.md#asmagiclaw-handheld) |
-
-### Quadrupeds
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asOverDog · Bennett | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](asoverdog.md#asoverdog-bennett) |
-| asOverDog · Planar | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](asoverdog.md#asoverdog-planar) |
-| asOverDog · Spherical | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](asoverdog.md#asoverdog-spherical) |
-
-### Humanoids
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asRoBallet · Floating-ball balance | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Read guide](asroballet.md) |
-
-### Workbenches
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asMagicBrain Platform · Platform only | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform) | [Read guide](asmagicbrain-platform.md) |
-| asMagicBrain Platform · reBot arm | `scene_rebot.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) | [Read guide](asmagicbrain-platform.md) |
-| asMagicBrain Platform · Standalone LEAP Hand | `scene_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) | [Read guide](asmagicbrain-platform.md) |
-| asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
-
-These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at 01acb85](https://github.com/ASimpleMagic/asMenagerie/blob/01acb85eac3798b566d3fce8e5a5cf9c54e06ff6/studio-samples.json)
+[Browse the research systems catalog](catalog.md) to find Studio samples, external projects, and research materials.
 
 ## Run the research models
 

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'studio-samples.json'
+      - 'research-catalog-entries.json'
       - 'scripts/render_gitbook_catalog.py'
       - 'gitbook/SUMMARY.md'
       - '.github/workflows/sync-gitbook-catalog.yml'
@@ -34,7 +35,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          catalog=gitbook/README.md
+          catalog=gitbook/catalog.md
           for attempt in 1 2 3; do
             if [[ "$attempt" != 1 ]]; then
               git fetch --no-tags --depth=1 origin main
@@ -47,7 +48,8 @@ jobs:
 
             python3 -B scripts/render_studio_catalog.py --check
             python3 -B scripts/render_gitbook_catalog.py \
-              --manifest studio-samples.json --revision "$revision" --catalog "$catalog"
+              --manifest studio-samples.json --research-entries research-catalog-entries.json \
+              --revision "$revision" --catalog "$catalog"
 
             git diff --check -- "$catalog"
             if git diff --quiet -- "$catalog"; then
