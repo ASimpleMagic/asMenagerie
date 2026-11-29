@@ -96,8 +96,8 @@ These still previews link to the projects and their research materials.
   <tbody>
     <tr>
       <td><strong>asFinger</strong></td>
-      <td>A parametric pusher with a phone as its wrist camera, for robot-mounted and handheld use.</td>
-      <td><a href="https://asembodiedaisyst.github.io/asFinger/editor/">asFinger</a></td>
+      <td>Compare six phone-equipped pushers and move the arm-mounted tool in the reBot simulation twin.</td>
+      <td><a href="asfinger.md">asFinger guide</a></td>
       <td><a href="assets/showcase/asfinger.jpg">asFinger simulation twin with a phone mounted on a reBot arm</a></td>
     </tr>
     <tr>
@@ -141,6 +141,13 @@ These still previews link to the projects and their research materials.
 | --- | --- | --- | --- |
 | asMagiClaw · End-effector | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Read guide](asmagiclaw.md#asmagiclaw-end-effector) |
 | asMagiClaw · Handheld | `scene_handheld_umi.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Read guide](asmagiclaw.md#asmagiclaw-handheld) |
+| asFinger · Round pusher | `scene_round_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-round-pusher) | [Read guide](asfinger/round-pusher.md) |
+| asFinger · Square pusher | `scene_square_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-square-pusher) | [Read guide](asfinger/square-pusher.md) |
+| asFinger · Pad pusher | `scene_pad_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-pusher) | [Read guide](asfinger/pad-pusher.md) |
+| asFinger · Pad pusher with TPU tip | `scene_pad_tpu.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tpu) | [Read guide](asfinger/pad-tpu.md) |
+| asFinger · Pad pusher with TPU tip and e-skin pocket | `scene_pad_tactile.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tactile) | [Read guide](asfinger/pad-tactile.md) |
+| asFinger · Round pusher with reBot RS flange | `scene_rebot_rs_flange.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-rs-flange) | [Read guide](asfinger/rebot-rs-flange.md) |
+| asFinger · reBot B601-RS simulation twin | `twin/scene_rebot_twin.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-twin) | [Read guide](asfinger/rebot-twin.md) |
 
 ### Quadrupeds
 
@@ -166,7 +173,7 @@ These still previews link to the projects and their research materials.
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at c65c799](https://github.com/ASimpleMagic/asMenagerie/blob/c65c799f9813a9d35c84ed0ad7813c45ec75a053/studio-samples.json)
+[View studio-samples.json at faf2026](https://github.com/ASimpleMagic/asMenagerie/blob/faf202642a5c125e2f013986d1efecb7ac5df9cd/studio-samples.json)
 
 ## Run the research models
 
