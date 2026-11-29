@@ -1,0 +1,27 @@
+{
+  "mujoco_version": "4.0.1",
+  "timestep_seconds": 0.0009523809523809524,
+  "hinge_joints": 6,
+  "actuators": 0,
+  "sensors": 0,
+  "repeat_runs": 2,
+  "hold_steps_each": 1050,
+  "warnings": 0,
+  "contact_count": 0,
+  "paused_pose_offsets_rad_per_joint": [
+    -0.06,
+    0.06
+  ],
+  "attachment_motion_range_m": [
+    0.0017134024216375466,
+    0.026365471592810396
+  ],
+  "conservative_tool_floor_clearance_m": 0.09856702501449949,
+  "exact_inspection_pose_reset": true,
+  "lab_display_mesh_faces": {
+    "mount": 1219,
+    "rpn": 1642,
+    "marker": 576,
+    "phone_support": 1048
+  }
+}

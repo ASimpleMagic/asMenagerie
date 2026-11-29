@@ -1,0 +1,10 @@
+asMagicKnife Handheld V11 visual reference
+
+The three display meshes derive from the guide frame, marker base, and support
+of the Design & Learning Research Group's asMagicKnife system.
+
+The Studio adaptation tessellates those three parts for display and supplies
+generic, nonfunctional shapes for the blade, camera housings, and hand grip.
+The handheld model is licensed under the Apache License, Version 2.0, in LICENSE.
+
+Research credits and project page are in README.md.
