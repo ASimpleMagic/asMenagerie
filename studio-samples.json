@@ -12,13 +12,22 @@
     "guide": "https://docs.asimplemagic.com/asmenagerie/asroballet/",
     "requirePolicy": true,
     "previewLabel": "Floating ball",
-    "additionalScenes": [
-      {
-        "entry": "scene_ball_joint.xml",
-        "label": "Ball-joint variant",
-        "previewLabel": "Ball joint"
-      }
-    ]
+    "capability": "published-policy",
+    "source": "https://github.com/ASimpleMagic/asMenagerie/blob/main/asroballet/README.md"
+  },
+  "asroballet-ball-joint": {
+    "system": "asRoBallet",
+    "configuration": "Ball-joint variant",
+    "group": "Humanoids",
+    "package": "asroballet",
+    "projectName": "asRoBallet · Ball-joint variant",
+    "archive": "assets/asroballet-studio.zip",
+    "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
+    "entry": "scene_ball_joint.xml",
+    "studio": "https://asimplemagic.com/?sample=asroballet-ball-joint",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asroballet/ball-joint",
+    "previewLabel": "Ball joint",
+    "capability": "interactive-controls"
   },
   "asoverdog-bennett": {
     "system": "asOverDog",
@@ -31,7 +40,9 @@
     "entry": "scene.xml",
     "studio": "https://asimplemagic.com/?sample=asoverdog-bennett",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-bennett",
-    "requirePolicy": true
+    "requirePolicy": true,
+    "capability": "published-policy",
+    "source": "https://github.com/ASimpleMagic/asMenagerie/blob/main/asoverdog/README.md"
   },
   "asoverdog-planar": {
     "system": "asOverDog",
@@ -44,7 +55,8 @@
     "entry": "scene_planar.xml",
     "studio": "https://asimplemagic.com/?sample=asoverdog-planar",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-planar",
-    "requirePolicy": true
+    "requirePolicy": true,
+    "capability": "published-policy"
   },
   "asoverdog-spherical": {
     "system": "asOverDog",
@@ -57,7 +69,8 @@
     "entry": "scene_spherical.xml",
     "studio": "https://asimplemagic.com/?sample=asoverdog-spherical",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asoverdog/#asoverdog-spherical",
-    "requirePolicy": true
+    "requirePolicy": true,
+    "capability": "published-policy"
   },
   "asimpledog-side-mounted": {
     "system": "ASimpleDog Series",
@@ -70,7 +83,8 @@
     "entry": "scene_s_c0.xml",
     "studio": "https://asimplemagic.com/?sample=asimpledog-side-mounted",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asimpledog/side-mounted",
-    "previewLabel": "Visual preview"
+    "previewLabel": "Visual preview",
+    "capability": "visual-reference"
   },
   "asimpledog-front-mounted": {
     "system": "ASimpleDog Series",
@@ -83,7 +97,8 @@
     "entry": "scene_f_c0.xml",
     "studio": "https://asimplemagic.com/?sample=asimpledog-front-mounted",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asimpledog/front-mounted",
-    "previewLabel": "Visual preview"
+    "previewLabel": "Visual preview",
+    "capability": "visual-reference"
   },
   "asmagiclaw": {
     "system": "asMagiClaw",
@@ -95,7 +110,9 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
     "studio": "https://asimplemagic.com/?sample=asmagiclaw",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/",
+    "capability": "interactive-controls",
+    "source": "https://github.com/ASimpleMagic/asMenagerie/blob/main/asmagiclaw/README.md"
   },
   "asmagiclaw-handheld": {
     "system": "asMagiClaw",
@@ -107,7 +124,8 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_handheld_umi.xml",
     "studio": "https://asimplemagic.com/?sample=asmagiclaw-handheld",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/",
+    "capability": "interactive-controls"
   },
   "asfinger-round-pusher": {
     "system": "asFinger",
@@ -119,7 +137,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_round_pusher.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-round-pusher",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/round-pusher"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/round-pusher",
+    "capability": "interactive-controls"
   },
   "asfinger-square-pusher": {
     "system": "asFinger",
@@ -131,7 +150,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_square_pusher.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-square-pusher",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/square-pusher"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/square-pusher",
+    "capability": "interactive-controls"
   },
   "asfinger-pad-pusher": {
     "system": "asFinger",
@@ -143,7 +163,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_pad_pusher.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-pad-pusher",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-pusher"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-pusher",
+    "capability": "interactive-controls"
   },
   "asfinger-pad-tpu": {
     "system": "asFinger",
@@ -155,7 +176,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_pad_tpu.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-pad-tpu",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-tpu"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-tpu",
+    "capability": "interactive-controls"
   },
   "asfinger-pad-tactile": {
     "system": "asFinger",
@@ -167,7 +189,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_pad_tactile.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-pad-tactile",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-tactile"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/pad-tactile",
+    "capability": "interactive-controls"
   },
   "asfinger-rebot-rs-flange": {
     "system": "asFinger",
@@ -179,7 +202,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "scene_rebot_rs_flange.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-rebot-rs-flange",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/rebot-rs-flange"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/rebot-rs-flange",
+    "capability": "interactive-controls"
   },
   "asfinger-rebot-twin": {
     "system": "asFinger",
@@ -191,7 +215,8 @@
     "archiveRevision": "c998f58acf28284d1089d0059d4cd4d13e9cca78",
     "entry": "twin/scene_rebot_twin.xml",
     "studio": "https://asimplemagic.com/?sample=asfinger-rebot-twin",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/rebot-twin"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/rebot-twin",
+    "capability": "interactive-controls"
   },
   "asmagicknife-handheld": {
     "system": "asMagicKnife System",
@@ -204,7 +229,8 @@
     "entry": "scene_handheld.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicknife-handheld",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicknife/handheld",
-    "previewLabel": "Visual preview"
+    "previewLabel": "Visual preview",
+    "capability": "visual-reference"
   },
   "asmagicknife-robot-arm-mounted": {
     "system": "asMagicKnife System",
@@ -217,7 +243,8 @@
     "entry": "scene_arm_visual.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicknife/robot-arm-mounted",
-    "previewLabel": "Visual preview"
+    "previewLabel": "Visual preview",
+    "capability": "visual-reference"
   },
   "asprosoro-cylinder": {
     "system": "asProSoRo",
@@ -229,7 +256,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_cylinder.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-cylinder",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/cylinder"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/cylinder",
+    "capability": "interactive-controls"
   },
   "asprosoro-octagonal-prism": {
     "system": "asProSoRo",
@@ -241,7 +269,8 @@
     "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
     "entry": "scene_octagonal_prism.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-octagonal-prism",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/octagonal-prism"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/octagonal-prism",
+    "capability": "interactive-controls"
   },
   "asprosoro-quadrangular-prism": {
     "system": "asProSoRo",
@@ -253,7 +282,8 @@
     "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
     "entry": "scene_quadrangular_prism.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-quadrangular-prism",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/quadrangular-prism"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/quadrangular-prism",
+    "capability": "interactive-controls"
   },
   "asprosoro-origami": {
     "system": "asProSoRo",
@@ -265,7 +295,8 @@
     "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
     "entry": "scene_origami.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-origami",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/origami"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/origami",
+    "capability": "interactive-controls"
   },
   "asprosoro-dome": {
     "system": "asProSoRo",
@@ -277,7 +308,8 @@
     "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
     "entry": "scene_dome.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-dome",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/dome"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/dome",
+    "capability": "interactive-controls"
   },
   "asprosoro-omnineck-original-hardware": {
     "system": "asProSoRo",
@@ -289,7 +321,8 @@
     "archiveRevision": "d6d6b91e69b0449baefc61cde17c5685fe690908",
     "entry": "scene_omnineck_original_hardware.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck-original-hardware"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck-original-hardware",
+    "capability": "interactive-controls"
   },
   "asprosoro-metafinger": {
     "system": "asProSoRo",
@@ -301,7 +334,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_metafinger.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-metafinger",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger",
+    "capability": "interactive-controls"
   },
   "asprosoro-metafinger-surf": {
     "system": "asProSoRo",
@@ -313,7 +347,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_metafinger_surf.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-metafinger-surf",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger-surf"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger-surf",
+    "capability": "interactive-controls"
   },
   "asprosoro-metaball": {
     "system": "asProSoRo",
@@ -325,7 +360,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_metaball.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-metaball",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball",
+    "capability": "interactive-controls"
   },
   "asprosoro-metaball-coarsened": {
     "system": "asProSoRo",
@@ -337,7 +373,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_metaball_coarsened.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-metaball-coarsened",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball-coarsened"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball-coarsened",
+    "capability": "interactive-controls"
   },
   "asprosoro-omnineck": {
     "system": "asProSoRo",
@@ -349,7 +386,8 @@
     "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
     "entry": "scene_omnineck.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck",
+    "capability": "interactive-controls"
   },
   "asmagicbrain-platform": {
     "system": "asMagicBrain Platform",
@@ -361,7 +399,9 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicbrain-platform",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/",
+    "capability": "visual-reference",
+    "source": "https://github.com/ASimpleMagic/asMenagerie/blob/main/asmagicbrain_platform/README.md"
   },
   "asmagicbrain-rebot": {
     "system": "asMagicBrain Platform",
@@ -373,7 +413,8 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_rebot.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/",
+    "capability": "interactive-controls"
   },
   "asmagicbrain-leap": {
     "system": "asMagicBrain Platform",
@@ -385,7 +426,8 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_leap.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicbrain-leap",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/",
+    "capability": "interactive-controls"
   },
   "asmagicbrain-rebot-leap": {
     "system": "asMagicBrain Platform",
@@ -397,6 +439,7 @@
     "archiveRevision": "173ad7a6d9eae73b4c9b4eb1e23686e351172ae2",
     "entry": "scene_rebot_leap.xml",
     "studio": "https://asimplemagic.com/?sample=asmagicbrain-rebot-leap",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/"
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/",
+    "capability": "interactive-controls"
   }
 }

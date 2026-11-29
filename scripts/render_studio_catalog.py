@@ -11,6 +11,11 @@ ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- BEGIN STUDIO CATALOG -->"
 END = "<!-- END STUDIO CATALOG -->"
 PREVIEW = "https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/"
+CAPABILITY_LABELS = {
+    "visual-reference": "Visual reference",
+    "interactive-controls": "Interactive controls",
+    "published-policy": "Published policy",
+}
 
 
 def read_catalog() -> dict:
@@ -23,6 +28,11 @@ def read_catalog() -> dict:
         for field in ("system", "configuration", "group"):
             if not isinstance(model[field], str) or not model[field].strip():
                 raise ValueError(f"{sample} needs a {field}")
+        capability = model.get("capability")
+        if not isinstance(capability, str) or capability not in CAPABILITY_LABELS:
+            raise ValueError(f"{sample} needs a recognized Studio capability")
+        if (capability == "published-policy") != bool(model.get("requirePolicy")):
+            raise ValueError(f"{sample} policy requirement disagrees with its Studio capability")
         if not re.fullmatch(r"assets/[A-Za-z0-9_.-]+\.zip", model["archive"]):
             raise ValueError(f"{sample} needs a ZIP path under assets/")
         if not re.fullmatch(r"[0-9a-f]{40}", model["archiveRevision"]):
@@ -47,13 +57,14 @@ def render_readme(source: str, samples: dict) -> str:
     if source.count(START) != 1 or source.count(END) != 1:
         raise ValueError("The README must contain one generated Studio catalog block")
     rows = [
-        "| System · Configuration | MJCF | MuJoCo Live | Studio | Docs |",
-        "| --- | --- | --- | --- | --- |",
+        "| System · Configuration | Supported use | MJCF | MuJoCo Live | Studio | Docs |",
+        "| --- | --- | --- | --- | --- | --- |",
     ]
     linked_packages = set()
     for model in samples.values():
         name = markdown_text(f"{model['system']} · {model['configuration']}")
         package = model["package"]
+        capability = CAPABILITY_LABELS[model["capability"]]
         if package not in linked_packages:
             name = f"[{name}]({package}/)"
         linked_packages.add(package)
@@ -71,7 +82,8 @@ def render_readme(source: str, samples: dict) -> str:
             for scene in scenes
         )
         rows.append(
-            f"| {name} | {files} | {previews} | [Open in Studio]({model['studio']}) | [Guide]({model['guide']}) |"
+            f"| {name} | {capability} | {files} | {previews} | "
+            f"[Open in Studio]({model['studio']}) | [Guide]({model['guide']}) |"
         )
     before, block = source.split(START, 1)
     _, after = block.split(END, 1)
