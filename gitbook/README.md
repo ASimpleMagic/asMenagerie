@@ -108,8 +108,8 @@ These still previews link to the projects and their research materials.
     </tr>
     <tr>
       <td><strong>ASimpleDog Series</strong></td>
-      <td>Sixteen quadruped configurations for studying limb geometry, turning, and joint loads.</td>
-      <td><a href="https://asimpledog.pages.dev/">ASimpleDog Series</a></td>
+      <td>Compare sixteen nominal quadruped stances across the side- and front-mounted assemblies.</td>
+      <td><a href="asimpledog.md">ASimpleDog Series guide</a></td>
       <td><a href="assets/showcase/asimpledog.webp">ASimpleDog limb configurations and terrain simulations</a></td>
     </tr>
   </tbody>
@@ -158,6 +158,8 @@ These still previews link to the projects and their research materials.
 | asOverDog · Bennett | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](asoverdog.md#asoverdog-bennett) |
 | asOverDog · Planar | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](asoverdog.md#asoverdog-planar) |
 | asOverDog · Spherical | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](asoverdog.md#asoverdog-spherical) |
+| ASimpleDog Series · Side-mounted | `scene_s_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted) | [Read guide](asimpledog/side-mounted.md) |
+| ASimpleDog Series · Front-mounted | `scene_f_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) | [Read guide](asimpledog/front-mounted.md) |
 
 ### Humanoids
 
@@ -175,7 +177,7 @@ These still previews link to the projects and their research materials.
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at a586b2b](https://github.com/ASimpleMagic/asMenagerie/blob/a586b2b5d2213618308526b72127c1c9b8dbcccf/studio-samples.json)
+[View studio-samples.json at 58e2cb7](https://github.com/ASimpleMagic/asMenagerie/blob/58e2cb79f66e81a79dc6bc5afd070dc641479877/studio-samples.json)
 
 ## Run the research models
 
