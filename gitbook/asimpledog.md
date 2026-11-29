@@ -10,10 +10,29 @@ ASimpleDog studies how limb twist and the order of the hip joints affect quadrup
 
 ## Choose an assembly
 
-| Configuration | Proximal joint order | Studio |
-| --- | --- | --- |
-| [Side-mounted](asimpledog/side-mounted.md) | Hip flexion, then hip abduction | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted) |
-| [Front-mounted](asimpledog/front-mounted.md) | Hip abduction, then hip flexion | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) |
+Select a card to open its guide.
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>Side-mounted</h3></td>
+      <td>Hip flexion, then hip abduction. <a href="https://asimplemagic.com/?sample=asimpledog-side-mounted">Open in Studio</a></td>
+      <td><a href="asimpledog/side-mounted.md">Side-mounted guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Front-mounted</h3></td>
+      <td>Hip abduction, then hip flexion. <a href="https://asimplemagic.com/?sample=asimpledog-front-mounted">Open in Studio</a></td>
+      <td><a href="asimpledog/front-mounted.md">Front-mounted guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 Both links open the C0 arrangement. Compare that pair first, then select the same suffix in both assemblies to see how a different hip-rotation arrangement changes the stance. Use **Entry model** to select the scene and **Apply** to load it into the main simulator.
 

@@ -10,10 +10,29 @@ asMagicKnife records how a cutting tool moves and deforms during food preparatio
 
 ## Configurations
 
-| Configuration | What to inspect | Studio |
-| --- | --- | --- |
-| [Handheld](asmagicknife/handheld.md) | The grip, guide frame, and marker arrangement of the handheld assembly. | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-handheld) |
-| [Robot-arm mounted](asmagicknife/robot-arm-mounted.md) | How the tool sits on the wrist in a simplified reBot mounting arrangement. | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted) |
+Select a card to open its guide.
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>Handheld</h3></td>
+      <td>The grip, guide frame, and marker arrangement of the handheld assembly. <a href="https://asimplemagic.com/?sample=asmagicknife-handheld">Open in Studio</a></td>
+      <td><a href="asmagicknife/handheld.md">Handheld guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Robot-arm mounted</h3></td>
+      <td>How the tool sits on the wrist in a simplified reBot mounting arrangement. <a href="https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted">Open in Studio</a></td>
+      <td><a href="asmagicknife/robot-arm-mounted.md">Robot-arm mounted guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 Both visual scenes open paused in Studio’s main editor and simulator. They use lab-authored display meshes and generic shapes for the commercial components. [Model sources and credits](https://github.com/ASimpleMagic/asMenagerie/tree/main/asmagicknife)
 

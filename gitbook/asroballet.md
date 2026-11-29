@@ -6,16 +6,36 @@ description: Compare the two asRoBallet ball models and run the published balanc
 
 asRoBallet grew out of asOverDog. Wan et al. reused parts of the quadruped's actuation, computing, and sensing stack in a humanoid chassis driven by three omni-wheels on a ball. The new body shifts the control problem from coordinating foot contacts to maintaining balance through friction at the wheel–ball and ball–floor interfaces. [asOverDog](asoverdog.md) · [asRoBallet paper, Section 2](https://arxiv.org/html/2604.24916#S2)
 
-![asRoBallet balancing on a freely moving ball in Studio](assets/asroballet.png)
-
 ## Choose a configuration
 
-| Configuration | Entry scene | What to explore | Studio |
-| --- | --- | --- | --- |
-| [Floating-ball balance](asroballet/floating-ball.md) | `scene.xml` | The ball has its own free joint. Wheel and floor contacts couple it to the robot. Run the published station-keeping and velocity-tracking policies. | [Open in Studio](https://asimplemagic.com/?sample=asroballet) |
-| [Ball-joint variant](asroballet/ball-joint.md) | `scene_ball_joint.xml` | A spherical joint connects the ball to the base. Inspect the joint and try the manual controls. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) |
+Select a card to open its guide.
 
-Both links use the same project and select the scene shown in the table. **Floating-ball balance** starts paused at `upright`.
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>Floating-ball balance</h3></td>
+      <td><figure><img src="assets/showcase/asroballet.webp" alt="asRoBallet balancing and rolling on a freely moving ball in Studio"/></figure></td>
+      <td>The ball has its own free joint. Wheel and floor contacts couple it to the robot. Run the published station-keeping and velocity-tracking policies. <code>scene.xml</code> · <a href="https://asimplemagic.com/?sample=asroballet">Open in Studio</a></td>
+      <td><a href="asroballet/floating-ball.md">Floating-ball balance guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Ball-joint variant</h3></td>
+      <td></td>
+      <td>A spherical joint connects the ball to the base. Inspect the joint and try the manual controls. <code>scene_ball_joint.xml</code> · <a href="https://asimplemagic.com/?sample=asroballet-ball-joint">Open in Studio</a></td>
+      <td><a href="asroballet/ball-joint.md">Ball-joint variant guide</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Both links use the same project and select the scene shown on the card. **Floating-ball balance** starts paused at `upright`.
 
 ## Compare the models
 

@@ -6,18 +6,48 @@ description: Explore the course workbench from its mounting frames to an integra
 
 The asMagicBrain Platform is a workbench for the Embodied AI Systems course. Use it to attach independently modeled components to the same bench and observe how the arm and hand move together. The optical plate, fixtures, asBrain Box, and rear laptop use editable simulation geometry with mounting frames and home poses from the course robot viewer. [Course materials](https://github.com/asEmbodiedAISyst/2026Autumn)
 
-![The reBot arm and wrist-mounted right LEAP Hand on the asMagicBrain workbench in Studio](assets/asmagicbrain-rebot-leap.png)
-
 ## Open in Studio
 
 Work through the configurations in order to see how the workbench is assembled. Each link opens its entry scene paused in the main simulator.
 
-| Configuration | Entry scene | What the example adds | Studio |
-| --- | --- | --- | --- |
-| [Platform only](asmagicbrain-platform/platform-only.md) | `scene.xml` | Fixed workbench geometry and mounting reference sites | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform) |
-| [reBot arm](asmagicbrain-platform/rebot-arm.md) | `scene_rebot.xml` | Six-axis Seeed B601-RS arm with a coupled parallel gripper | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) |
-| [Standalone LEAP Hand](asmagicbrain-platform/standalone-leap-hand.md) | `scene_leap.xml` | Right LEAP Hand on a fixed mount with 16 actuated finger joints | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) |
-| [reBot arm with wrist-mounted LEAP Hand](asmagicbrain-platform/rebot-with-leap-hand.md) | `scene_rebot_leap.xml` | Six arm axes and a right LEAP Hand on the thumb-up wrist adapter | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) |
+Select a card to open its guide.
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>Platform only</h3></td>
+      <td><figure><img src="assets/asmagicbrain-platform.png" alt="The optical plate, upright enclosure, and rear laptop in Studio"/></figure></td>
+      <td>Fixed workbench geometry and mounting reference sites. <code>scene.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-platform">Open in Studio</a></td>
+      <td><a href="asmagicbrain-platform/platform-only.md">Platform only guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>reBot arm</h3></td>
+      <td><figure><img src="assets/asmagicbrain-rebot.png" alt="The reBot arm and parallel gripper mounted on the workbench"/></figure></td>
+      <td>Six-axis Seeed B601-RS arm with a coupled parallel gripper. <code>scene_rebot.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-rebot">Open in Studio</a></td>
+      <td><a href="asmagicbrain-platform/rebot-arm.md">reBot arm guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Standalone LEAP Hand</h3></td>
+      <td><figure><img src="assets/asmagicbrain-leap.png" alt="The right LEAP Hand on its fixed workbench mount"/></figure></td>
+      <td>Right LEAP Hand on a fixed mount with 16 actuated finger joints. <code>scene_leap.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-leap">Open in Studio</a></td>
+      <td><a href="asmagicbrain-platform/standalone-leap-hand.md">Standalone LEAP Hand guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>reBot arm with wrist-mounted LEAP Hand</h3></td>
+      <td><figure><img src="assets/asmagicbrain-rebot-leap.png" alt="The right LEAP Hand mounted on the reBot wrist"/></figure></td>
+      <td>Six arm axes and a right LEAP Hand on the thumb-up wrist adapter. <code>scene_rebot_leap.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-rebot-leap">Open in Studio</a></td>
+      <td><a href="asmagicbrain-platform/rebot-with-leap-hand.md">reBot arm with wrist-mounted LEAP Hand guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Compare the mounting frames
 

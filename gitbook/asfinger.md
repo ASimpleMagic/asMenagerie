@@ -8,15 +8,62 @@ asFinger uses a phone as the wrist camera on a parametric pushing tool. Compare 
 
 ## Choose a configuration
 
-| Configuration | What to compare | Studio |
-| --- | --- | --- |
-| [Round pusher](asfinger/round-pusher.md) | Start with the 15 mm round rod and hemispherical tip. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-round-pusher) |
-| [Square pusher](asfinger/square-pusher.md) | See how a 10 mm square rod presents its flat end to the block. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-square-pusher) |
-| [Pad pusher](asfinger/pad-pusher.md) | Inspect the curved pad on a one-piece 22 mm square bar. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-pusher) |
-| [Pad pusher with TPU tip](asfinger/pad-tpu.md) | Inspect the separately printable tip and its interface with the body. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tpu) |
-| [Pad pusher with TPU tip and e-skin pocket](asfinger/pad-tactile.md) | Locate the sensor recess and routing features in the geometry. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tactile) |
-| [Round pusher with reBot RS flange](asfinger/rebot-rs-flange.md) | Inspect the round tool’s direct-mount plate for the reBot joint-6 rotor. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-rs-flange) |
-| [reBot B601-RS simulation twin](asfinger/rebot-twin.md) | Move the mounted tool with six joint controls and compare the operator, overhead, and wrist views. | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-twin) |
+Select a card to open its guide.
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>Round pusher</h3></td>
+      <td></td>
+      <td>Start with the 15 mm round rod and hemispherical tip. <a href="https://asimplemagic.com/?sample=asfinger-round-pusher">Open in Studio</a></td>
+      <td><a href="asfinger/round-pusher.md">Round pusher guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Square pusher</h3></td>
+      <td></td>
+      <td>See how a 10 mm square rod presents its flat end to the block. <a href="https://asimplemagic.com/?sample=asfinger-square-pusher">Open in Studio</a></td>
+      <td><a href="asfinger/square-pusher.md">Square pusher guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Pad pusher</h3></td>
+      <td></td>
+      <td>Inspect the curved pad on a one-piece 22 mm square bar. <a href="https://asimplemagic.com/?sample=asfinger-pad-pusher">Open in Studio</a></td>
+      <td><a href="asfinger/pad-pusher.md">Pad pusher guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Pad pusher with TPU tip</h3></td>
+      <td></td>
+      <td>Inspect the separately printable tip and its interface with the body. <a href="https://asimplemagic.com/?sample=asfinger-pad-tpu">Open in Studio</a></td>
+      <td><a href="asfinger/pad-tpu.md">Pad pusher with TPU tip guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Pad pusher with TPU tip and e-skin pocket</h3></td>
+      <td></td>
+      <td>Locate the sensor recess and routing features in the geometry. <a href="https://asimplemagic.com/?sample=asfinger-pad-tactile">Open in Studio</a></td>
+      <td><a href="asfinger/pad-tactile.md">Pad pusher with TPU tip and e-skin pocket guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>Round pusher with reBot RS flange</h3></td>
+      <td></td>
+      <td>Inspect the round tool’s direct-mount plate for the reBot joint-6 rotor. <a href="https://asimplemagic.com/?sample=asfinger-rebot-rs-flange">Open in Studio</a></td>
+      <td><a href="asfinger/rebot-rs-flange.md">Round pusher with reBot RS flange guide</a></td>
+    </tr>
+    <tr>
+      <td><h3>reBot B601-RS simulation twin</h3></td>
+      <td><figure><img src="assets/showcase/asfinger.jpg" alt="The phone-equipped round pusher mounted on the reBot arm in the simulation twin"/></figure></td>
+      <td>Move the mounted tool with six joint controls and compare the operator, overhead, and wrist views. <a href="https://asimplemagic.com/?sample=asfinger-rebot-twin">Open in Studio</a></td>
+      <td><a href="asfinger/rebot-twin.md">reBot B601-RS simulation twin guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Run the workbench
 
