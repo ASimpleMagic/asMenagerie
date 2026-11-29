@@ -2,7 +2,7 @@
 description: Compare a reconstructed square ProSoRo prism with the eight-sided model.
 ---
 
-# Quadrangular prism (reconstruction)
+# Quadrangular prism
 
 This scene approximates the original study’s four-sided silicone prism as a solid square section. It measures 28.28 mm across flats and 40 mm in height. The dimensions are estimates from the prototype photographs and published Cylinder scale. The reconstruction uses a new tetrahedral mesh and simplified flat mounts. [Prototype photograph](https://prosoro.github.io/images/prototype.jpg) · [Original study](https://doi.org/10.1002/aisy.202500444)
 

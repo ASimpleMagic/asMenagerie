@@ -2,7 +2,7 @@
 description: Explore lateral bending in a reconstructed eight-sided ProSoRo prism.
 ---
 
-# Octagonal prism (reconstruction)
+# Octagonal prism
 
 This scene approximates the original study’s eight-sided silicone prism. Its regular solid cross section measures 36.96 mm across flats and the body is 40 mm tall. Those dimensions come from the prototype photographs and the published Cylinder reference scale. The reconstruction uses a new tetrahedral mesh and simplified flat mounting bands. [Prototype photograph](https://prosoro.github.io/images/prototype.jpg) · [Original study](https://doi.org/10.1002/aisy.202500444)
 

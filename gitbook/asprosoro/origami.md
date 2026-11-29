@@ -2,7 +2,7 @@
 description: Bend a reconstructed faceted ProSoRo shell between two circular mounts.
 ---
 
-# Origami (reconstruction)
+# Origami
 
 The Origami prototype explores how folds change a soft body’s response to motion. The reconstruction uses a hollow shell with two bands of triangular folds and circular mounting flanges. Its nominal dimensions are 72 mm in diameter and 40 mm in height, estimated from the prototype photographs and the published hardware scale. [Prototype photograph](https://prosoro.github.io/images/prototype.jpg) · [Original study](https://doi.org/10.1002/aisy.202500444)
 

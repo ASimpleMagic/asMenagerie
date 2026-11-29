@@ -2,7 +2,7 @@
 description: Explore lateral deformation of the reconstructed slotted ProSoRo dome.
 ---
 
-# Dome (reconstruction)
+# Dome
 
 Dome modules served as fingertips in the study’s soft-rigid arm experiment. The Studio scene approximates the photographed soft body as a slotted shell with an annular base and a moving crown. The nominal diameter is 72 mm and the height is 40 mm. Both use the published reference hardware as a scale for the prototype photographs. [Original project and arm experiment](https://prosoro.github.io/) · [Original study](https://doi.org/10.1002/aisy.202500444)
 
