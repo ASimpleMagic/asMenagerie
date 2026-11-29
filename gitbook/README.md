@@ -1,10 +1,10 @@
 ---
-description: The Design & Learning Research Group’s library of published robots and prototypes under development.
+description: The Design & Learning Research Group’s library of published robots, ongoing prototypes, and research tools.
 ---
 
 # asMenagerie
 
-[Find a Studio model](#studio-configurations) · [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
+[Research platforms and tools](#research-tools) · [Find a Studio model](#studio-configurations) · [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
 
 ## Published research systems
 
@@ -45,11 +45,46 @@ description: The Design & Learning Research Group’s library of published robot
   </tbody>
 </table>
 
+## Research platforms and tools <a href="#research-tools" id="research-tools"></a>
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+      <th data-hidden data-card-cover data-type="files"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>asMagic App</strong></td>
+      <td>Capture and stream camera, depth, and motion data from an iPhone or iPad. Control supported robots from the app.</td>
+      <td><a href="https://apps.apple.com/us/app/asmagic/id6661033548">asMagic on the App Store</a></td>
+      <td><a href="assets/showcase/asmagic-app.webp">The asMagic Capture and Stream screens</a></td>
+    </tr>
+    <tr>
+      <td><strong>asMagicBrain Platform</strong></td>
+      <td>Connect asMagic to onboard robot controllers. Explore the reBot and LEAP Hand workbench in Studio.</td>
+      <td><a href="asmagicbrain-platform.md">asMagicBrain Platform guide</a></td>
+      <td><a href="assets/asmagicbrain-rebot-leap.png">reBot arm and wrist-mounted LEAP Hand on the Studio workbench</a></td>
+    </tr>
+    <tr>
+      <td><strong>ASimpleMagic Studio</strong></td>
+      <td>Open a robot, edit its MJCF, and run experiments in the browser’s MuJoCo simulator.</td>
+      <td><a href="https://asimplemagic.com/">Open ASimpleMagic Studio</a></td>
+      <td><a href="assets/showcase/asimplemagic-studio.jpg">The Studio simulator and model editor with asRoBallet open</a></td>
+    </tr>
+  </tbody>
+</table>
+
+[asMagicBrain Studio configurations](#workbenches) · [asMagicBrain workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/)
+
 ## Under development
 
-These still previews link to the project material and available workbench examples.
+These still previews link to the projects and their research materials.
 
-<table data-view="cards" data-card-size="large">
+<table data-view="cards" data-card-size="medium">
   <thead>
     <tr>
       <th></th>
@@ -77,21 +112,10 @@ These still previews link to the project material and available workbench exampl
       <td><a href="https://asimpledog.pages.dev/">ASimpleDog Series</a></td>
       <td><a href="assets/showcase/asimpledog.webp">ASimpleDog limb configurations and terrain simulations</a></td>
     </tr>
-    <tr>
-      <td><strong>asMagicBrain Platform</strong></td>
-      <td>Onboard control research and a Studio workbench for the reBot arm and LEAP Hand.</td>
-      <td><a href="asmagicbrain-platform.md">asMagicBrain Platform</a></td>
-      <td><a href="assets/asmagicbrain-rebot-leap.png">reBot arm and wrist-mounted LEAP Hand on the Studio workbench</a></td>
-    </tr>
   </tbody>
 </table>
 
-[asFinger source](https://github.com/asEmbodiedAISyst/asFinger) · [asFinger simulation twin](https://asembodiedaisyst.github.io/asFinger/docs/user/simulation-twin/) · [ASimpleDog research summary](https://ancorasir.com/wei2027asimpledogexploring/) · [asMagicBrain workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/)
-
-## Research tools
-
-- **asMagic** records and streams synchronized camera, depth, and motion data on iPhone and iPad. It also controls supported robots. [App Store](https://apps.apple.com/us/app/asmagic/id6661033548)
-- **ASimpleMagic Studio** is the browser workspace for opening, editing, and running the library’s MuJoCo scenes. [Open Studio](https://asimplemagic.com/)
+[asFinger source](https://github.com/asEmbodiedAISyst/asFinger) · [asFinger simulation twin](https://asembodiedaisyst.github.io/asFinger/docs/user/simulation-twin/) · [ASimpleDog research summary](https://ancorasir.com/wei2027asimpledogexploring/)
 
 ## Studio configurations
 
