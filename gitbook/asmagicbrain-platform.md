@@ -4,7 +4,7 @@ description: Explore the course workbench from its mounting frames to an integra
 
 # asMagicBrain Platform
 
-The asMagicBrain Platform is the shared workbench for the Embodied AI Systems course. The scenes use editable simulation geometry for the optical plate, fixtures, asBrain Box, and rear laptop. They retain the mounting frames and home poses from the course robot viewer.
+The asMagicBrain Platform is a workbench for the Embodied AI Systems course. Use it to attach independently modeled components to the same bench and observe how the arm and hand move together. The optical plate, fixtures, asBrain Box, and rear laptop use editable simulation geometry with mounting frames and home poses from the course robot viewer. [Course materials](https://github.com/asEmbodiedAISyst/2026Autumn)
 
 ![The reBot arm and wrist-mounted right LEAP Hand on the asMagicBrain workbench in Studio](assets/asmagicbrain-rebot-leap.png)
 
@@ -37,3 +37,5 @@ Select **Run** and expand **Inspector → Controls** to try each motion. Use **R
 ## Reuse the workbench
 
 Open the complete `asmagicbrain_platform` folder in Studio and select the corresponding `scene*.xml` under **Entry model**. Keep the `assets/` folder alongside the XML. The package README lists the original arm and hand sources, validation, and licenses. [Model sources and licenses](https://github.com/ASimpleMagic/asMenagerie/tree/main/asmagicbrain_platform)
+
+The reBot arm comes from Seeed Studio. The LEAP Hand paper by Shaw, Agarwal, and Pathak explains the hand's kinematics and dexterous-manipulation experiments. [reBot model source](https://github.com/Seeed-Projects/reBot-DevArm/tree/c247ea9cb0da29cd52c31953659cc8c47e6d1a6e/Rebot_Arm_description/RS) · [LEAP Hand paper](https://www.roboticsproceedings.org/rss19/p089.html)

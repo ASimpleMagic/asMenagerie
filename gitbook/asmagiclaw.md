@@ -4,7 +4,9 @@ description: Compare the mounted and handheld asMagiClaw grippers in Studio.
 
 # asMagiClaw
 
-asMagiClaw is a motor-driven two-finger gripper for robot mounting and handheld demonstrations. Both versions pair a four-bar jaw mechanism with an iPhone 12 Pro rear camera. The mount determines how the gripper moves during a demonstration.
+asMagiClaw uses the same two-finger gripper for handheld demonstrations and robot-mounted manipulation. Wu et al. combine sensing from cameras inside the soft polyhedral fingers with pose and scene measurements from an iPhone. Changing the mount preserves the gripper and sensor placement during the move from a person's hand to a robot arm. [MagiClaw paper](https://arxiv.org/abs/2509.19169) · [asProSoRo soft sensing](asprosoro.md)
+
+In Studio, start with the fixed end-effector to inspect the four-bar jaw motion. Then move the handheld assembly and watch the rear camera move with it. The simulations use a rigid contact approximation at the fingertips.
 
 ![The handheld asMagiClaw with its trigger, white handle, and iPhone 12 Pro in Studio](assets/asmagiclaw-handheld.png)
 

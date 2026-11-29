@@ -4,40 +4,22 @@ description: Browse published research systems, MuJoCo scenes, and workspaces fr
 
 # asMenagerie
 
-Browse robot families in order of modeling scope, from controlling a single tool to assembling a complete workbench. Each family page compares its configurations and links to Studio examples.
+Start with how a soft body can sense deformation, then see a related sensing approach in a gripper. Compare learned locomotion across three leg mechanisms before exploring how asRoBallet grew out of asOverDog.
 
 ## Robot families
 
-| Family | Start with | What the examples add |
+| Family | Start with | Research question |
 | --- | --- | --- |
-| [asMagiClaw](asmagiclaw.md) | [End-effector](asmagiclaw/end-effector.md) | Control the jaws, then move the handheld tool and its camera together. |
-| [asProSoRo](asprosoro.md) | [Cylinder](asprosoro/cylinder.md) | Hold the base fixed and move a reference anchor to deform the soft body. |
-| [asRoBallet](asroballet.md) | [Floating-ball balance](asroballet/floating-ball.md) | Run a balance policy, command a velocity, and compare two ball models. |
-| [asOverDog](asoverdog.md) | [Bennett](asoverdog/bennett.md) | Compare three closed-chain leg designs using the same gait command. |
-| [asMagicBrain Platform](asmagicbrain-platform.md) | [Platform only](asmagicbrain-platform/platform-only.md) | Inspect the mounting frames, exercise the arm and hand separately, then use both on the same bench. |
+| [asProSoRo](asprosoro.md) | [Cylinder](asprosoro/cylinder.md) | How can a soft module's internal motion reveal its shape and the load on it? |
+| [asMagiClaw](asmagiclaw.md) | [End-effector](asmagiclaw/end-effector.md) | How can the same gripper sense contact during a human demonstration and on a robot? |
+| [asOverDog](asoverdog.md) | [Bennett](asoverdog/bennett.md) | How do different four-bar leg mechanisms affect locomotion? |
+| [asRoBallet](asroballet.md) | [Floating-ball balance](asroballet/floating-ball.md) | How can a learned controller balance and track velocity on a freely moving ball? |
+
+## Course workbench
+
+Use the [asMagicBrain Platform](asmagicbrain-platform.md) to practice integrating robot components. Start with the [platform and its mounting frames](asmagicbrain-platform/platform-only.md), exercise the reBot arm and LEAP Hand separately, then use the wrist-mounted hand and arm together.
 
 ## Published research systems
-
-### Humanoids
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asRoBallet · Floating-ball balance | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Read guide](asroballet.md) |
-
-### Quadrupeds
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asOverDog · Bennett | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](asoverdog.md#asoverdog-bennett) |
-| asOverDog · Planar | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](asoverdog.md#asoverdog-planar) |
-| asOverDog · Spherical | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](asoverdog.md#asoverdog-spherical) |
-
-### End-effectors
-
-| Configuration | Entry scene | Studio | Guide |
-| --- | --- | --- | --- |
-| asMagiClaw · End-effector | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Read guide](asmagiclaw.md#asmagiclaw-end-effector) |
-| asMagiClaw · Handheld | `scene_handheld_umi.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Read guide](asmagiclaw.md#asmagiclaw-handheld) |
 
 ### Soft robots
 
@@ -49,6 +31,27 @@ Browse robot families in order of modeling scope, from controlling a single tool
 | asProSoRo · MetaBall | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](asprosoro/metaball.md) |
 | asProSoRo · MetaBall coarsened mesh | `scene_metaball_coarsened.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened) | [Read guide](asprosoro/metaball-coarsened.md) |
 | asProSoRo · OmniNeck | `scene_omnineck.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck) | [Read guide](asprosoro/omnineck.md) |
+
+### End-effectors
+
+| Configuration | Entry scene | Studio | Guide |
+| --- | --- | --- | --- |
+| asMagiClaw · End-effector | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Read guide](asmagiclaw.md#asmagiclaw-end-effector) |
+| asMagiClaw · Handheld | `scene_handheld_umi.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Read guide](asmagiclaw.md#asmagiclaw-handheld) |
+
+### Quadrupeds
+
+| Configuration | Entry scene | Studio | Guide |
+| --- | --- | --- | --- |
+| asOverDog · Bennett | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](asoverdog.md#asoverdog-bennett) |
+| asOverDog · Planar | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](asoverdog.md#asoverdog-planar) |
+| asOverDog · Spherical | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](asoverdog.md#asoverdog-spherical) |
+
+### Humanoids
+
+| Configuration | Entry scene | Studio | Guide |
+| --- | --- | --- | --- |
+| asRoBallet · Floating-ball balance | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Read guide](asroballet.md) |
 
 ### Workbenches
 

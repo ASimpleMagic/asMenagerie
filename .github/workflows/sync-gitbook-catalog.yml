@@ -6,6 +6,7 @@ on:
     paths:
       - 'studio-samples.json'
       - 'scripts/render_gitbook_catalog.py'
+      - 'gitbook/SUMMARY.md'
       - '.github/workflows/sync-gitbook-catalog.yml'
   workflow_dispatch:
 

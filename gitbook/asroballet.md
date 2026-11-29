@@ -4,7 +4,7 @@ description: Compare the two asRoBallet ball models and run the published balanc
 
 # asRoBallet
 
-asRoBallet is a humanoid ballbot driven by three omni-wheels. The model family shows how two ways of coupling the robot to its ball affect the simulation setup and which controller you can run.
+asRoBallet grew out of asOverDog. Wan et al. reused parts of the quadruped's actuation, computing, and sensing stack in a humanoid chassis driven by three omni-wheels on a ball. The new body shifts the control problem from coordinating foot contacts to maintaining balance through friction at the wheel–ball and ball–floor interfaces. [asOverDog](asoverdog.md) · [asRoBallet paper, Section 2](https://arxiv.org/html/2604.24916#S2)
 
 ![asRoBallet balancing on a freely moving ball in Studio](assets/asroballet.png)
 

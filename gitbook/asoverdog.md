@@ -4,7 +4,7 @@ description: Compare three closed-chain leg mechanisms and run their published g
 
 # asOverDog
 
-asOverDog is a quadruped with three closed-chain leg designs. Each design has a published gait policy. All three use the same body-frame velocity controls in Studio, so you can change the mechanism and compare the response to one command.
+asOverDog brings four-bar mechanisms into a whole-body locomotion study. The quadruped can be built with Bennett, Planar, or Spherical legs. In Studio, run each design's published gait policy with the same body-frame velocity command and compare how the three configurations track it. The papers examine how the leg geometry affects locomotion across tasks and terrain. [Leg design and learning study](https://arxiv.org/abs/2407.01050) · [Energy-efficiency study](https://doi.org/10.1093/jcde/qwad083)
 
 ![The Bennett asOverDog configuration in Studio, showing its spatial leg linkages](assets/asoverdog-bennett.png)
 
@@ -34,6 +34,8 @@ The launch link selects the entry scene and its gait, then pauses at `home`. Use
 | Stand | 0 | 0 | 0 |
 
 Use **Set velocity** to apply a new command while the gait is running. Each example shows the entry, policy, and controls for its trial.
+
+The next robot in this line of research reuses parts of asOverDog's hardware and replaces its legs with a spherical drive. [asRoBallet](asroballet.md) · [asRoBallet paper, Section 2](https://arxiv.org/html/2604.24916#S2)
 
 ## Inspect the project
 

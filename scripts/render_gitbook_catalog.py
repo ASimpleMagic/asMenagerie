@@ -14,10 +14,26 @@ GUIDE_URL = re.compile(
     r"https://docs\.asimplemagic\.com/asmenagerie/([a-z0-9-]+(?:/[a-z0-9-]+)*)/?(#[a-z0-9-]+)?"
 )
 GUIDE_LINK = re.compile(r"\[Read guide\]\(([a-z0-9-]+(?:/[a-z0-9-]+)*\.md)(#[a-z0-9-]+)?\)")
+SIDEBAR_PAGE = re.compile(r"^\* \[[^\]\n]+\]\(([a-z0-9-]+)\.md\)$", re.MULTILINE)
 
 
 def markdown_text(value: str) -> str:
     return re.sub(r"([\\|[\]*_~<>#`])", r"\\\1", value)
+
+
+def samples_in_sidebar_order(path: Path, samples: dict):
+    summary = path.with_name("SUMMARY.md")
+    if not summary.is_file():
+        return samples.items()
+    pages = SIDEBAR_PAGE.findall(summary.read_text(encoding="utf-8"))
+    ranks = {page: index for index, page in enumerate(pages)}
+
+    def rank(item):
+        guide = GUIDE_URL.fullmatch(item[1].get("guide", ""))
+        family = guide[1].partition("/")[0] if guide else ""
+        return ranks.get(family, len(ranks))
+
+    return sorted(samples.items(), key=rank)
 
 
 def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str:
@@ -38,7 +54,7 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
 
     groups = defaultdict(list)
     new_links = set()
-    for sample_id, model in samples.items():
+    for sample_id, model in samples_in_sidebar_order(path, samples):
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", sample_id):
             raise ValueError(f"Invalid Studio sample ID {sample_id!r}")
         studio = model["studio"]
