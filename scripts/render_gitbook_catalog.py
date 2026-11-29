@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 
 
-START = "## Published research systems\n"
+START = "## Studio configurations\n"
 END = "## Run the research models\n"
 STUDIO_URL = "https://asimplemagic.com/?sample="
 GUIDE_URL = re.compile(
@@ -42,7 +42,7 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
     if not isinstance(samples, dict) or not samples:
         raise ValueError("Expected a non-empty catalog keyed by Studio sample ID")
     if source.count(START) != 1 or source.count(END) != 1:
-        raise ValueError("Expected one published research systems section")
+        raise ValueError("Expected one Studio configurations section")
 
     before, rest = source.split(START)
     previous, after = rest.split(END)

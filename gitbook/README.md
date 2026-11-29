@@ -1,25 +1,39 @@
 ---
-description: Browse published research systems, MuJoCo scenes, and workspaces from ASimpleMagic.
+description: Browse representative robots from the Design & Learning Research Group, from published systems to prototypes under development.
 ---
 
 # asMenagerie
 
-Start with how a soft body can sense deformation, then see a related sensing approach in a gripper. Compare learned locomotion across three leg mechanisms before exploring how asRoBallet grew out of asOverDog.
+asMenagerie is the Design & Learning Research Group’s library of representative robotic systems. It brings together published research, current prototypes, and the models you can run in ASimpleMagic Studio. [Experience-Generating Physical Systems](https://ancorasir.com/songcy/research/#rm-systems)
 
 ## Robot families
 
-| Family | Start with | Research question |
+### Published research systems
+
+Start with soft sensing and manipulation, then follow the progression from quadrupedal locomotion to balancing on a ball.
+
+| Family | Research focus | Start in Studio |
 | --- | --- | --- |
-| [asProSoRo](asprosoro.md) | [Cylinder](asprosoro/cylinder.md) | How can a soft module's internal motion reveal its shape and the load on it? |
-| [asMagiClaw](asmagiclaw.md) | [End-effector](asmagiclaw/end-effector.md) | How can the same gripper sense contact during a human demonstration and on a robot? |
-| [asOverDog](asoverdog.md) | [Bennett](asoverdog/bennett.md) | How do different four-bar leg mechanisms affect locomotion? |
-| [asRoBallet](asroballet.md) | [Floating-ball balance](asroballet/floating-ball.md) | How can a learned controller balance and track velocity on a freely moving ball? |
+| [asProSoRo](asprosoro.md) | Use internal motion to estimate the shape and load of soft modules. | [Cylinder](asprosoro/cylinder.md) |
+| [asMagiClaw](asmagiclaw.md) | Use a two-finger tactile gripper for handheld demonstrations and robot-mounted manipulation. | [End-effector](asmagiclaw/end-effector.md) |
+| [asOverDog](asoverdog.md) | Compare how Bennett, Planar, and Spherical leg linkages affect learned locomotion. | [Bennett](asoverdog/bennett.md) |
+| [asRoBallet](asroballet.md) | Reuse parts of asOverDog in a humanoid ballbot and learn to balance and track velocity. | [Floating-ball balance](asroballet/floating-ball.md) |
 
-## Course workbench
+### Under development
 
-Use the [asMagicBrain Platform](asmagicbrain-platform.md) to practice integrating robot components. Start with the [platform and its mounting frames](asmagicbrain-platform/platform-only.md), exercise the reBot arm and LEAP Hand separately, then use the wrist-mounted hand and arm together.
+| System | Research focus | Explore |
+| --- | --- | --- |
+| asFinger | A parametric pusher with a phone as its wrist camera, for a robot arm or a human hand. The project generates printable parts and a MuJoCo model from one configuration. | [Source and documentation](https://github.com/asEmbodiedAISyst/asFinger) · [Design editor](https://asembodiedaisyst.github.io/asFinger/) |
+| asMagicKnife System | A tactile research tool for studying food cutting in handheld demonstrations and robot-arm experiments. | [Research summary](https://ancorasir.com/zhang2027asmagicknife/) |
+| ASimpleDog Series | A quadruped family for studying how limb twist and hip-joint order affect walking, turning, and joint loads across 16 configurations. | [Project site](https://asimpledog.pages.dev/) · [Research summary](https://ancorasir.com/wei2027asimpledogexploring/) |
+| [asMagicBrain Platform](asmagicbrain-platform.md) | A reconfigurable platform that connects the asMagic interface to onboard robot controllers. The Studio workbench covers mounting frames and reBot arm and LEAP Hand assemblies. | [RSS workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/) · [Studio workbench guide](asmagicbrain-platform/platform-only.md) |
 
-## Published research systems
+## Research tools
+
+- **asMagic** records and streams synchronized camera, depth, and motion data on iPhone and iPad. It also controls supported robots. [App Store](https://apps.apple.com/us/app/asmagic/id6661033548)
+- **ASimpleMagic Studio** is the browser workspace for opening, editing, and running the library’s MuJoCo scenes. [Open Studio](https://asimplemagic.com/)
+
+## Studio configurations
 
 ### Soft robots
 
