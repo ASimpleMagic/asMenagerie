@@ -1,0 +1,95 @@
+asFinger
+========
+
+asFinger is released under the MIT License (see LICENSE), except for the third-party material below,
+which keeps its own licence.
+
+Third-party material in this repository
+---------------------------------------
+
+site/public/arms/franka_fr3.glb
+    Baked from the Franka FR3 model of MuJoCo Menagerie (franka_fr3), which derives from Franka Robotics'
+    franka_description. Licensed under the Apache License 2.0; full text in
+    site/public/arms/licenses/franka_fr3.Apache-2.0.txt.
+    Modifications (site/scripts/bake-arms.py): the visual meshes are put in one fixed pose, merged by material,
+    converted to millimetres, written as GLB and compressed.
+
+site/public/arms/ur5e.glb
+    Baked from the UR5e model of MuJoCo Menagerie (universal_robots_ur5e), which derives from the Universal Robots
+    ROS description. Copyright 2018 ROS Industrial Consortium, licensed under the BSD 3-Clause License; full text
+    in site/public/arms/licenses/ur5e.BSD-3-Clause.txt.
+    Modifications: as for the Franka FR3.
+
+site/public/arms/rebot_rs.glb
+    Baked from the meshes of the reBot Arm B601-RS in Seeed-Projects/reBot-DevArm (Rebot_Arm_description/RS).
+    Copyright Seeed Studio, licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal
+    (CERN-OHL-W-2.0); full text in site/public/arms/licenses/rebot_rs.CERN-OHL-W-2.0.txt.
+    Modifications: as for the Franka FR3; in addition the gripper and the gripper connector are left out and the
+    meshes are reduced to about 320 000 triangles.
+
+site/public/arms/unitree_g1.glb
+    Baked from the Unitree G1 model of MuJoCo Menagerie (unitree_g1), which derives from Unitree's
+    unitree_ros g1_description. Copyright 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics"),
+    licensed under the BSD 3-Clause License; full text in site/public/arms/licenses/unitree_g1.BSD-3-Clause.txt.
+    Modifications: as for the Franka FR3; in addition the right rubber hand is left out and the meshes are
+    reduced to about 300 000 triangles.
+
+site/scripts/rebot_no_tool.xml
+    A MuJoCo model of the reBot Arm B601-RS without gripper, gripper connector and tool, generated from the URDF of
+    the same repository (same copyright and licence). It is the input of site/scripts/bake-arms.py for that arm
+    and loads the meshes of that repository, which are not included here.
+
+Third-party material that is downloaded, not included
+-----------------------------------------------------
+
+sim/assets/meshes/b601_rs_official/ (the meshes of the arm for the twin scene, sim/twin.py)
+    Not redistributed here. sim/fetch_arm_meshes.py downloads them, unmodified, from Seeed-Projects/reBot-DevArm
+    (Rebot_Arm_description/RS/meshes) at commit e0a06261f0c38a42e044821476b4ad664cb289ed, with that repository's
+    LICENSE, and checks them against the SHA256SUMS file kept in this repository. Copyright Seeed Studio, licensed
+    under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0).
+
+Meshes designed for this project
+--------------------------------
+
+hardware/assets/fusion_ref/SlideLock_Connector_local.stl
+    The slide-lock MagSafe phone connector (the part `holder` of the configs).
+
+hardware/assets/fusion_ref/RobotTool_fusionworld.stl
+    A reference export of the real tool as it was modelled by hand (the entry `references` of the configs).
+
+Both files are original designs by the author of asFinger, exported from the author's own Autodesk Fusion
+designs. They contain no third-party content and are covered by the licence of this repository (MIT, see
+LICENSE).
+
+Numbers taken from published documents
+--------------------------------------
+
+The iPhone dimensions and lens positions in hardware/configs/ are taken from Apple's dimensional drawings for
+accessory makers. The drawings themselves are not part of this repository.
+
+The flange hole patterns in site/src/data/ are taken from the manufacturers' datasheets and from ISO 9409-1.
+The sources are named beside the data.
+
+The simplified shapes of the reBot gripper connector (parts A and B) in hardware/configs/ follow the dimensions
+of the official STEP files in Seeed-Projects/reBot-DevArm (CERN-OHL-W-2.0); the files themselves are not
+included.
+
+Software bundled into the built website
+---------------------------------------
+
+`npm run build` in site/ copies or bundles these packages into the published site. They are not stored in this
+repository; each keeps its own licence, which is in its package under site/node_modules after `npm ci`.
+
+    Pyodide (with CPython)      Mozilla Public License 2.0 (CPython: PSF License)
+    manifold-3d                 Apache License 2.0
+    three.js                    MIT License
+    React                       MIT License
+    Astro, Starlight            MIT License
+
+The HTML preview that the generator writes (preview.html) loads three.js from a public CDN when it is opened.
+
+Trademarks
+----------
+
+asFinger is an independent project. It is not affiliated with, and not endorsed by, Apple, Seeed Studio,
+Franka Robotics, Universal Robots or Unitree Robotics. iPhone and MagSafe are trademarks of Apple Inc.

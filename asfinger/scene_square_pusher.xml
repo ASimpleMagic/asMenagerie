@@ -1,0 +1,86 @@
+<mujoco model="asFinger · Square pusher">
+  <compiler angle="radian" meshdir="." />
+  <option timestep="0.002" integrator="implicitfast" />
+  <statistic center="-0.044 -0.03 0.068" extent="0.38" />
+  <include file="common/workbench.xml" />
+  <default>
+    <default class="ipush_col">
+      <geom group="3" rgba="0.9 0.4 0.2 0.4" density="0" />
+    </default>
+    <default class="ipush_vis">
+      <geom group="1" contype="0" conaffinity="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="tool_body" file="meshes/square_pusher/tool_body.stl" scale="0.001 0.001 0.001" />
+    <mesh name="holder" file="meshes/square_pusher/holder.stl" scale="0.001 0.001 0.001" />
+    <mesh name="phone" file="meshes/square_pusher/phone.stl" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <body name="carriage" pos="-0.189505346 0 0.045832886">
+      <joint name="slide" type="slide" axis="1 0 0" range="0 0.065" damping="7" />
+      <geom name="fixture_plate" type="box" pos="-0.013 0 0" size="0.012 0.032 0.026" rgba="0.20 0.30 0.38 1" mass="0.08" contype="0" conaffinity="0" />
+      <body name="ipush" quat="0.866025406 0 0.499999997 0">
+        <inertial pos="-0.0266239 -0.0312983 0.054573" mass="0.331951" fullinertia="0.000832438 0.000634296 0.000805336 -0.000125402 9.40052e-05 8.04221e-05" />
+        <geom name="tool_body_c0" class="ipush_col" type="cylinder" size="0.0284 0.005" pos="0 0 0.005" quat="1 0 0 0" />
+        <geom name="tool_body_c1" class="ipush_col" type="box" size="0.005 0.005 0.0903934" pos="0.0511433 0 0.0849169" quat="0.96592583 0 0.25881905 0" />
+        <geom name="tool_body_c2" class="ipush_col" type="box" size="0.007 0.021815 0.0173927" pos="-8.88178e-19 -0.037315 0.0273927" quat="1 0 0 0" />
+        <geom name="tool_body_c3" class="ipush_col" type="box" size="0.003 0.01075 0.01" pos="0 -0.00575 0.02" quat="1 0 0 0" />
+        <geom name="tool_body_c4" class="ipush_col" type="box" size="0.015 0.005 0.022318" pos="-0.00132493 -0.04413 0.0266875" quat="0.21180704 -0.674639 0.674639 -0.21180704" />
+        <geom name="tool_body_c5" class="ipush_col" type="box" size="0.017625 0.015 0.00325" pos="-0.0227193 -0.04413 0.0604631" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="tool_body_c6" class="ipush_col" type="cylinder" size="0.0284 0.00475" pos="0 0 -0.00475" quat="6.123234e-17 -0 -0 -1" />
+        <geom name="tool_body" class="ipush_vis" type="mesh" mesh="tool_body" density="0" rgba="0.541 0.580 0.651 1.0" />
+        <geom name="holder_c0" class="ipush_col" type="box" size="0.0335 0.029 0.0064" pos="-0.034092 -0.04413 0.0712786" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="holder" class="ipush_vis" type="mesh" mesh="holder" density="0" rgba="0.357 0.420 0.549 1.0" />
+        <geom name="phone_c0" class="ipush_col" type="box" size="0.025148 0.075005 0.004375" pos="-0.0432998 -0.041395 0.0648586" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c1" class="ipush_col" type="box" size="0.035925 0.064228 0.004375" pos="-0.0432998 -0.041395 0.0648586" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c2" class="ipush_col" type="cylinder" size="0.010777 0.004375" pos="-0.0576738 0.022833 0.0854938" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c3" class="ipush_col" type="cylinder" size="0.010777 0.004375" pos="-0.0289259 0.022833 0.0442234" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c4" class="ipush_col" type="cylinder" size="0.010777 0.004375" pos="-0.0289259 -0.105623 0.0442234" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c5" class="ipush_col" type="cylinder" size="0.010777 0.004375" pos="-0.0576738 -0.105623 0.0854938" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c6" class="ipush_col" type="cylinder" size="0.0081 0.002215" pos="-0.0502127 9.5615e-19 0.0863122" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c7" class="ipush_col" type="cylinder" size="0.0081 0.002215" pos="-0.0502127 0.01924 0.0863122" quat="0.46283196 -0 -0.88644604 -0" />
+        <geom name="phone_c8" class="ipush_col" type="cylinder" size="0.0081 0.002215" pos="-0.0399301 0.00962 0.0715505" quat="0.32727162 0.626812 -0.626812 -0.32727162" />
+        <geom name="phone" class="ipush_vis" type="mesh" mesh="phone" density="0" rgba="0.169 0.184 0.212 1.0" />
+        <site name="F_robot" pos="0 0 -0.009" quat="6.123234e-17 -0 -0 -1" size="0.002" />
+        <site name="F_adapter" pos="0 0 -0.009" quat="6.123234e-17 -0 -0 -1" size="0.002" />
+        <site name="F_mount" pos="0 0 0" quat="1 0 0 0" size="0.002" />
+        <site name="F_tool" pos="0 0 0.01" quat="1 0 0 0" size="0.002" />
+        <site name="R_rod" pos="0.00789 0 0.01" quat="0.96592583 0 0.25881905 0" size="0.002" />
+        <site name="T_tip" pos="0.09634 0 0.1632" quat="0.96592583 0 0.25881905 0" size="0.002" />
+        <site name="T_tcp" pos="0.09634 0 0.1632" quat="0.96592583 0 0.25881905 0" size="0.002" />
+        <site name="P_phone" pos="-0.0468897 -0.041395 0.062358" quat="0.46283196 -0 -0.88644604 -0" size="0.002" />
+        <site name="B_back" pos="-0.0397099 -0.041395 0.0673592" quat="0.46283196 -0 -0.88644604 -0" size="0.002" />
+        <site name="C_main" pos="-0.0483951 1.17873e-18 0.0875783" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="C_cv" pos="-0.0483951 1.17873e-18 0.0875783" quat="0.626812 -0.32727162 0.32727162 -0.626812" size="0.002" />
+        <site name="C_ultrawide" pos="-0.0483951 0.01924 0.0875783" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="C_ultrawide_cv" pos="-0.0483951 0.01924 0.0875783" quat="0.626812 -0.32727162 0.32727162 -0.626812" size="0.002" />
+        <site name="C_tele" pos="-0.0381125 0.00962 0.0728166" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="C_tele_cv" pos="-0.0381125 0.00962 0.0728166" quat="0.626812 -0.32727162 0.32727162 -0.626812" size="0.002" />
+        <site name="S_lidar" pos="-0.0234403 -0.00055 0.051753" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="L_flash" pos="-0.0234403 0.01979 0.051753" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="C_front" pos="-0.0510822 0.02562 0.0683767" quat="0.626812 -0.32727162 0.32727162 -0.626812" size="0.002" />
+        <site name="C_front_cv" pos="-0.0510822 0.02562 0.0683767" quat="0.32727162 0.626812 -0.626812 -0.32727162" size="0.002" />
+        <site name="S_mount" pos="-0.037046 -0.04413 0.0692209" quat="0.46283196 -0 -0.88644604 -0" size="0.002" />
+        <site name="J_foot" pos="-1.70106e-18 -0.04413 0.0247855" quat="1 0 0 0" size="0.002" />
+        <site name="J_bend" pos="-1.70106e-18 -0.04413 0.0247855" quat="0.69894271 -0.10714054 -0.10714054 0.69894271" size="0.002" />
+        <camera name="C_main" pos="-0.0483951 1.17873e-18 0.0875783" quat="0.32727162 0.626812 -0.626812 -0.32727162" fovy="56.8119" resolution="640 480" />
+        <camera name="C_ultrawide" pos="-0.0483951 0.01924 0.0875783" quat="0.32727162 0.626812 -0.626812 -0.32727162" fovy="88.4" resolution="640 480" />
+        <camera name="C_tele" pos="-0.0381125 0.00962 0.0728166" quat="0.32727162 0.626812 -0.626812 -0.32727162" fovy="14.7913" resolution="640 480" />
+      </body>
+    </body>
+    <geom name="fixture_rail_0" type="box" pos="-0.185505346 -0.018 0.00991644299" size="0.059 0.006 0.00991644299" rgba="0.23 0.38 0.46 1" contype="0" conaffinity="0" />
+    <geom name="fixture_rail_1" type="box" pos="-0.185505346 0.018 0.00991644299" size="0.059 0.006 0.00991644299" rgba="0.23 0.38 0.46 1" contype="0" conaffinity="0" />
+    <body name="target" pos="0.061 0 0.0361">
+      <freejoint name="target_free" />
+      <geom name="target_block" type="box" size="0.024 0.027 0.036" mass="0.064" rgba="0.88 0.52 0.26 1" friction="0.65 0.02 0.002" />
+    </body>
+    <camera name="workbench" pos="0.39 -0.39 0.29" xyaxes="0.639662835 0.768655617 -0 -0.291561381 0.24263269 0.925268252" fovy="39" />
+  </worldbody>
+  <actuator>
+    <position name="push_slide" joint="slide" kp="140" ctrlrange="0 0.065" forcerange="-15 15" />
+  </actuator>
+  <keyframe>
+    <key name="home" ctrl="0" />
+  </keyframe>
+</mujoco>
