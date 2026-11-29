@@ -10,107 +10,103 @@ Start with Cylinder, then compare how the original study’s straight prisms, fo
 
 ## Choose a configuration
 
-Each loop shows the same side-to-side displacement of up to 2 mm in either direction. Select a configuration name to open its guide.
+Each loop shows the same side-to-side displacement of up to 2 mm in either direction. Select a card to open its guide.
 
 ### Original study prototypes
 
-{% columns %}
-{% column width="50%" %}
-**[Cylinder](asprosoro/cylinder.md)**
-
-<figure><img src="assets/asprosoro-cylinder.gif" alt="The soft cylinder bends side to side as its top slides above the fixed base."/></figure>
-
-Bend the soft cylinder from the authors’ released Abaqus template. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder)
-{% endcolumn %}
-
-{% column %}
-**[Dome (reconstruction)](asprosoro/dome.md)**
-
-<figure><img src="assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure>
-
-Shift the crown of a slotted shell while its base stays fixed. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome)
-{% endcolumn %}
-{% endcolumns %}
-
-{% columns %}
-{% column width="50%" %}
-**[Octagonal prism (reconstruction)](asprosoro/octagonal-prism.md)**
-
-<figure><img src="assets/asprosoro-octagonal-prism.gif" alt="The eight-sided prism’s flat faces bend as its upper mount shifts sideways above a fixed lower mount."/></figure>
-
-Watch a solid eight-sided prism bend between flat mounts. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism)
-{% endcolumn %}
-
-{% column %}
-**[Quadrangular prism (reconstruction)](asprosoro/quadrangular-prism.md)**
-
-<figure><img src="assets/asprosoro-quadrangular-prism.gif" alt="The square prism’s broad faces and vertical edges bend as its top moves sideways over a fixed base."/></figure>
-
-Apply the same motion to a solid square prism. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism)
-{% endcolumn %}
-{% endcolumns %}
-
-{% columns %}
-{% column width="50%" %}
-**[Origami (reconstruction)](asprosoro/origami.md)**
-
-<figure><img src="assets/asprosoro-origami.gif" alt="Two bands of triangular folds flex as the upper circular mount shifts above the fixed lower mount."/></figure>
-
-Watch a hollow faceted shell flex at its folds. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami)
-{% endcolumn %}
-
-{% column %}
-**[Omni-neck (original hardware)](asprosoro/omnineck-original-hardware.md)**
-
-<figure><img src="assets/asprosoro-omnineck-original-hardware.gif" alt="The original Omni-neck’s curved ribs bend around the central opening as the upper mount shifts above the fixed base."/></figure>
-
-Bend a mesh generated from the archived soft-body STL. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware)
-{% endcolumn %}
-{% endcolumns %}
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Cylinder</strong></td>
+      <td><figure><img src="assets/asprosoro-cylinder.gif" alt="The soft cylinder bends side to side as its top slides above the fixed base."/></figure></td>
+      <td>Bend the soft cylinder from the authors’ released Abaqus template. <a href="https://asimplemagic.com/?sample=asprosoro-cylinder">Open in Studio</a></td>
+      <td><a href="asprosoro/cylinder.md">Cylinder guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Dome (reconstruction)</strong></td>
+      <td><figure><img src="assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure></td>
+      <td>Shift the crown of a slotted shell while its base stays fixed. <a href="https://asimplemagic.com/?sample=asprosoro-dome">Open in Studio</a></td>
+      <td><a href="asprosoro/dome.md">Dome (reconstruction) guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Octagonal prism (reconstruction)</strong></td>
+      <td><figure><img src="assets/asprosoro-octagonal-prism.gif" alt="The eight-sided prism’s flat faces bend as its upper mount shifts sideways above a fixed lower mount."/></figure></td>
+      <td>Watch a solid eight-sided prism bend between flat mounts. <a href="https://asimplemagic.com/?sample=asprosoro-octagonal-prism">Open in Studio</a></td>
+      <td><a href="asprosoro/octagonal-prism.md">Octagonal prism (reconstruction) guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Quadrangular prism (reconstruction)</strong></td>
+      <td><figure><img src="assets/asprosoro-quadrangular-prism.gif" alt="The square prism’s broad faces and vertical edges bend as its top moves sideways over a fixed base."/></figure></td>
+      <td>Apply the same motion to a solid square prism. <a href="https://asimplemagic.com/?sample=asprosoro-quadrangular-prism">Open in Studio</a></td>
+      <td><a href="asprosoro/quadrangular-prism.md">Quadrangular prism (reconstruction) guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Origami (reconstruction)</strong></td>
+      <td><figure><img src="assets/asprosoro-origami.gif" alt="Two bands of triangular folds flex as the upper circular mount shifts above the fixed lower mount."/></figure></td>
+      <td>Watch a hollow faceted shell flex at its folds. <a href="https://asimplemagic.com/?sample=asprosoro-origami">Open in Studio</a></td>
+      <td><a href="asprosoro/origami.md">Origami (reconstruction) guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Omni-neck (original hardware)</strong></td>
+      <td><figure><img src="assets/asprosoro-omnineck-original-hardware.gif" alt="The original Omni-neck’s curved ribs bend around the central opening as the upper mount shifts above the fixed base."/></figure></td>
+      <td>Bend a mesh generated from the archived soft-body STL. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware">Open in Studio</a></td>
+      <td><a href="asprosoro/omnineck-original-hardware.md">Omni-neck (original hardware) guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Follow-on modules
 
-{% columns %}
-{% column width="50%" %}
-**[MetaFinger](asprosoro/metafinger.md)**
-
-<figure><img src="assets/asprosoro-metafinger.gif" alt="The long MetaFinger body bends sideways as its internal anchor moves and its mounting surface stays fixed."/></figure>
-
-Try a lateral displacement of the finger’s internal anchor. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger)
-{% endcolumn %}
-
-{% column %}
-**[MetaFinger Surf](asprosoro/metafinger-surf.md)**
-
-<figure><img src="assets/asprosoro-metafinger-surf.gif" alt="The surface of MetaFinger Surf flexes along the finger’s length as its internal anchor shifts sideways."/></figure>
-
-Compare the second released finger template under the same anchor displacement. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf)
-{% endcolumn %}
-{% endcolumns %}
-
-{% columns %}
-{% column width="50%" %}
-**[MetaBall](asprosoro/metaball.md)**
-
-<figure><img src="assets/asprosoro-metaball.gif" alt="The rounded MetaBall deforms around its sides as the anchor moves and the base stays fixed."/></figure>
-
-Deform the soft end-of-robot module using its full released mesh. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball)
-{% endcolumn %}
-
-{% column %}
-**[MetaBall coarsened mesh](asprosoro/metaball-coarsened.md)**
-
-<figure><img src="assets/asprosoro-metaball-coarsened.gif" alt="The lower-resolution MetaBall bends from side to side as its anchor moves over a fixed base."/></figure>
-
-Compare the lower-resolution MetaBall mesh under the same displacement. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened)
-{% endcolumn %}
-{% endcolumns %}
-
-**[OmniNeck](asprosoro/omnineck.md)**
-
-<div align="left"><figure><img src="assets/asprosoro-omnineck.gif" alt="The follow-on OmniNeck joint bends sideways as its upper anchor shifts above the fixed lower mount." width="296"/></figure></div>
-
-Deflect the anchor of the compliant neck joint along one axis. [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck)
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>MetaFinger</strong></td>
+      <td><figure><img src="assets/asprosoro-metafinger.gif" alt="The long MetaFinger body bends sideways as its internal anchor moves and its mounting surface stays fixed."/></figure></td>
+      <td>Try a lateral displacement of the finger’s internal anchor. <a href="https://asimplemagic.com/?sample=asprosoro-metafinger">Open in Studio</a></td>
+      <td><a href="asprosoro/metafinger.md">MetaFinger guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>MetaFinger Surf</strong></td>
+      <td><figure><img src="assets/asprosoro-metafinger-surf.gif" alt="The surface of MetaFinger Surf flexes along the finger’s length as its internal anchor shifts sideways."/></figure></td>
+      <td>Compare the second released finger template under the same anchor displacement. <a href="https://asimplemagic.com/?sample=asprosoro-metafinger-surf">Open in Studio</a></td>
+      <td><a href="asprosoro/metafinger-surf.md">MetaFinger Surf guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>MetaBall</strong></td>
+      <td><figure><img src="assets/asprosoro-metaball.gif" alt="The rounded MetaBall deforms around its sides as the anchor moves and the base stays fixed."/></figure></td>
+      <td>Deform the soft end-of-robot module using its full released mesh. <a href="https://asimplemagic.com/?sample=asprosoro-metaball">Open in Studio</a></td>
+      <td><a href="asprosoro/metaball.md">MetaBall guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>MetaBall coarsened mesh</strong></td>
+      <td><figure><img src="assets/asprosoro-metaball-coarsened.gif" alt="The lower-resolution MetaBall bends from side to side as its anchor moves over a fixed base."/></figure></td>
+      <td>Compare the lower-resolution MetaBall mesh under the same displacement. <a href="https://asimplemagic.com/?sample=asprosoro-metaball-coarsened">Open in Studio</a></td>
+      <td><a href="asprosoro/metaball-coarsened.md">MetaBall coarsened mesh guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>OmniNeck</strong></td>
+      <td><figure><img src="assets/asprosoro-omnineck.gif" alt="The follow-on OmniNeck joint bends sideways as its upper anchor shifts above the fixed lower mount."/></figure></td>
+      <td>Deflect the anchor of the compliant neck joint along one axis. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck">Open in Studio</a></td>
+      <td><a href="asprosoro/omnineck.md">OmniNeck guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ![Six original ProSoRo prototypes](assets/asprosoro-prototypes.jpg)
 
