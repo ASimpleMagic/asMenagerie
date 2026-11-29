@@ -1,4 +1,4 @@
-"""Refresh the asMenagerie tables in the published GitBook catalog."""
+"""Refresh the published asMenagerie catalog and model-source index."""
 
 import argparse
 import json
@@ -6,10 +6,14 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+from render_studio_catalog import CAPABILITY_LABELS
+
 
 START = "## Studio configurations\n"
 END = "## Run the research models\n"
 STUDIO_URL = "https://asimplemagic.com/?sample="
+PACKAGE_URL = "https://github.com/ASimpleMagic/asMenagerie/tree/main/"
+SOURCE_URL = re.compile(r"https://[^\s<>(){}\\]+")
 GUIDE_URL = re.compile(
     r"https://docs\.asimplemagic\.com/asmenagerie/([a-z0-9-]+(?:/[a-z0-9-]+)*)/?(#[a-z0-9-]+)?"
 )
@@ -21,6 +25,11 @@ def markdown_text(value: str) -> str:
     return re.sub(r"([\\|[\]*_~<>#`])", r"\\\1", value)
 
 
+def guide_family(model: dict) -> str:
+    guide = GUIDE_URL.fullmatch(model.get("guide", ""))
+    return guide[1].partition("/")[0] if guide else ""
+
+
 def samples_in_sidebar_order(path: Path, samples: dict):
     summary = path.with_name("SUMMARY.md")
     if not summary.is_file():
@@ -28,12 +37,7 @@ def samples_in_sidebar_order(path: Path, samples: dict):
     pages = SIDEBAR_PAGE.findall(summary.read_text(encoding="utf-8"))
     ranks = {page: index for index, page in enumerate(pages)}
 
-    def rank(item):
-        guide = GUIDE_URL.fullmatch(item[1].get("guide", ""))
-        family = guide[1].partition("/")[0] if guide else ""
-        return ranks.get(family, len(ranks))
-
-    return sorted(samples.items(), key=rank)
+    return sorted(samples.items(), key=lambda item: ranks.get(guide_family(item[1]), len(ranks)))
 
 
 def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str:
@@ -66,6 +70,9 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
             value = model[field]
             if not isinstance(value, str) or not value.strip() or value.splitlines() != [value]:
                 raise ValueError(f"{sample_id} needs a single-line {field}")
+        capability = model.get("capability")
+        if not isinstance(capability, str) or capability not in CAPABILITY_LABELS:
+            raise ValueError(f"{sample_id} needs one of these capabilities: {', '.join(CAPABILITY_LABELS)}")
 
         guide = "—"
         match = GUIDE_URL.fullmatch(model.get("guide", ""))
@@ -80,7 +87,7 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
 
         name = markdown_text(f"{model['system']} · {model['configuration']}")
         groups[model["group"]].append(
-            f"| {name} | `{model['entry']}` | [Open in Studio]({studio}) | {guide} |"
+            f"| {name} | {CAPABILITY_LABELS[capability]} | `{model['entry']}` | [Open in Studio]({studio}) | {guide} |"
         )
         new_links.add(studio)
 
@@ -88,13 +95,18 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
     if removed_links:
         raise ValueError("Would remove existing Open in Studio URLs: " + ", ".join(sorted(removed_links)))
 
-    lines = [""]
+    lines = [
+        "",
+        "Use **Visual reference** to inspect geometry and poses, **Interactive controls** to apply manual "
+        "simulation inputs, and **Published policy** to run a released controller.",
+        "",
+    ]
     for group, rows in groups.items():
         lines.extend([
             f"### {markdown_text(group)}",
             "",
-            "| Configuration | Entry scene | Studio | Guide |",
-            "| --- | --- | --- | --- |",
+            "| Configuration | Supported use | Entry scene | Studio | Guide |",
+            "| --- | --- | --- | --- | --- |",
             *rows,
             "",
         ])
@@ -108,19 +120,65 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
     return before + START + "\n".join(lines) + END + after
 
 
+def render_model_sources(catalog: Path, samples: dict) -> str:
+    families = defaultdict(list)
+    for _, model in samples_in_sidebar_order(catalog, samples):
+        families[model["system"]].append(model)
+
+    lines = [
+        "# Model sources",
+        "",
+        "Each package README explains what the model includes and how it was tested. "
+        "Check the package's license and citations before reusing its files.",
+        "",
+        "For reproducible results, cite the model package at the commit or release you tested.",
+        "",
+        "| Research system | Source package | Studio guide |",
+        "| --- | --- | --- |",
+    ]
+    for system, members in families.items():
+        packages = {model["package"] for model in members}
+        guides = {guide_family(model) for model in members}
+        sources = {model["source"] for model in members if "source" in model}
+        if len(packages) != 1 or len(guides) != 1 or len(sources) > 1:
+            raise ValueError(f"{system} needs a consistent package, family guide, and source URL")
+        package = next(iter(packages))
+        family = next(iter(guides))
+        if not re.fullmatch(r"[a-zA-Z0-9_-]+", package):
+            raise ValueError(f"{system} has an invalid model package directory")
+        if not family or not (catalog.parent / f"{family}.md").is_file():
+            raise ValueError(f"{system} needs a local GitBook family guide")
+        url = next(iter(sources), PACKAGE_URL + package)
+        if not isinstance(url, str) or not SOURCE_URL.fullmatch(url):
+            raise ValueError(f"{system} needs a valid HTTPS source URL")
+        title = markdown_text(system)
+        lines.append(f"| {title} | [Model package]({url}) | [{title} in Studio]({family}.md) |")
+    return "\n".join(lines) + "\n"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", required=True, type=Path)
     parser.add_argument("--revision", required=True)
     parser.add_argument("--catalog", required=True, type=Path)
+    parser.add_argument("--sources", type=Path, help="Also generate the GitBook model-source index")
+    parser.add_argument("--check", action="store_true", help="Fail if a requested page needs regeneration")
     args = parser.parse_args()
 
     try:
         current = args.catalog.read_text(encoding="utf-8")
         samples = json.loads(args.manifest.read_text(encoding="utf-8"))
-        generated = render_catalog(args.catalog, current, samples, args.revision)
-        if generated != current:
-            args.catalog.write_text(generated, encoding="utf-8")
+        outputs = {args.catalog: (current, render_catalog(args.catalog, current, samples, args.revision))}
+        if args.sources:
+            if args.sources.resolve() == args.catalog.resolve():
+                raise ValueError("The catalog and model-source index need different paths")
+            index = args.sources.read_text(encoding="utf-8") if args.sources.is_file() else None
+            outputs[args.sources] = (index, render_model_sources(args.catalog, samples))
+        stale = {path: generated for path, (current, generated) in outputs.items() if generated != current}
+        if args.check and stale:
+            raise ValueError("Regenerate: " + ", ".join(str(path) for path in stale))
+        for path, generated in stale.items():
+            path.write_text(generated, encoding="utf-8")
     except (OSError, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"GitBook catalog: {error}\n")
 

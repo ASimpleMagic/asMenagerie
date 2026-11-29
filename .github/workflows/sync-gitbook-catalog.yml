@@ -6,7 +6,11 @@ on:
     paths:
       - 'studio-samples.json'
       - 'scripts/render_gitbook_catalog.py'
+      - 'scripts/render_studio_catalog.py'
+      - 'scripts/test_render_gitbook_catalog.py'
+      - 'gitbook/README.md'
       - 'gitbook/SUMMARY.md'
+      - 'gitbook/model-sources.md'
       - '.github/workflows/sync-gitbook-catalog.yml'
   workflow_dispatch:
 
@@ -29,12 +33,16 @@ jobs:
         with:
           ref: main
 
+      - name: Test the GitBook generators
+        run: python3 -B -m unittest discover -s scripts -p test_render_gitbook_catalog.py
+
       - name: Validate and update the GitBook catalog
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           catalog=gitbook/README.md
+          sources=gitbook/model-sources.md
           for attempt in 1 2 3; do
             if [[ "$attempt" != 1 ]]; then
               git fetch --no-tags --depth=1 origin main
@@ -46,19 +54,20 @@ jobs:
               -F per_page=1 --jq '.[0].sha')"
 
             python3 -B scripts/render_studio_catalog.py --check
-            python3 -B scripts/render_gitbook_catalog.py \
-              --manifest studio-samples.json --revision "$revision" --catalog "$catalog"
+            args=(--manifest studio-samples.json --revision "$revision" --catalog "$catalog" --sources "$sources")
+            python3 -B scripts/render_gitbook_catalog.py "${args[@]}"
+            python3 -B scripts/render_gitbook_catalog.py "${args[@]}" --check
 
-            git diff --check -- "$catalog"
-            if git diff --quiet -- "$catalog"; then
-              echo "The GitBook catalog is current."
+            git add -- "$catalog" "$sources"
+            git diff --cached --check -- "$catalog" "$sources"
+            if git diff --cached --quiet -- "$catalog" "$sources"; then
+              echo "The GitBook catalog and model sources are current."
               exit 0
             fi
 
-            git add -- "$catalog"
             git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m "Update GitBook catalog from asMenagerie $revision"
+              commit -m "Update GitBook catalog and model sources from asMenagerie $revision"
 
             # Refuse to overwrite concurrent GitBook edits. Regenerate from the new tip.
             if git push origin HEAD:refs/heads/main; then
