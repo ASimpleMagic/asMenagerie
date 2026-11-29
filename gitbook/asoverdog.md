@@ -1,5 +1,7 @@
 ---
 description: Compare three closed-chain leg mechanisms and run their published gait policies with the same commands.
+layout:
+  width: wide
 ---
 
 # asOverDog
@@ -8,37 +10,38 @@ asOverDog brings four-bar mechanisms into a whole-body locomotion study. The qua
 
 ## Choose a variant
 
-{% tabs %}
-{% tab title="Bennett" %}
-![asOverDog Bennett walking forward in Studio](assets/showcase/asoverdog-bennett.webp)
+Select a card to open its guide.
 
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)
-{% endtab %}
-
-{% tab title="Planar" %}
-![asOverDog Planar walking forward in Studio](assets/showcase/asoverdog-planar.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)
-{% endtab %}
-
-{% tab title="Spherical" %}
-![asOverDog Spherical walking forward in Studio](assets/showcase/asoverdog-spherical.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
-{% endtab %}
-{% endtabs %}
-
-### asOverDog Bennett
-
-An overconstrained spatial four-bar linkage. Start with a straight-line run in the default variant. [Bennett example](asoverdog/bennett.md) · [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)
-
-### asOverDog Planar
-
-A planar four-bar linkage with parallel joint axes. Inspect the straight leg links and try a lateral velocity command. [Planar example](asoverdog/planar.md) · [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)
-
-### asOverDog Spherical
-
-A spherical four-bar linkage whose hinge axes meet at a common point. Inspect the curved links and apply a turning command. [Spherical example](asoverdog/spherical.md) · [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>asOverDog Bennett</h3></td>
+      <td><figure><img src="assets/showcase/asoverdog-bennett.webp" alt="asOverDog Bennett walking forward in Studio"/></figure></td>
+      <td>An overconstrained spatial four-bar linkage. Start with a straight-line run in the default variant. <a href="https://asimplemagic.com/?sample=asoverdog-bennett">Open in Studio</a></td>
+      <td><a href="asoverdog/bennett.md">Bennett example</a></td>
+    </tr>
+    <tr>
+      <td><h3>asOverDog Planar</h3></td>
+      <td><figure><img src="assets/showcase/asoverdog-planar.webp" alt="asOverDog Planar walking forward in Studio"/></figure></td>
+      <td>A planar four-bar linkage with parallel joint axes. Inspect the straight leg links and try a lateral velocity command. <a href="https://asimplemagic.com/?sample=asoverdog-planar">Open in Studio</a></td>
+      <td><a href="asoverdog/planar.md">Planar example</a></td>
+    </tr>
+    <tr>
+      <td><h3>asOverDog Spherical</h3></td>
+      <td><figure><img src="assets/showcase/asoverdog-spherical.webp" alt="asOverDog Spherical walking forward in Studio"/></figure></td>
+      <td>A spherical four-bar linkage whose hinge axes meet at a common point. Inspect the curved links and apply a turning command. <a href="https://asimplemagic.com/?sample=asoverdog-spherical">Open in Studio</a></td>
+      <td><a href="asoverdog/spherical.md">Spherical example</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Compare the gaits
 

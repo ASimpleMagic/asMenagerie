@@ -31,34 +31,34 @@ Each loop shows the same side-to-side displacement of up to 2 mm in either direc
       <td><a href="asprosoro/cylinder.md">Cylinder guide</a></td>
     </tr>
     <tr>
-      <td><strong>Dome (reconstruction)</strong></td>
+      <td><strong>Dome</strong></td>
       <td><figure><img src="assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure></td>
       <td>Shift the crown of a slotted shell while its base stays fixed. <a href="https://asimplemagic.com/?sample=asprosoro-dome">Open in Studio</a></td>
-      <td><a href="asprosoro/dome.md">Dome (reconstruction) guide</a></td>
+      <td><a href="asprosoro/dome.md">Dome guide</a></td>
     </tr>
     <tr>
-      <td><strong>Octagonal prism (reconstruction)</strong></td>
+      <td><strong>Octagonal prism</strong></td>
       <td><figure><img src="assets/asprosoro-octagonal-prism.gif" alt="The eight-sided prism’s flat faces bend as its upper mount shifts sideways above a fixed lower mount."/></figure></td>
       <td>Watch a solid eight-sided prism bend between flat mounts. <a href="https://asimplemagic.com/?sample=asprosoro-octagonal-prism">Open in Studio</a></td>
-      <td><a href="asprosoro/octagonal-prism.md">Octagonal prism (reconstruction) guide</a></td>
+      <td><a href="asprosoro/octagonal-prism.md">Octagonal prism guide</a></td>
     </tr>
     <tr>
-      <td><strong>Quadrangular prism (reconstruction)</strong></td>
+      <td><strong>Quadrangular prism</strong></td>
       <td><figure><img src="assets/asprosoro-quadrangular-prism.gif" alt="The square prism’s broad faces and vertical edges bend as its top moves sideways over a fixed base."/></figure></td>
       <td>Apply the same motion to a solid square prism. <a href="https://asimplemagic.com/?sample=asprosoro-quadrangular-prism">Open in Studio</a></td>
-      <td><a href="asprosoro/quadrangular-prism.md">Quadrangular prism (reconstruction) guide</a></td>
+      <td><a href="asprosoro/quadrangular-prism.md">Quadrangular prism guide</a></td>
     </tr>
     <tr>
-      <td><strong>Origami (reconstruction)</strong></td>
+      <td><strong>Origami</strong></td>
       <td><figure><img src="assets/asprosoro-origami.gif" alt="Two bands of triangular folds flex as the upper circular mount shifts above the fixed lower mount."/></figure></td>
       <td>Watch a hollow faceted shell flex at its folds. <a href="https://asimplemagic.com/?sample=asprosoro-origami">Open in Studio</a></td>
-      <td><a href="asprosoro/origami.md">Origami (reconstruction) guide</a></td>
+      <td><a href="asprosoro/origami.md">Origami guide</a></td>
     </tr>
     <tr>
-      <td><strong>Omni-neck (original hardware)</strong></td>
+      <td><strong>Original Omni-neck</strong></td>
       <td><figure><img src="assets/asprosoro-omnineck-original-hardware.gif" alt="The original Omni-neck’s curved ribs bend around the central opening as the upper mount shifts above the fixed base."/></figure></td>
       <td>Bend a mesh generated from the archived soft-body STL. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware">Open in Studio</a></td>
-      <td><a href="asprosoro/omnineck-original-hardware.md">Omni-neck (original hardware) guide</a></td>
+      <td><a href="asprosoro/omnineck-original-hardware.md">Original Omni-neck guide</a></td>
     </tr>
   </tbody>
 </table>

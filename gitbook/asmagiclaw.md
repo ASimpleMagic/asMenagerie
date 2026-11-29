@@ -10,27 +10,32 @@ In Studio, start with the fixed end-effector to inspect the four-bar jaw motion.
 
 ## Choose a configuration
 
-{% tabs %}
-{% tab title="End-effector" %}
-![The flange-mounted asMagiClaw opening and closing its jaws in Studio](assets/showcase/asmagiclaw-end-effector.webp)
+Select a card to open its guide.
 
-[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)
-{% endtab %}
-
-{% tab title="Handheld" %}
-![The handheld asMagiClaw with its handle and camera moving in Studio](assets/showcase/asmagiclaw-handheld.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
-{% endtab %}
-{% endtabs %}
-
-### asMagiClaw End-effector
-
-The workbench fixes the flange in place. Open and close the jaws, then inspect the same motion from the phone camera. [End-effector example](asmagiclaw/end-effector.md) · [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)
-
-### asMagiClaw Handheld
-
-The UMI-style workbench adds the handle, trigger, and six-axis pose controls. Lift the assembly and watch the camera move with it. [Handheld example](asmagiclaw/handheld.md) · [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h3>asMagiClaw End-effector</h3></td>
+      <td><figure><img src="assets/showcase/asmagiclaw-end-effector.webp" alt="The flange-mounted asMagiClaw opening and closing its jaws in Studio"/></figure></td>
+      <td>The workbench fixes the flange in place. Open and close the jaws, then inspect the same motion from the phone camera. <a href="https://asimplemagic.com/?sample=asmagiclaw">Open in Studio</a></td>
+      <td><a href="asmagiclaw/end-effector.md">End-effector example</a></td>
+    </tr>
+    <tr>
+      <td><h3>asMagiClaw Handheld</h3></td>
+      <td><figure><img src="assets/showcase/asmagiclaw-handheld.webp" alt="The handheld asMagiClaw with its handle and camera moving in Studio"/></figure></td>
+      <td>The UMI-style workbench adds the handle, trigger, and six-axis pose controls. Lift the assembly and watch the camera move with it. <a href="https://asimplemagic.com/?sample=asmagiclaw-handheld">Open in Studio</a></td>
+      <td><a href="asmagiclaw/handheld.md">Handheld example</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Sources and citation
 
