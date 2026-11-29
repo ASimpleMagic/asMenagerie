@@ -2,6 +2,8 @@
 
 Displacement-controlled MuJoCo 4.0.1 scenes for soft robotic modules. Each scene fixes the lower mounting region and moves the upper mounting region in x using the `lateral_displacement` actuator. In Studio, use **Run** and **Inspector → Controls** to move the anchor by up to 2 mm in either direction. The `neutral` keyframe restores the undeformed state. [ProSoRo Family](https://prosoro.tech/) · [Studio guide](https://docs.asimplemagic.com/asmenagerie/asprosoro/)
 
+Each scene displays a teal surface bound to the original simulation bodies. The accompanying `.skn` file supplies the display geometry while the tetrahedral mesh drives deformation.
+
 ## Converted Abaqus templates
 
 | Configuration | MJCF entry | Nodes | Tetrahedra |
