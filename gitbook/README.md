@@ -10,23 +10,87 @@ asMenagerie is the Design & Learning Research Group’s library of representativ
 
 ### Published research systems
 
-Start with soft sensing and manipulation, then follow the progression from quadrupedal locomotion to balancing on a ball.
+Follow the progression from soft sensing and manipulation to legged locomotion and ball balancing. Each card opens the family guide.
 
-| Family | Research focus | Start in Studio |
-| --- | --- | --- |
-| [asProSoRo](asprosoro.md) | Use internal motion to estimate the shape and load of soft modules. | [Cylinder](asprosoro/cylinder.md) |
-| [asMagiClaw](asmagiclaw.md) | Use a two-finger tactile gripper for handheld demonstrations and robot-mounted manipulation. | [End-effector](asmagiclaw/end-effector.md) |
-| [asOverDog](asoverdog.md) | Compare how Bennett, Planar, and Spherical leg linkages affect learned locomotion. | [Bennett](asoverdog/bennett.md) |
-| [asRoBallet](asroballet.md) | Reuse parts of asOverDog in a humanoid ballbot and learn to balance and track velocity. | [Floating-ball balance](asroballet/floating-ball.md) |
+<table data-view="cards" data-card-size="large">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+      <th data-hidden data-card-cover data-type="files"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>asProSoRo</strong></td>
+      <td>Soft modules that estimate shape and load from internal motion.</td>
+      <td><a href="asprosoro.md">asProSoRo</a></td>
+      <td><a href="assets/asprosoro-prototypes.jpg">Six ProSoRo prototype modules</a></td>
+    </tr>
+    <tr>
+      <td><strong>asMagiClaw</strong></td>
+      <td>A tactile gripper for handheld demonstrations and robot-mounted manipulation.</td>
+      <td><a href="asmagiclaw.md">asMagiClaw</a></td>
+      <td><a href="assets/showcase/asmagiclaw-end-effector.webp">End-effector moving its two jaws in Studio</a></td>
+    </tr>
+    <tr>
+      <td><strong>asOverDog</strong></td>
+      <td>Compare learned locomotion across Bennett, Planar, and Spherical leg designs.</td>
+      <td><a href="asoverdog.md">asOverDog</a></td>
+      <td><a href="assets/showcase/asoverdog-bennett.webp">Bennett quadruped walking in Studio</a></td>
+    </tr>
+    <tr>
+      <td><strong>asRoBallet</strong></td>
+      <td>Balance on a freely moving ball and track a velocity command.</td>
+      <td><a href="asroballet.md">asRoBallet</a></td>
+      <td><a href="assets/showcase/asroballet.webp">Humanoid ballbot balancing and rolling in Studio</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Under development
 
-| System | Research focus | Explore |
-| --- | --- | --- |
-| asFinger | A parametric pusher with a phone as its wrist camera, for a robot arm or a human hand. The project generates printable parts and a MuJoCo model from one configuration. | [Source and documentation](https://github.com/asEmbodiedAISyst/asFinger) · [Design editor](https://asembodiedaisyst.github.io/asFinger/) |
-| asMagicKnife System | A tactile research tool for studying food cutting in handheld demonstrations and robot-arm experiments. | [Research summary](https://ancorasir.com/zhang2027asmagicknife/) |
-| ASimpleDog Series | A quadruped family for studying how limb twist and hip-joint order affect walking, turning, and joint loads across 16 configurations. | [Project site](https://asimpledog.pages.dev/) · [Research summary](https://ancorasir.com/wei2027asimpledogexploring/) |
-| [asMagicBrain Platform](asmagicbrain-platform.md) | A reconfigurable platform that connects the asMagic interface to onboard robot controllers. The Studio workbench covers mounting frames and reBot arm and LEAP Hand assemblies. | [RSS workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/) · [Studio workbench guide](asmagicbrain-platform/platform-only.md) |
+These still previews link to the project material and available workbench examples.
+
+<table data-view="cards" data-card-size="large">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+      <th data-hidden data-card-cover data-type="files"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>asFinger</strong></td>
+      <td>A parametric pusher with a phone as its wrist camera, for robot-mounted and handheld use.</td>
+      <td><a href="https://asembodiedaisyst.github.io/asFinger/editor/">asFinger</a></td>
+      <td><a href="assets/showcase/asfinger.jpg">asFinger simulation twin with a phone mounted on a reBot arm</a></td>
+    </tr>
+    <tr>
+      <td><strong>asMagicKnife System</strong></td>
+      <td>Tactile sensing for food-cutting research with handheld and robot-arm experiments.</td>
+      <td><a href="https://ancorasir.com/zhang2027asmagicknife/">asMagicKnife System</a></td>
+      <td><a href="assets/showcase/asmagicknife.webp">Lab overview of the asMagicKnife research prototype</a></td>
+    </tr>
+    <tr>
+      <td><strong>ASimpleDog Series</strong></td>
+      <td>Sixteen quadruped configurations for studying limb geometry, turning, and joint loads.</td>
+      <td><a href="https://asimpledog.pages.dev/">ASimpleDog Series</a></td>
+      <td><a href="assets/showcase/asimpledog.webp">ASimpleDog limb configurations and terrain simulations</a></td>
+    </tr>
+    <tr>
+      <td><strong>asMagicBrain Platform</strong></td>
+      <td>Onboard control research and a Studio workbench for the reBot arm and LEAP Hand.</td>
+      <td><a href="asmagicbrain-platform.md">asMagicBrain Platform</a></td>
+      <td><a href="assets/asmagicbrain-rebot-leap.png">reBot arm and wrist-mounted LEAP Hand on the Studio workbench</a></td>
+    </tr>
+  </tbody>
+</table>
+
+[asFinger source](https://github.com/asEmbodiedAISyst/asFinger) · [asFinger simulation twin](https://asembodiedaisyst.github.io/asFinger/docs/user/simulation-twin/) · [ASimpleDog research summary](https://ancorasir.com/wei2027asimpledogexploring/) · [asMagicBrain workshop paper](https://ancorasir.com/wei2026asmagicbrainreconfigurable/)
 
 ## Research tools
 
