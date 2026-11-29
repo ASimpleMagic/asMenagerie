@@ -8,42 +8,61 @@ description: The Design & Learning Research Group’s library of published robot
 
 ## Published research systems
 
-<table data-view="cards" data-card-size="large">
-  <thead>
-    <tr>
-      <th></th>
-      <th></th>
-      <th data-hidden data-card-target data-type="content-ref"></th>
-      <th data-hidden data-card-cover data-type="files"></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>asProSoRo</strong></td>
-      <td>Soft modules that estimate shape and load from internal motion.</td>
-      <td><a href="asprosoro.md">asProSoRo</a></td>
-      <td><a href="assets/asprosoro-prototypes.jpg">Six ProSoRo prototype modules</a></td>
-    </tr>
-    <tr>
-      <td><strong>asMagiClaw</strong></td>
-      <td>A tactile gripper for manipulation. Switch between the mounted and handheld previews in the guide.</td>
-      <td><a href="asmagiclaw.md">asMagiClaw</a></td>
-      <td><a href="assets/showcase/asmagiclaw-end-effector.webp">End-effector moving its two jaws in Studio</a></td>
-    </tr>
-    <tr>
-      <td><strong>asOverDog</strong></td>
-      <td>Switch between Bennett, Planar, and Spherical gait previews in the guide.</td>
-      <td><a href="asoverdog.md">asOverDog</a></td>
-      <td><a href="assets/showcase/asoverdog-bennett.webp">Bennett quadruped walking in Studio</a></td>
-    </tr>
-    <tr>
-      <td><strong>asRoBallet</strong></td>
-      <td>Balance on a freely moving ball and track a velocity command.</td>
-      <td><a href="asroballet.md">asRoBallet</a></td>
-      <td><a href="assets/showcase/asroballet.webp">Humanoid ballbot balancing and rolling in Studio</a></td>
-    </tr>
-  </tbody>
-</table>
+### asProSoRo
+
+Soft modules that estimate shape and load from internal motion. [Family guide](asprosoro.md)
+
+![Six ProSoRo prototype modules](assets/asprosoro-prototypes.jpg)
+
+### asMagiClaw
+
+A two-finger tactile gripper for robot-mounted manipulation and handheld demonstrations. [Family guide](asmagiclaw.md)
+
+{% tabs %}
+{% tab title="End-effector" %}
+![The flange-mounted asMagiClaw opening and closing its jaws in Studio](assets/showcase/asmagiclaw-end-effector.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)
+{% endtab %}
+
+{% tab title="Handheld" %}
+![The handheld asMagiClaw with its handle and camera moving in Studio](assets/showcase/asmagiclaw-handheld.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
+{% endtab %}
+{% endtabs %}
+
+### asOverDog
+
+Three leg linkages illustrate how mechanism geometry shapes a quadruped’s gait. [Family guide](asoverdog.md)
+
+{% tabs %}
+{% tab title="Bennett" %}
+![asOverDog Bennett walking forward in Studio](assets/showcase/asoverdog-bennett.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)
+{% endtab %}
+
+{% tab title="Planar" %}
+![asOverDog Planar walking forward in Studio](assets/showcase/asoverdog-planar.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)
+{% endtab %}
+
+{% tab title="Spherical" %}
+![asOverDog Spherical walking forward in Studio](assets/showcase/asoverdog-spherical.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
+{% endtab %}
+{% endtabs %}
+
+### asRoBallet
+
+A humanoid that balances on a freely moving ball while tracking a velocity command. [Family guide](asroballet.md)
+
+![asRoBallet balancing and rolling in Studio](assets/showcase/asroballet.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asroballet)
 
 ## Research platforms and tools <a href="#research-tools" id="research-tools"></a>
 
