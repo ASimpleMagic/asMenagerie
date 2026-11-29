@@ -8,9 +8,21 @@ asMagiClaw uses the same two-finger gripper for handheld demonstrations and robo
 
 In Studio, start with the fixed end-effector to inspect the four-bar jaw motion. Then move the handheld assembly and watch the rear camera move with it. The simulations use a rigid contact approximation at the fingertips.
 
-![The handheld asMagiClaw with its trigger, white handle, and iPhone 12 Pro in Studio](assets/asmagiclaw-handheld.png)
-
 ## Choose a configuration
+
+{% tabs %}
+{% tab title="End-effector" %}
+![The flange-mounted asMagiClaw opening and closing its jaws in Studio](assets/showcase/asmagiclaw-end-effector.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)
+{% endtab %}
+
+{% tab title="Handheld" %}
+![The handheld asMagiClaw with its handle and camera moving in Studio](assets/showcase/asmagiclaw-handheld.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
+{% endtab %}
+{% endtabs %}
 
 ### asMagiClaw End-effector
 

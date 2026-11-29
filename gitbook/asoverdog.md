@@ -6,9 +6,27 @@ description: Compare three closed-chain leg mechanisms and run their published g
 
 asOverDog brings four-bar mechanisms into a whole-body locomotion study. The quadruped can be built with Bennett, Planar, or Spherical legs. In Studio, run each design's published gait policy with the same body-frame velocity command and compare how the three configurations track it. The papers examine how the leg geometry affects locomotion across tasks and terrain. [Leg design and learning study](https://arxiv.org/abs/2407.01050) · [Energy-efficiency study](https://doi.org/10.1093/jcde/qwad083)
 
-![The Bennett asOverDog configuration in Studio, showing its spatial leg linkages](assets/asoverdog-bennett.png)
-
 ## Choose a variant
+
+{% tabs %}
+{% tab title="Bennett" %}
+![asOverDog Bennett walking forward in Studio](assets/showcase/asoverdog-bennett.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)
+{% endtab %}
+
+{% tab title="Planar" %}
+![asOverDog Planar walking forward in Studio](assets/showcase/asoverdog-planar.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)
+{% endtab %}
+
+{% tab title="Spherical" %}
+![asOverDog Spherical walking forward in Studio](assets/showcase/asoverdog-spherical.webp)
+
+[Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
+{% endtab %}
+{% endtabs %}
 
 ### asOverDog Bennett
 

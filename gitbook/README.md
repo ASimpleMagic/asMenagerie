@@ -26,13 +26,13 @@ description: The Design & Learning Research Group’s library of published robot
     </tr>
     <tr>
       <td><strong>asMagiClaw</strong></td>
-      <td>A tactile gripper for handheld demonstrations and robot-mounted manipulation.</td>
+      <td>A tactile gripper for manipulation. Switch between the mounted and handheld previews in the guide.</td>
       <td><a href="asmagiclaw.md">asMagiClaw</a></td>
       <td><a href="assets/showcase/asmagiclaw-end-effector.webp">End-effector moving its two jaws in Studio</a></td>
     </tr>
     <tr>
       <td><strong>asOverDog</strong></td>
-      <td>Compare learned locomotion across Bennett, Planar, and Spherical leg designs.</td>
+      <td>Switch between Bennett, Planar, and Spherical gait previews in the guide.</td>
       <td><a href="asoverdog.md">asOverDog</a></td>
       <td><a href="assets/showcase/asoverdog-bennett.webp">Bennett quadruped walking in Studio</a></td>
     </tr>
