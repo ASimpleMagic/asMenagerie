@@ -102,8 +102,8 @@ These still previews link to the projects and their research materials.
     </tr>
     <tr>
       <td><strong>asMagicKnife System</strong></td>
-      <td>Tactile sensing for food-cutting research with handheld and robot-arm experiments.</td>
-      <td><a href="https://ancorasir.com/zhang2027asmagicknife/">asMagicKnife System</a></td>
+      <td>Vision-based deformation sensing for handheld food-cutting demonstrations and a reBot-mounted setup.</td>
+      <td><a href="asmagicknife.md">asMagicKnife guide</a></td>
       <td><a href="assets/showcase/asmagicknife.webp">Lab overview of the asMagicKnife research prototype</a></td>
     </tr>
     <tr>
@@ -148,6 +148,8 @@ These still previews link to the projects and their research materials.
 | asFinger · Pad pusher with TPU tip and e-skin pocket | `scene_pad_tactile.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tactile) | [Read guide](asfinger/pad-tactile.md) |
 | asFinger · Round pusher with reBot RS flange | `scene_rebot_rs_flange.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-rs-flange) | [Read guide](asfinger/rebot-rs-flange.md) |
 | asFinger · reBot B601-RS simulation twin | `twin/scene_rebot_twin.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-twin) | [Read guide](asfinger/rebot-twin.md) |
+| asMagicKnife System · Handheld | `scene_handheld.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-handheld) | [Read guide](asmagicknife/handheld.md) |
+| asMagicKnife System · Robot-arm mounted | `scene_arm_visual.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted) | [Read guide](asmagicknife/robot-arm-mounted.md) |
 
 ### Quadrupeds
 
@@ -173,7 +175,7 @@ These still previews link to the projects and their research materials.
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at faf2026](https://github.com/ASimpleMagic/asMenagerie/blob/faf202642a5c125e2f013986d1efecb7ac5df9cd/studio-samples.json)
+[View studio-samples.json at a586b2b](https://github.com/ASimpleMagic/asMenagerie/blob/a586b2b5d2213618308526b72127c1c9b8dbcccf/studio-samples.json)
 
 ## Run the research models
 
