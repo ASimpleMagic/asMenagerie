@@ -22,7 +22,7 @@ description: The Design & Learning Research Group’s library of published robot
       <td><strong>asProSoRo</strong></td>
       <td>Soft modules that estimate shape and load from internal motion.</td>
       <td><a href="asprosoro.md">asProSoRo</a></td>
-      <td><a href="assets/asprosoro-prototypes.jpg">Six ProSoRo prototype modules</a></td>
+      <td><a href="assets/asprosoro-origami.gif">The Origami soft shell flexes in Studio</a></td>
     </tr>
     <tr>
       <td><strong>asMagiClaw</strong></td>
@@ -104,13 +104,13 @@ Open a card for the project guide and research links.
       <td><strong>asMagicKnife System</strong></td>
       <td>Vision-based deformation sensing for handheld food-cutting demonstrations and a reBot-mounted setup.</td>
       <td><a href="asmagicknife.md">asMagicKnife guide</a></td>
-      <td><a href="assets/showcase/asmagicknife.webp">Lab overview of the asMagicKnife research prototype</a></td>
+      <td><a href="assets/showcase/asmagicknife-handheld.webp">Studio camera orbit around the asMagicKnife handheld assembly</a></td>
     </tr>
     <tr>
       <td><strong>ASimpleDog Series</strong></td>
       <td>Compare sixteen nominal quadruped stances across the side- and front-mounted assemblies.</td>
       <td><a href="asimpledog.md">ASimpleDog Series guide</a></td>
-      <td><a href="assets/showcase/asimpledog.webp">ASimpleDog limb configurations and terrain simulations</a></td>
+      <td><a href="assets/showcase/asimpledog-side-mounted.webp">Studio camera orbit around the side-mounted ASimpleDog assembly</a></td>
     </tr>
   </tbody>
 </table>
