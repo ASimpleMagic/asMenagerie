@@ -6,7 +6,7 @@ description: Compare the ProSoRo soft robotic modules and run their deformation 
 
 asProSoRo explores how a soft structure can sense its own deformation. In the physical devices, an internal camera tracks a marker as the body bends. Han et al. use the marker's motion to estimate the load at the base and the shape of the module. [ProSoRo Family](https://prosoro.tech/) · [Han et al.](https://doi.org/10.1002/aisy.202500444)
 
-Start with Cylinder, then compare how the original study’s straight prisms, folded shell, compliant joint, and slotted dome bend under the same displacement command. The follow-on modules apply the exercise to tactile fingers, an end-of-robot module, and a compliant joint. [Research, hardware, and datasets](asprosoro/research-and-hardware.md)
+Start with Cylinder, then compare how straight prisms, a folded shell, and a slotted dome bend under the same displacement command. The Omni-neck pair shows how the compliant joint evolved. The follow-on finger and ball modules apply the same exercise to tactile fingertips and end-of-robot sensing. [Research, hardware, and datasets](asprosoro/research-and-hardware.md)
 
 ## Choose a configuration
 
@@ -31,12 +31,6 @@ Each loop shows the same side-to-side displacement of up to 2 mm in either direc
       <td><a href="asprosoro/cylinder.md">Cylinder guide</a></td>
     </tr>
     <tr>
-      <td><strong>Dome</strong></td>
-      <td><figure><img src="assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure></td>
-      <td>Shift the crown of a slotted shell while its base stays fixed. <a href="https://asimplemagic.com/?sample=asprosoro-dome">Open in Studio</a></td>
-      <td><a href="asprosoro/dome.md">Dome guide</a></td>
-    </tr>
-    <tr>
       <td><strong>Octagonal prism</strong></td>
       <td><figure><img src="assets/asprosoro-octagonal-prism.gif" alt="The eight-sided prism’s flat faces bend as its upper mount shifts sideways above a fixed lower mount."/></figure></td>
       <td>Watch a solid eight-sided prism bend between flat mounts. <a href="https://asimplemagic.com/?sample=asprosoro-octagonal-prism">Open in Studio</a></td>
@@ -55,10 +49,39 @@ Each loop shows the same side-to-side displacement of up to 2 mm in either direc
       <td><a href="asprosoro/origami.md">Origami guide</a></td>
     </tr>
     <tr>
+      <td><strong>Dome</strong></td>
+      <td><figure><img src="assets/asprosoro-dome.gif" alt="Ribs between the dome’s slots flex as the crown shifts sideways over the fixed ring."/></figure></td>
+      <td>Shift the crown of a slotted shell while its base stays fixed. <a href="https://asimplemagic.com/?sample=asprosoro-dome">Open in Studio</a></td>
+      <td><a href="asprosoro/dome.md">Dome guide</a></td>
+    </tr>
+  </tbody>
+</table>
+
+### Omni-neck variants
+
+Compare the original hardware and the follow-on joint under the same displacement.
+
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
       <td><strong>Original Omni-neck</strong></td>
       <td><figure><img src="assets/asprosoro-omnineck-original-hardware.gif" alt="The original Omni-neck’s curved ribs bend around the central opening as the upper mount shifts above the fixed base."/></figure></td>
       <td>Bend a mesh generated from the archived soft-body STL. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware">Open in Studio</a></td>
       <td><a href="asprosoro/omnineck-original-hardware.md">Original Omni-neck guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>OmniNeck</strong></td>
+      <td><figure><img src="assets/asprosoro-omnineck.gif" alt="The follow-on OmniNeck joint bends sideways as its upper anchor shifts above the fixed lower mount."/></figure></td>
+      <td>Deflect the anchor of the compliant neck joint along one axis. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck">Open in Studio</a></td>
+      <td><a href="asprosoro/omnineck.md">OmniNeck guide</a></td>
     </tr>
   </tbody>
 </table>
@@ -98,12 +121,6 @@ Each loop shows the same side-to-side displacement of up to 2 mm in either direc
       <td><figure><img src="assets/asprosoro-metaball-coarsened.gif" alt="The lower-resolution MetaBall bends from side to side as its anchor moves over a fixed base."/></figure></td>
       <td>Compare the lower-resolution MetaBall mesh under the same displacement. <a href="https://asimplemagic.com/?sample=asprosoro-metaball-coarsened">Open in Studio</a></td>
       <td><a href="asprosoro/metaball-coarsened.md">MetaBall coarsened mesh guide</a></td>
-    </tr>
-    <tr>
-      <td><strong>OmniNeck</strong></td>
-      <td><figure><img src="assets/asprosoro-omnineck.gif" alt="The follow-on OmniNeck joint bends sideways as its upper anchor shifts above the fixed lower mount."/></figure></td>
-      <td>Deflect the anchor of the compliant neck joint along one axis. <a href="https://asimplemagic.com/?sample=asprosoro-omnineck">Open in Studio</a></td>
-      <td><a href="asprosoro/omnineck.md">OmniNeck guide</a></td>
     </tr>
   </tbody>
 </table>

@@ -324,6 +324,19 @@
     "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck-original-hardware",
     "capability": "interactive-controls"
   },
+  "asprosoro-omnineck": {
+    "system": "asProSoRo",
+    "configuration": "OmniNeck",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo OmniNeck",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "83a9b0be0f01a621d6de1aed06d8217751df24c3",
+    "entry": "scene_omnineck.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck",
+    "capability": "interactive-controls"
+  },
   "asprosoro-metafinger": {
     "system": "asProSoRo",
     "configuration": "MetaFinger",
@@ -374,19 +387,6 @@
     "entry": "scene_metaball_coarsened.xml",
     "studio": "https://asimplemagic.com/?sample=asprosoro-metaball-coarsened",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball-coarsened",
-    "capability": "interactive-controls"
-  },
-  "asprosoro-omnineck": {
-    "system": "asProSoRo",
-    "configuration": "OmniNeck",
-    "group": "Soft robots",
-    "package": "asprosoro",
-    "projectName": "asProSoRo OmniNeck",
-    "archive": "assets/asprosoro-studio.zip",
-    "archiveRevision": "83a9b0be0f01a621d6de1aed06d8217751df24c3",
-    "entry": "scene_omnineck.xml",
-    "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck",
-    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck",
     "capability": "interactive-controls"
   },
   "asmagicbrain-platform": {
