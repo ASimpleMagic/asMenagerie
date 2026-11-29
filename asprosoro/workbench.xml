@@ -1,4 +1,7 @@
 <mujocoinclude>
+  <custom>
+    <numeric name="filament.ao.enabled" data="0"/>
+  </custom>
   <asset>
     <texture name="background" type="skybox" builtin="gradient"
              rgb1=".34 .43 .51" rgb2=".18 .23 .29" width="128" height="256"/>
@@ -8,7 +11,7 @@
               reflectance="0" specular=".1"/>
   </asset>
   <worldbody>
-    <light name="workbench_light" directional="true" pos="0 0 1" dir="-.2 .2 -1"
+    <light name="workbench_light" directional="true" castshadow="false" pos="0 0 1" dir="-.2 .2 -1"
            ambient=".25 .25 .25" diffuse=".8 .8 .8"/>
     <geom name="floor" type="plane" size=".7 .7 .01" material="floor"
           contype="0" conaffinity="0"/>
