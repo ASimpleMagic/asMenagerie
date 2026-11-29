@@ -1,0 +1,48 @@
+{
+  "project": "Original-study Omni-neck hardware",
+  "paper": "https://doi.org/10.1002/aisy.202500444",
+  "hardware_guide": "https://sites.google.com/view/prosoro-hardware",
+  "drive": "https://drive.google.com/drive/folders/1RevC7MZpQZ_LJiHtaRHkNJbVw2S0oEpt",
+  "source_release": "https://github.com/ASimpleMagic/asMenagerie/releases/tag/asprosoro-sources-2026-11-28",
+  "archive_sha256": "3cfdc0ebaa140000b23e59d9ecb4d77bdcec69ff2d1cb0dc98aef631ef4d48bd",
+  "files": {
+    "bottom_frame_1.STL": {
+      "sha256": "4e95042a75e022ddf4f139d411998a65cb78e1fa30ec0c373a0d771ed75908f3",
+      "bytes": 6103084,
+      "entry": "hardware/original/omni-neck/bottom_frame_1.STL",
+      "official_file_url": "https://drive.google.com/file/d/1P4UhIdsKn_ZA_e4PkgpAbEs10wTqNpWd/view?usp=drivesdk"
+    },
+    "bottom_frame_2.STL": {
+      "sha256": "580f40477dee9467d62c851193c717b6888b01bb276e80dbfa186242f1709c29",
+      "bytes": 112884,
+      "entry": "hardware/original/omni-neck/bottom_frame_2.STL",
+      "official_file_url": "https://drive.google.com/file/d/17K1EZWuFsGpsiaRRO9pDa8MPXk8RDWcg/view?usp=drivesdk"
+    },
+    "bottom_frame_3.STL": {
+      "sha256": "0209423ad8e3c3eee6e4358c058ac49770e36ac671384da11f689b15b2610177",
+      "bytes": 137784,
+      "entry": "hardware/original/omni-neck/bottom_frame_3.STL",
+      "official_file_url": "https://drive.google.com/file/d/15KmOEsZn2FDUehtUJ7h5Tul58oEt9swM/view?usp=drivesdk"
+    },
+    "metastructure.STL": {
+      "sha256": "516337d91ac51f5469a4dbed497eba76b30769b36799ef07fac23eed0a39cb6e",
+      "bytes": 2482784,
+      "entry": "hardware/original/omni-neck/metastructure.STL",
+      "official_file_url": "https://drive.google.com/file/d/1lE1O5sdAOuNmkP3BUyMKnXVoxAPmnjcI/view?usp=drivesdk",
+      "model_source": "source/original-study/omnineck/metastructure.STL"
+    },
+    "mounting_base.STL": {
+      "sha256": "12779e8ccb427b9f9dc8f9cdab62b0a25419c308f1447685b82a810d2ae3e627",
+      "bytes": 315384,
+      "entry": "hardware/original/omni-neck/mounting_base.STL",
+      "official_file_url": "https://drive.google.com/file/d/1tWeMMZyC2I0mSOHfQoaWR9wAuoOoCcpJ/view?usp=drivesdk"
+    },
+    "top_frame.STL": {
+      "sha256": "be7aa39886fa4b160140d71cc2d795aa81cd07b89d7575f318b95d6dbf0815a3",
+      "bytes": 4087784,
+      "entry": "hardware/original/omni-neck/top_frame.STL",
+      "official_file_url": "https://drive.google.com/file/d/1PZQ89VAfhFO9r_zOEZ3DvelZvkA-9zfs/view?usp=drivesdk"
+    }
+  },
+  "hardware_archive": "https://github.com/ASimpleMagic/asMenagerie/releases/download/asprosoro-sources-2026-11-28/asprosoro-hardware-source.zip"
+}

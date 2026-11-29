@@ -1,0 +1,30 @@
+{
+  "source_sha256": "516337d91ac51f5469a4dbed497eba76b30769b36799ef07fac23eed0a39cb6e",
+  "source_triangles": 49654,
+  "simplified_triangles": 1000,
+  "vertices": 2005,
+  "tetrahedra": 6856,
+  "source_volume_mm3": 39510.37821463411,
+  "mesh_volume_mm3": 39610.3656772787,
+  "source_genus": 9,
+  "simplified_genus": 9,
+  "fixed_vertices": 399,
+  "driven_vertices": 460,
+  "estimated_clamp_band_mm": 0.6,
+  "mujoco": "4.0.1",
+  "young_pa": 2873300.0,
+  "paper_shear_pa": 974000.0,
+  "poisson_assumption": 0.475,
+  "actuator_endpoints_mm": [
+    1.9538201336005687,
+    -1.9544996898775298
+  ],
+  "max_free_vertex_displacements_mm": [
+    1.9617915349222954,
+    1.964117136258652
+  ],
+  "max_residual_displacement_mm": 8.070587001477446e-09,
+  "minimum_tetrahedron_volume_ratio": 0.9723698171137267,
+  "zero_warnings": true,
+  "repeatable_after_reset": true
+}

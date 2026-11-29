@@ -1,0 +1,170 @@
+{
+  "project": "ProSoRo original-study geometry reconstructions",
+  "paper": "https://doi.org/10.1002/aisy.202500444",
+  "project_page": "https://prosoro.github.io/",
+  "prototype_photo": "https://prosoro.github.io/images/prototype.jpg",
+  "source_archive": "https://github.com/ASimpleMagic/asMenagerie/releases/tag/asprosoro-sources-2026-11-28",
+  "model_folder": "https://github.com/ASimpleMagic/asMenagerie/tree/main/asprosoro",
+  "scene_sources": {
+    "scene_octagonal_prism.xml": {
+      "source_surface": "source/original-study/prisms/octagonal_prism.stl",
+      "sha256": "a10350621a89a2bd24237075da66f593662c748ede93d4608291de6488425561",
+      "surface_generator": "source/original-study/prisms/build_prisms.py"
+    },
+    "scene_quadrangular_prism.xml": {
+      "source_surface": "source/original-study/prisms/quadrangular_prism.stl",
+      "sha256": "8ee8f1e8d62aef58df463c762be19c673a251f37f1c88030f881047f8393e0fc",
+      "surface_generator": "source/original-study/prisms/build_prisms.py"
+    },
+    "scene_origami.xml": {
+      "source_surface": "source/original-study/origami/origami.stl",
+      "sha256": "402833da3eeae8fc0f90f564a56532937d340486dd560b0adb87e7ebcd281e91",
+      "surface_generator": "source/original-study/origami/build_origami.py"
+    },
+    "scene_dome.xml": {
+      "source_surface": "source/original-study/dome/dome.stl",
+      "sha256": "3b825b50d66b8c364db8269cca9e0638f503dd4ee91b6bdc8b6966fdb1ebb50e",
+      "surface_generator": "source/original-study/dome/build_dome_stl.py"
+    }
+  },
+  "geometry_estimates": {
+    "prisms": {
+      "octagonal_prism": {
+        "file": "source/original-study/prisms/octagonal_prism.stl",
+        "status": "source-informed reconstruction",
+        "units": "mm",
+        "axis": "Z up",
+        "polygon_sides": 8,
+        "height_mm": 40.0,
+        "across_corners_mm": 40.0,
+        "across_flats_mm": 36.95518130045147,
+        "vertices": 514,
+        "triangles": 1024,
+        "signed_volume_mm3": 45254.83381986736,
+        "sha256": "a10350621a89a2bd24237075da66f593662c748ede93d4608291de6488425561"
+      },
+      "quadrangular_prism": {
+        "file": "source/original-study/prisms/quadrangular_prism.stl",
+        "status": "source-informed reconstruction",
+        "units": "mm",
+        "axis": "Z up",
+        "polygon_sides": 4,
+        "height_mm": 40.0,
+        "across_corners_mm": 40.0,
+        "across_flats_mm": 28.284271247461902,
+        "vertices": 450,
+        "triangles": 896,
+        "signed_volume_mm3": 31999.999983645932,
+        "sha256": "8ee8f1e8d62aef58df463c762be19c673a251f37f1c88030f881047f8393e0fc"
+      }
+    },
+    "origami": {
+      "kind": "Source-informed Origami geometric reconstruction",
+      "sources": {
+        "project_photo": {
+          "url": "https://prosoro.github.io/images/prototype.jpg",
+          "sha256": "57f0e49bd771fdd1f559fb0d4b1012bc5773e560333e93a37c179d3a57d864b3"
+        },
+        "journal_article": {
+          "url": "https://doi.org/10.1002/aisy.202500444",
+          "figures": [
+            "Figure 1(a)",
+            "Figure 1(c)"
+          ],
+          "sha256_of_archived_pdf": "1d29d5708d37504f982351547df039a319f36842b9923e4940dc0b52a0162e89"
+        },
+        "supporting_information": {
+          "url": "https://doi.org/10.1002/aisy.202500444",
+          "figures": [
+            "Figure S2(d)",
+            "Table S1"
+          ],
+          "sha256_of_archived_pdf": "49fb1ea1ada7331ed50a18b329f5ba14557fb76700d8c03163a42b71a78c72a6"
+        },
+        "scale_reference": {
+          "part": "Original-study Omni-neck metastructure.STL",
+          "diameter_mm": 72,
+          "sha256": "516337d91ac51f5469a4dbed497eba76b30769b36799ef07fac23eed0a39cb6e"
+        }
+      },
+      "stl_sha256": "402833da3eeae8fc0f90f564a56532937d340486dd560b0adb87e7ebcd281e91",
+      "geometry": {
+        "units": "mm",
+        "up_axis": "Z",
+        "bounds_mm": [
+          [
+            -36,
+            -36,
+            0
+          ],
+          [
+            36,
+            36,
+            40
+          ]
+        ],
+        "end_bore_diameter_mm": 40,
+        "fold_facets": 8,
+        "fold_phase_deg": 22.5,
+        "surface_vertices": 272,
+        "surface_triangles": 544,
+        "volume_mm3": 51496.203455187795,
+        "watertight": true,
+        "consistent_winding": true,
+        "connected_components": 1,
+        "genus": 1
+      }
+    },
+    "dome": {
+      "name": "ProSoRo Dome",
+      "provenance": "Figure-based reconstruction",
+      "units": "millimetres",
+      "up_axis": "Z",
+      "sources": [
+        {
+          "url": "https://prosoro.github.io/",
+          "reference": "Photographs of the six prototypes",
+          "observation": "The Dome has an annular base and long tapered openings between its curved ribs."
+        },
+        {
+          "url": "https://github.com/ASimpleMagic/asMenagerie/blob/1b3819d1e75b0791390abcec10242b62bdf9f990/gitbook/assets/asprosoro-prototypes.jpg",
+          "reference": "The 2000 by 940 pixel photo used for scale",
+          "observation": "Dominant-color silhouette bounds were approximately 210 by 127 pixels for the blue Dome and 211 by 126 pixels for the orange Omni-neck. The nearly frontal photograph supports a common scale and leaves perspective uncertainty."
+        },
+        {
+          "url": "https://github.com/ASimpleMagic/asMenagerie/releases/tag/asprosoro-sources-2026-11-28",
+          "reference": "Archived Omni-neck metastructure.STL",
+          "observation": "The STL bounding extents are 72 by 40 by 72 mm, with the 40 mm axis vertical."
+        },
+        {
+          "url": "https://doi.org/10.1002/aisy.202500444",
+          "reference": "Supporting Figure S2(f) and Table S1",
+          "observation": "The reference images show the ribs, dome curvature and a small crown opening. Table S1 lists the Dome material as polyurethane 70A with an incompressible Neo-Hookean model, C10 of 0.487 MPa and D1 of 0."
+        }
+      ],
+      "geometry_assumptions": {
+        "nominal_base_diameter_mm": 72,
+        "height_mm": 40,
+        "main_shell_thickness_mm": 3.2,
+        "base_wall_thickness_mm": 5,
+        "slots_assumed": 8,
+        "slot_width_degrees_away_from_ends": 18,
+        "outer_slot_lower_extent_mm": 6.6,
+        "outer_slot_upper_extent_mm": 35.4,
+        "crown_hole_diameter_mm": 5,
+        "fixed_mount_plane_mm": 0,
+        "driven_mount_plane_mm": 40,
+        "construction": "Truncated ellipsoidal outer and inner surfaces form a hollow dome with repeated oval-ended vents. Flat annular mounting surfaces approximate the base and upper loading region."
+      },
+      "surface": {
+        "file": "source/original-study/dome/dome.stl",
+        "generator": "source/original-study/dome/build_dome_stl.py",
+        "sha256": "3b825b50d66b8c364db8269cca9e0638f503dd4ee91b6bdc8b6966fdb1ebb50e",
+        "vertices": 2128,
+        "triangles": 4288,
+        "watertight": true,
+        "connected_components": 1
+      }
+    }
+  }
+}
