@@ -11,6 +11,7 @@ Browse robot families in order of modeling scope, from controlling a single tool
 | Family | Start with | What the examples add |
 | --- | --- | --- |
 | [asMagiClaw](asmagiclaw.md) | [End-effector](asmagiclaw/end-effector.md) | Control the jaws, then move the handheld tool and its camera together. |
+| [asProSoRo](asprosoro.md) | [Cylinder](asprosoro/cylinder.md) | Hold the base fixed and move a reference anchor to deform the soft body. |
 | [asRoBallet](asroballet.md) | [Floating-ball balance](asroballet/floating-ball.md) | Run a balance policy, command a velocity, and compare two ball models. |
 | [asOverDog](asoverdog.md) | [Bennett](asoverdog/bennett.md) | Compare three closed-chain leg designs using the same gait command. |
 | [asMagicBrain Platform](asmagicbrain-platform.md) | [Platform only](asmagicbrain-platform/platform-only.md) | Inspect the mounting frames, exercise the arm and hand separately, then use both on the same bench. |
@@ -53,10 +54,6 @@ These tables are generated from the shared asMenagerie catalog.
 ## Run the research models
 
 In a desktop browser, choose **Open in Studio** to load the matching scene as a guest. The main editor’s MuJoCo Live 4.0.1 WebAssembly simulator opens paused. For asRoBallet and asOverDog, click **Run policy** below **Entry model** to start the published ONNX policy.
-
-## Research archive
-
-[**asProSoRo**](asprosoro.md) brings together the original ProSoRo study, the MetaFinger, MetaBall, and OmniNeck releases, and the hardware, software, and data used in the research.
 
 ## Browse and preview the catalogs
 

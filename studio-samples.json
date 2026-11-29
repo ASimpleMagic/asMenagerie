@@ -83,6 +83,78 @@
     "studio": "https://asimplemagic.com/?sample=asmagiclaw-handheld",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asmagiclaw/"
   },
+  "asprosoro-cylinder": {
+    "system": "asProSoRo",
+    "configuration": "Cylinder",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo Cylinder",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_cylinder.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-cylinder",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/cylinder"
+  },
+  "asprosoro-metafinger": {
+    "system": "asProSoRo",
+    "configuration": "MetaFinger",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo MetaFinger",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_metafinger.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-metafinger",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger"
+  },
+  "asprosoro-metafinger-surf": {
+    "system": "asProSoRo",
+    "configuration": "MetaFinger Surf",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo MetaFinger Surf",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_metafinger_surf.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-metafinger-surf",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metafinger-surf"
+  },
+  "asprosoro-metaball": {
+    "system": "asProSoRo",
+    "configuration": "MetaBall",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo MetaBall",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_metaball.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-metaball",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball"
+  },
+  "asprosoro-metaball-coarsened": {
+    "system": "asProSoRo",
+    "configuration": "MetaBall coarsened mesh",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo MetaBall coarsened mesh",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_metaball_coarsened.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-metaball-coarsened",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/metaball-coarsened"
+  },
+  "asprosoro-omnineck": {
+    "system": "asProSoRo",
+    "configuration": "OmniNeck",
+    "group": "Soft robots",
+    "package": "asprosoro",
+    "projectName": "asProSoRo OmniNeck",
+    "archive": "assets/asprosoro-studio.zip",
+    "archiveRevision": "06faf457f274c15f0831a8d715379bcdf541ba97",
+    "entry": "scene_omnineck.xml",
+    "studio": "https://asimplemagic.com/?sample=asprosoro-omnineck",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asprosoro/omnineck"
+  },
   "asmagicbrain-platform": {
     "system": "asMagicBrain Platform",
     "configuration": "Platform only",

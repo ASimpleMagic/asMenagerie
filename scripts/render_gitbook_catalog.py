@@ -11,9 +11,9 @@ START = "## Published research systems\n"
 END = "## Run the research models\n"
 STUDIO_URL = "https://asimplemagic.com/?sample="
 GUIDE_URL = re.compile(
-    r"https://docs\.asimplemagic\.com/asmenagerie/([a-z0-9-]+)/?(#[a-z0-9-]+)?"
+    r"https://docs\.asimplemagic\.com/asmenagerie/([a-z0-9-]+(?:/[a-z0-9-]+)*)/?(#[a-z0-9-]+)?"
 )
-GUIDE_LINK = re.compile(r"\[Read guide\]\(([a-z0-9-]+\.md)(#[a-z0-9-]+)?\)")
+GUIDE_LINK = re.compile(r"\[Read guide\]\(([a-z0-9-]+(?:/[a-z0-9-]+)*\.md)(#[a-z0-9-]+)?\)")
 
 
 def markdown_text(value: str) -> str:
@@ -55,7 +55,7 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
         match = GUIDE_URL.fullmatch(model.get("guide", ""))
         if match:
             filename = match[1] + ".md"
-            if path.with_name(filename).is_file():
+            if (path.parent / filename).is_file():
                 previous_guide = existing_links.get(studio)
                 anchor = match[2] or ""
                 if not anchor and previous_guide and previous_guide[1] == filename:
