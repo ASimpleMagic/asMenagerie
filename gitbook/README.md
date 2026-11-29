@@ -130,7 +130,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asProSoRo · Quadrangular prism | Interactive controls | `scene_quadrangular_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism) | [Read guide](asprosoro/quadrangular-prism.md) |
 | asProSoRo · Origami | Interactive controls | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](asprosoro/origami.md) |
 | asProSoRo · Dome | Interactive controls | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](asprosoro/dome.md) |
-| asProSoRo · Omni-neck (original hardware) | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](asprosoro/omnineck-original-hardware.md) |
+| asProSoRo · Original Omni-neck | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](asprosoro/omnineck-original-hardware.md) |
 | asProSoRo · MetaFinger | Interactive controls | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](asprosoro/metafinger.md) |
 | asProSoRo · MetaFinger Surf | Interactive controls | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](asprosoro/metafinger-surf.md) |
 | asProSoRo · MetaBall | Interactive controls | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](asprosoro/metaball.md) |
@@ -180,7 +180,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at fceed53](https://github.com/ASimpleMagic/asMenagerie/blob/fceed533881979a2a63f54b11de305a6c78911ac/studio-samples.json)
+[View studio-samples.json at cc22365](https://github.com/ASimpleMagic/asMenagerie/blob/cc22365b823acc4972a0af9d6ce6d2a6a18ac82a/studio-samples.json)
 
 ## Run the research models
 
