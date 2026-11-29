@@ -163,23 +163,59 @@ def make_scene(key, mesh):
     return root
 
 
+def binding_sha256(model, flex):
+    binding = {
+        "flex": {name: flex.attrib[name] for name in ("dim", "body", "vertex", "element")},
+        "frames": [body.attrib for body in model.findall("./worldbody/body")],
+    }
+    return hashlib.sha256(json.dumps(binding, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def render_display_scene(key, model, asset):
+    stem = key.replace("-", "_")
+    skin_file = ROOT / f"{stem}_display.skn"
+    deformable = model.find("deformable")
+    flex = deformable.find("flex")
+    if binding_sha256(model, flex) != asset["bindingSha256"]:
+        raise ValueError(f"Stale display skin for {key}. Rebuild {skin_file.name} for the regenerated flex and body frames.")
+    if not skin_file.is_file():
+        raise ValueError(f"Missing display skin for {key}: {skin_file.name}")
+    if hashlib.sha256(skin_file.read_bytes()).hexdigest() != asset["sha256"]:
+        raise ValueError(f"Display skin checksum changed for {key}: {skin_file.name}")
+    flex.attrib = {"group": "5", **flex.attrib}
+    skin = ET.SubElement(deformable, "skin", name=asset["name"], file=skin_file.name,
+                         rgba=".26 .65 .77 1", group="0")
+    ET.indent(model, space="  ")
+    # Match the published skin tag's compact closing delimiter.
+    tag = ET.tostring(skin, encoding="unicode")
+    xml = ET.tostring(model, encoding="unicode").replace(tag, tag.replace(" />", "/>", 1), 1)
+    return xml + "\n", skin_file
+
+
 def main():
     sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    display = json.loads((ROOT / "display-skins.json").read_text(encoding="utf-8"))
+    if sources.keys() != display.keys():
+        raise ValueError("Display skin bindings must cover the same follow-on scenes as sources.json")
     assets = {"workbench.xml": ROOT / "workbench.xml", "sources.json": ROOT / "sources.json"}
+    scenes = {}
     for key, info in sources.items():
         model = make_scene(key, read_template(ROOT / "source" / f"{key}.inp", info))
-        ET.indent(model, space="  ")
         scene = ROOT / f"scene_{key.replace('-', '_')}.xml"
-        scene.write_text(ET.tostring(model, encoding="unicode") + "\n", encoding="utf-8")
+        xml, skin = render_display_scene(key, model, display[key])
+        scenes[scene] = xml
         assets[scene.name] = scene
+        assets[skin.name] = skin
         assets[f"{info['license']}.txt"] = ROOT / "source" / info["license"]
+    for scene, xml in scenes.items():
+        scene.write_text(xml, encoding="utf-8")
         print(scene.name)
 
     with ZipFile(ARCHIVE, "w") as archive:
         for name in sorted(assets):
             item = ZipInfo(name)
             item.external_attr = 0o100644 << 16
-            archive.writestr(item, assets[name].read_bytes(), compress_type=ZIP_DEFLATED)
+            archive.writestr(item, assets[name].read_bytes(), compress_type=ZIP_DEFLATED, compresslevel=9)
 
 
 if __name__ == "__main__":

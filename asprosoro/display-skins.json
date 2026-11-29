@@ -1,0 +1,32 @@
+{
+  "cylinder": {
+    "name": "cylinder display surface",
+    "bindingSha256": "057560b43484a2e02cd48c8ed5304f9c9df64fc9c3b7de20523994eeedeef50d",
+    "sha256": "61e0a09591ca85bb8ebe75f5125e1183073a3ac47f8e22e9416803ea8df2220c"
+  },
+  "metafinger": {
+    "name": "metafinger display surface",
+    "bindingSha256": "ed906d37247197f949465d2e904185c3a2f87101028468240a94b125665d4509",
+    "sha256": "64600ba42c8f2f26794d85a9b8ce44cc3f2d931e8c9065256ca8ccc492791150"
+  },
+  "metafinger-surf": {
+    "name": "metafinger_surf display surface",
+    "bindingSha256": "62d5b75f3f0d58e415381243756b804b1854c39d58164793d455fdddd5e2087c",
+    "sha256": "80f0a1e748d66e9e54246e1a8800ef16bf68d69db15e74da16205b7a14f192ec"
+  },
+  "metaball": {
+    "name": "metaball display surface",
+    "bindingSha256": "a3fc04ec0a4c344fddf0cb5b451c5a1f15f188cc4063d542d13a8bd54a0005b9",
+    "sha256": "e0c6b6aa0a2dcdf58a1284f85b512843392e17d5cc139ba9ac37f9931aea21a4"
+  },
+  "metaball-coarsened": {
+    "name": "metaball_coarsened display surface",
+    "bindingSha256": "372d1d06958f1590e5ccb0e5a02c3401d9c22376c8fc5952b6d25c7cf3025e22",
+    "sha256": "27d509f570299ecff1cb9cabc8512eabaca3f11091003d002efc2d54e089af3f"
+  },
+  "omnineck": {
+    "name": "omnineck_display",
+    "bindingSha256": "312ffb2f70c61f325dbbadf74ee60b22e968c4839852f67972d5dd7606730e8e",
+    "sha256": "ab38482d213400cc71a6c2bca487d9611d750711ca4aff670d968ba653920dc7"
+  }
+}
