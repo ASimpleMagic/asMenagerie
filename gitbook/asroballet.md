@@ -10,12 +10,12 @@ asRoBallet grew out of asOverDog. Wan et al. reused parts of the quadruped's act
 
 ## Choose a configuration
 
-| Configuration | Entry scene | What to explore |
-| --- | --- | --- |
-| [Floating-ball balance](asroballet/floating-ball.md) | `scene.xml` | The ball has its own free joint. Wheel and floor contacts couple it to the robot. Run the published station-keeping and velocity-tracking policies. |
-| [Ball-joint variant](asroballet/ball-joint.md) | `scene_ball_joint.xml` | A spherical joint connects the ball to the base. Inspect the joint and the model hierarchy in the simulator. |
+| Configuration | Entry scene | What to explore | Studio |
+| --- | --- | --- | --- |
+| [Floating-ball balance](asroballet/floating-ball.md) | `scene.xml` | The ball has its own free joint. Wheel and floor contacts couple it to the robot. Run the published station-keeping and velocity-tracking policies. | [Open in Studio](https://asimplemagic.com/?sample=asroballet) |
+| [Ball-joint variant](asroballet/ball-joint.md) | `scene_ball_joint.xml` | A spherical joint connects the ball to the base. Inspect the joint and try the manual controls. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) |
 
-Both scenes are in the same Studio project. The launch link selects **Floating-ball balance** and starts it paused at `upright`. [Open in Studio](https://asimplemagic.com/?sample=asroballet)
+Both links use the same project and select the scene shown in the table. **Floating-ball balance** starts paused at `upright`.
 
 ## Compare the models
 

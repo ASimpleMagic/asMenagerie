@@ -1,14 +1,5 @@
 [
   {
-    "system": "asRoBallet",
-    "configuration": "Ball-joint variant",
-    "category": "Humanoids",
-    "availability": "Select scene in Studio",
-    "entry": "scene_ball_joint.xml",
-    "guide": "asroballet/ball-joint.md",
-    "sample": "asroballet"
-  },
-  {
     "system": "asMagic App",
     "category": "Software",
     "availability": "App or tool",

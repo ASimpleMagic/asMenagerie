@@ -32,6 +32,7 @@ for (const [id, expected] of Object.entries(catalog)) {
   assert.equal(launch.label, expected.system + " · " + expected.configuration, id + " picker label");
   assert.equal(launch.entry, expected.entry, id + " entry scene");
   assert.equal(launch.studio, expected.studio, id + " launch URL");
+  assert.equal(launch.capability, expected.capability, id + " supported use");
   assert.equal(Boolean(launch.requirePolicy), Boolean(expected.requirePolicy), id + " policy flag");
   const archive = expected.archiveRevision + ":" + expected.archive;
   const archiveURL = "https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/" +
@@ -49,9 +50,8 @@ for (const [id, expected] of Object.entries(catalog)) {
   const files = await loadLinkedSample(launch);
   assert.equal(requests, 1, id + " archive requests");
   assert.ok(files.get(expected.entry)?.byteLength, id + " entry scene is missing or empty");
-  if (expected.requirePolicy) {
-    assert.ok(policyProject(files, expected.entry), id + " has no usable controller manifest");
-  }
+  assert.equal(Boolean(policyProject(files, expected.entry)), Boolean(expected.requirePolicy),
+    id + " controller availability differs from the catalog");
 }
 console.log("Studio loader verified " + catalogSamples.size + " launch URLs and pinned project archives.");
 """
