@@ -10,75 +10,57 @@ description: The Design & Learning Research Group’s library of published robot
 
 ### Sensing and manipulation
 
-{% columns %}
-{% column %}
-#### [asProSoRo](asprosoro.md)
-
-Soft modules that sense their shape and load.
-
-![Six ProSoRo prototype modules](assets/asprosoro-prototypes.jpg)
-{% endcolumn %}
-
-{% column %}
-#### [asMagiClaw](asmagiclaw.md)
-
-A tactile gripper for robots and handheld use.
-
-{% tabs %}
-{% tab title="End-effector" %}
-![The flange-mounted asMagiClaw opening and closing its jaws in Studio](assets/showcase/asmagiclaw-end-effector.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)
-{% endtab %}
-
-{% tab title="Handheld" %}
-![The handheld asMagiClaw with its handle and camera moving in Studio](assets/showcase/asmagiclaw-handheld.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
-{% endtab %}
-{% endtabs %}
-{% endcolumn %}
-{% endcolumns %}
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+      <th data-hidden data-card-cover data-type="files"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>asProSoRo</strong></td>
+      <td>Soft modules that sense their shape and load.</td>
+      <td><a href="asprosoro.md">asProSoRo</a></td>
+      <td><a href="assets/asprosoro-prototypes.jpg">Six ProSoRo prototype modules</a></td>
+    </tr>
+    <tr>
+      <td><strong>asMagiClaw</strong></td>
+      <td>A tactile gripper with End-effector and Handheld configurations.</td>
+      <td><a href="asmagiclaw.md">asMagiClaw</a></td>
+      <td><a href="assets/showcase/asmagiclaw-end-effector.webp">The flange-mounted asMagiClaw opens and closes its jaws</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Locomotion and balance
 
-{% columns %}
-{% column %}
-#### [asOverDog](asoverdog.md)
-
-Three leg linkages for comparing quadruped gaits.
-
-{% tabs %}
-{% tab title="Bennett" %}
-![asOverDog Bennett walking forward in Studio](assets/showcase/asoverdog-bennett.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)
-{% endtab %}
-
-{% tab title="Planar" %}
-![asOverDog Planar walking forward in Studio](assets/showcase/asoverdog-planar.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)
-{% endtab %}
-
-{% tab title="Spherical" %}
-![asOverDog Spherical walking forward in Studio](assets/showcase/asoverdog-spherical.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
-{% endtab %}
-{% endtabs %}
-{% endcolumn %}
-
-{% column %}
-#### [asRoBallet](asroballet.md)
-
-A humanoid ballbot that balances and tracks velocity.
-
-![asRoBallet balancing and rolling in Studio](assets/showcase/asroballet.webp)
-
-[Open in Studio](https://asimplemagic.com/?sample=asroballet)
-{% endcolumn %}
-{% endcolumns %}
+<table data-view="cards" data-card-size="medium">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+      <th data-hidden data-card-cover data-type="files"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>asOverDog</strong></td>
+      <td>Compare the gaits of the Bennett, Planar, and Spherical variants.</td>
+      <td><a href="asoverdog.md">asOverDog</a></td>
+      <td><a href="assets/showcase/asoverdog-bennett.webp">The Bennett quadruped walks in Studio</a></td>
+    </tr>
+    <tr>
+      <td><strong>asRoBallet</strong></td>
+      <td>A humanoid ballbot that balances and tracks velocity.</td>
+      <td><a href="asroballet.md">asRoBallet</a></td>
+      <td><a href="assets/showcase/asroballet.webp">asRoBallet balances and rolls in Studio</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Research platforms and tools <a href="#research-tools" id="research-tools"></a>
 
