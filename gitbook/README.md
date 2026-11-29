@@ -131,11 +131,11 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asProSoRo · Origami | Interactive controls | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](asprosoro/origami.md) |
 | asProSoRo · Dome | Interactive controls | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](asprosoro/dome.md) |
 | asProSoRo · Original Omni-neck | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](asprosoro/omnineck-original-hardware.md) |
+| asProSoRo · OmniNeck | Interactive controls | `scene_omnineck.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck) | [Read guide](asprosoro/omnineck.md) |
 | asProSoRo · MetaFinger | Interactive controls | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](asprosoro/metafinger.md) |
 | asProSoRo · MetaFinger Surf | Interactive controls | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](asprosoro/metafinger-surf.md) |
 | asProSoRo · MetaBall | Interactive controls | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](asprosoro/metaball.md) |
 | asProSoRo · MetaBall coarsened mesh | Interactive controls | `scene_metaball_coarsened.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened) | [Read guide](asprosoro/metaball-coarsened.md) |
-| asProSoRo · OmniNeck | Interactive controls | `scene_omnineck.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck) | [Read guide](asprosoro/omnineck.md) |
 
 ### End-effectors
 
@@ -180,7 +180,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at cc22365](https://github.com/ASimpleMagic/asMenagerie/blob/cc22365b823acc4972a0af9d6ce6d2a6a18ac82a/studio-samples.json)
+[View studio-samples.json at 3565604](https://github.com/ASimpleMagic/asMenagerie/blob/356560449cf3ebe4b0d77bbfc15556df9343e976/studio-samples.json)
 
 ## Run the research models
 
