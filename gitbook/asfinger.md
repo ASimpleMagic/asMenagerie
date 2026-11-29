@@ -58,7 +58,7 @@ Select a card to open its guide.
     </tr>
     <tr>
       <td><h3>reBot B601-RS simulation twin</h3></td>
-      <td><figure><img src="assets/showcase/asfinger.jpg" alt="The phone-equipped round pusher mounted on the reBot arm in the simulation twin"/></figure></td>
+      <td><figure><img src="assets/showcase/asfinger-rebot-twin.webp" alt="Studio camera orbit around the reBot arm and its phone-equipped round pusher"/></figure></td>
       <td>Move the mounted tool with six joint controls and compare the operator, overhead, and wrist views. <a href="https://asimplemagic.com/?sample=asfinger-rebot-twin">Open in Studio</a></td>
       <td><a href="asfinger/rebot-twin.md">reBot B601-RS simulation twin guide</a></td>
     </tr>

@@ -24,25 +24,25 @@ Select a card to open its guide.
   <tbody>
     <tr>
       <td><h3>Platform only</h3></td>
-      <td><figure><img src="assets/asmagicbrain-platform.png" alt="The optical plate, upright enclosure, and rear laptop in Studio"/></figure></td>
+      <td><figure><img src="assets/showcase/asmagicbrain-platform.webp" alt="Studio camera orbit around the workbench, showing its optical plate, upright enclosure, and rear laptop"/></figure></td>
       <td>Fixed workbench geometry and mounting reference sites. <code>scene.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-platform">Open in Studio</a></td>
       <td><a href="asmagicbrain-platform/platform-only.md">Platform only guide</a></td>
     </tr>
     <tr>
       <td><h3>reBot arm</h3></td>
-      <td><figure><img src="assets/asmagicbrain-rebot.png" alt="The reBot arm and parallel gripper mounted on the workbench"/></figure></td>
+      <td><figure><img src="assets/showcase/asmagicbrain-rebot.webp" alt="Studio camera orbit around the workbench-mounted reBot arm and its parallel gripper"/></figure></td>
       <td>Six-axis Seeed B601-RS arm with a coupled parallel gripper. <code>scene_rebot.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-rebot">Open in Studio</a></td>
       <td><a href="asmagicbrain-platform/rebot-arm.md">reBot arm guide</a></td>
     </tr>
     <tr>
       <td><h3>Standalone LEAP Hand</h3></td>
-      <td><figure><img src="assets/asmagicbrain-leap.png" alt="The right LEAP Hand on its fixed workbench mount"/></figure></td>
+      <td><figure><img src="assets/showcase/asmagicbrain-leap.webp" alt="Studio camera orbit around the right LEAP Hand on its fixed workbench mount"/></figure></td>
       <td>Right LEAP Hand on a fixed mount with 16 actuated finger joints. <code>scene_leap.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-leap">Open in Studio</a></td>
       <td><a href="asmagicbrain-platform/standalone-leap-hand.md">Standalone LEAP Hand guide</a></td>
     </tr>
     <tr>
       <td><h3>reBot arm with wrist-mounted LEAP Hand</h3></td>
-      <td><figure><img src="assets/asmagicbrain-rebot-leap.png" alt="The right LEAP Hand mounted on the reBot wrist"/></figure></td>
+      <td><figure><img src="assets/showcase/asmagicbrain-rebot-leap.webp" alt="Studio camera orbit around the reBot arm with the right LEAP Hand attached at its wrist"/></figure></td>
       <td>Six arm axes and a right LEAP Hand on the thumb-up wrist adapter. <code>scene_rebot_leap.xml</code> · <a href="https://asimplemagic.com/?sample=asmagicbrain-rebot-leap">Open in Studio</a></td>
       <td><a href="asmagicbrain-platform/rebot-with-leap-hand.md">reBot arm with wrist-mounted LEAP Hand guide</a></td>
     </tr>
