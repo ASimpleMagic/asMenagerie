@@ -1,0 +1,65 @@
+<mujoco model="ASimpleDog · F-C0">
+  <compiler angle="radian" />
+  <include file="common/workbench.xml" />
+  <statistic extent="0.92" center="-0.0245351975815 6.15012326408e-06 0.220031600592" />
+  <asset>
+    <mesh name="geometry_17" file="meshes/geometry_17.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_18" file="meshes/geometry_18.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_19" file="meshes/geometry_19.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_20" file="meshes/geometry_20.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_21" file="meshes/geometry_21.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_22" file="meshes/geometry_22.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_23" file="meshes/geometry_23.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_24" file="meshes/geometry_24.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_25" file="meshes/geometry_25.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_26" file="meshes/geometry_26.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_27" file="meshes/geometry_27.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_28" file="meshes/geometry_28.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_29" file="meshes/geometry_29.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_30" file="meshes/geometry_30.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_31" file="meshes/geometry_31.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_32" file="meshes/geometry_32.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_33" file="meshes/geometry_33.obj" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <body name="atlas_stance">
+      <geom name="part_00" type="mesh" mesh="geometry_17" pos="0 0 0.349999991904" xyaxes="1 0 0 0 1 0" rgba="0.737254901961 0.780392156863 0.8 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_01" type="mesh" mesh="geometry_18" pos="0.174 0.0749999999998 0.349999991904" xyaxes="-5.69206744217e-15 -0.0494599747634 0.998776106491 1.85139651449e-16 -0.998776106491 -0.0494599747634" rgba="0.929411764706 0.549019607843 0.517647058824 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_02" type="mesh" mesh="geometry_19" pos="0.0984876458119 -0.0093435848277 0.536824940883" xyaxes="0.579112624735 0.0403221232517 -0.814249773871 -1.14338438941e-16 0.998776106491 0.0494599747635" rgba="0.462745098039 0.745098039216 0.525490196078 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_03" type="mesh" mesh="geometry_20" pos="0.234 0.159895969051 0.354204089759" xyaxes="0.579112624735 0.0403221232517 -0.814249773871 4.90391299658e-14 -0.998776106491 -0.0494599747634" rgba="0.439215686275 0.682352941176 0.890196078431 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_04" type="mesh" mesh="geometry_21" pos="-0.236 0.0749999999998 0.349999991904" xyaxes="-5.69206745506e-15 -0.0494598668622 0.998776111834 1.85139658711e-16 -0.998776111834 -0.0494598668622" rgba="0.929411764706 0.549019607843 0.517647058824 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_05" type="mesh" mesh="geometry_22" pos="-0.311512422412 -0.00934356224739 0.536824901591" xyaxes="0.579112916291 0.0403220250421 -0.814249571373 -1.14338465137e-16 0.998776111834 0.0494598668623" rgba="0.462745098039 0.745098039216 0.525490196078 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_06" type="mesh" mesh="geometry_23" pos="-0.176 0.159895969506 0.354204080587" xyaxes="0.579112916291 0.0403220250421 -0.814249571373 4.90391175387e-14 -0.998776111834 -0.0494598668622" rgba="0.439215686275 0.682352941176 0.890196078431 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_07" type="mesh" mesh="geometry_24" pos="0.174 -0.0750000000002 0.349999991904" xyaxes="5.70418164073e-15 -0.0494599636013 -0.998776107043 1.40410250682e-13 0.998776107043 -0.0494599636013" rgba="0.929411764706 0.549019607843 0.517647058824 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_08" type="mesh" mesh="geometry_25" pos="0.369512422412 -0.00952716428672 0.155756095847" xyaxes="-0.579112916291 0.0403221039083 0.814249567468 -2.19001790782e-14 -0.998776107043 0.0494599636013" rgba="0.462745098039 0.745098039216 0.525490196078 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_09" type="mesh" mesh="geometry_26" pos="0.234 -0.159895969099 0.35420408881" xyaxes="-0.579112916291 0.0403221039083 0.814249567468 -4.74156258545e-14 0.998776107043 -0.0494599636013" rgba="0.439215686275 0.682352941176 0.890196078431 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_10" type="mesh" mesh="geometry_27" pos="0.0331244171158 0.139044292497 0.444644879075" xyaxes="-0.877903073838 0.0236833341278 -0.478252331548 -2.40266899607e-15 -0.998776106491 -0.0494599747635" rgba="0.913725490196 0.780392156863 0.411764705882 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_11" type="mesh" mesh="geometry_28" pos="-0.376875541463 0.139044305606 0.444644813916" xyaxes="-0.877903073838 0.0236832824606 -0.478252334106 -2.2963455188e-15 -0.998776111834 -0.0494598668623" rgba="0.913725490196 0.780392156863 0.411764705882 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_12" type="mesh" mesh="geometry_29" pos="-0.0827587643728 -0.142170496745 0.381515494019" xyaxes="0.877903016756 0.023683333959 0.478252436338 1.47114490165e-13 0.998776107043 -0.0494599636012" rgba="0.913725490196 0.780392156863 0.411764705882 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_13" type="mesh" mesh="geometry_30" pos="-0.236 -0.0750000000002 0.349999991904" xyaxes="5.70418163933e-15 -0.0494599524391 -0.998776107596 1.40410250683e-13 0.998776107596 -0.0494599524391" rgba="0.929411764706 0.549019607843 0.517647058824 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_14" type="mesh" mesh="geometry_31" pos="-0.0404876230706 -0.00952716371386 0.155756064309" xyaxes="-0.57911272192 0.0403221016374 0.814249705821 -2.19001717758e-14 -0.998776107596 0.0494599524391" rgba="0.462745098039 0.745098039216 0.525490196078 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_15" type="mesh" mesh="geometry_32" pos="-0.176 -0.159895969146 0.354204087862" xyaxes="-0.57911272192 0.0403221016374 0.814249705821 -4.74156345389e-14 0.998776107596 -0.0494599524391" rgba="0.439215686275 0.682352941176 0.890196078431 1" contype="0" conaffinity="0" group="1" />
+      <geom name="part_16" type="mesh" mesh="geometry_33" pos="-0.49275875766 -0.142170493362 0.381515568697" xyaxes="0.87790313092 0.0236833182617 0.478252227551 1.47114509283e-13 0.998776107596 -0.049459952439" rgba="0.913725490196 0.780392156863 0.411764705882 1" contype="0" conaffinity="0" group="1" />
+      <site name="joint_marker_01" pos="0.1755 0.0749999999998 0.349999991904" rgba="0.929411764706 0.549019607843 0.517647058824 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_02" pos="0.234 0.111455327887 0.351805280983" rgba="0.462745098039 0.745098039216 0.525490196078 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_03_fixed" pos="0.273539506178 0.158506788605 0.382256676608" rgba="0.439215686275 0.682352941176 0.890196078431 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_04" pos="0.0709504899888 0.165624548212 0.238523319249" rgba="0.913725490196 0.780392156863 0.411764705882 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_05" pos="0.1755 -0.0750000000002 0.349999991904" rgba="0.929411764706 0.549019607843 0.517647058824 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_06" pos="0.234 -0.111455327907 0.351805280576" rgba="0.462745098039 0.745098039216 0.525490196078 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_07_fixed" pos="0.273539496133 -0.158506788266 0.382256689798" rgba="0.439215686275 0.682352941176 0.890196078431 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_08" pos="0.0709505314102 -0.165624549851 0.238523259996" rgba="0.913725490196 0.780392156863 0.411764705882 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_09" pos="-0.2345 0.0749999999998 0.349999991904" rgba="0.929411764706 0.549019607843 0.517647058824 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_10" pos="-0.176 0.111455328082 0.351805277045" rgba="0.462745098039 0.745098039216 0.525490196078 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_11_fixed" pos="-0.136460503867 0.15850679139 0.382256681709" rgba="0.439215686275 0.682352941176 0.890196078431 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_12" pos="-0.33904946859 0.165624539053 0.238523251218" rgba="0.913725490196 0.780392156863 0.411764705882 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_13" pos="-0.2345 -0.0750000000002 0.349999991904" rgba="0.929411764706 0.549019607843 0.517647058824 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_14" pos="-0.176 -0.111455327927 0.351805280168" rgba="0.462745098039 0.745098039216 0.525490196078 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_15_fixed" pos="-0.136460497171 -0.158506789093 0.382256679449" rgba="0.439215686275 0.682352941176 0.890196078431 1" group="3" type="sphere" size="0.008" />
+      <site name="joint_marker_16" pos="-0.339049496204 -0.165624546683 0.23852329781" rgba="0.913725490196 0.780392156863 0.411764705882 1" group="3" type="sphere" size="0.008" />
+    </body>
+    <camera name="oblique" pos="0.755464802418 -1.27999384988 1.04003160059" xyaxes="0.853940796185 0.520370172675 -0 -0.249743573896 0.409835608445 0.877304349327" fovy="39" />
+    <camera name="front" pos="1.42546480242 6.15012326408e-06 0.500031600592" xyaxes="0 1 0 -0.189600795474 0 0.981861262275" fovy="39" />
+    <camera name="side" pos="-0.0245351975815 -1.54999384988 0.500031600592" xyaxes="1 0 -0 0 0.17776792445 0.984072438917" fovy="39" />
+    <camera name="top" pos="-0.0245351975815 -0.000993849876736 1.77003160059" xyaxes="1 0 -0 0 0.999999791884 0.000645161156054" fovy="39" />
+  </worldbody>
+</mujoco>

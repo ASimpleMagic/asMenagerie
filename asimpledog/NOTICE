@@ -1,0 +1,16 @@
+ASimpleDog nominal evaluation stances
+
+The display meshes and assembled poses derive from the Design & Learning
+Research Group's ASimpleDog public design atlas.
+
+Source:
+https://asimpledog.pages.dev/data/atlas/configurations.json
+https://asimpledog.pages.dev/data/atlas/geometry.bin
+
+The Studio adaptation converts lab-authored atlas mesh positions and triangle
+indices to OBJ and preserves each part's color and transform in a fixed MJCF
+scene. Each scene includes visualization sites for the source joint locations
+and adds an environment and inspection cameras.
+
+This model package is licensed under the Apache License, Version 2.0, in LICENSE.
+Research credits are in README.md.

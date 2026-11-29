@@ -1,0 +1,265 @@
+{
+  "mujoco_version": "4.0.1",
+  "source": "https://asimpledog.pages.dev/#configurations",
+  "manifest_sha256": "9776d37f5d0c1b2a1eb9c5fc3d22c19ad907810e7baec381a1da7baecad5263c",
+  "geometry_sha256": "fec08aced367afa50359c8be1200553fb97f51604ed69be449c04e778c2dc458",
+  "shared_meshes": 34,
+  "configurations": {
+    "S-C0": {
+      "entry": "scene_s_c0.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.74,
+        "front": 0.65,
+        "side": 0.785,
+        "top": 0.742,
+        "default_orbit": 0.798
+      }
+    },
+    "S-C3": {
+      "entry": "scene_s_c3.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.805,
+        "front": 0.727,
+        "side": 0.791,
+        "top": 0.716,
+        "default_orbit": 0.862
+      }
+    },
+    "S-C6": {
+      "entry": "scene_s_c6.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.825,
+        "front": 0.859,
+        "side": 0.748,
+        "top": 0.702,
+        "default_orbit": 0.893
+      }
+    },
+    "S-C9": {
+      "entry": "scene_s_c9.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.8,
+        "front": 0.906,
+        "side": 0.666,
+        "top": 0.716,
+        "default_orbit": 0.874
+      }
+    },
+    "S-AO": {
+      "entry": "scene_s_ao.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.833,
+        "front": 0.614,
+        "side": 0.92,
+        "top": 0.82,
+        "default_orbit": 0.901
+      }
+    },
+    "S-AI": {
+      "entry": "scene_s_ai.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.639,
+        "front": 0.603,
+        "side": 0.627,
+        "top": 0.595,
+        "default_orbit": 0.676
+      }
+    },
+    "S-RO": {
+      "entry": "scene_s_ro.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.871,
+        "front": 0.89,
+        "side": 0.887,
+        "top": 0.729,
+        "default_orbit": 0.927
+      }
+    },
+    "S-RI": {
+      "entry": "scene_s_ri.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4595320341204143e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.641,
+        "front": 0.591,
+        "side": 0.626,
+        "top": 0.6,
+        "default_orbit": 0.678
+      }
+    },
+    "F-C0": {
+      "entry": "scene_f_c0.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.701,
+        "front": 0.558,
+        "side": 0.734,
+        "top": 0.732,
+        "default_orbit": 0.756
+      }
+    },
+    "F-C3": {
+      "entry": "scene_f_c3.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.677,
+        "front": 0.592,
+        "side": 0.706,
+        "top": 0.719,
+        "default_orbit": 0.718
+      }
+    },
+    "F-C6": {
+      "entry": "scene_f_c6.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.684,
+        "front": 0.605,
+        "side": 0.665,
+        "top": 0.658,
+        "default_orbit": 0.724
+      }
+    },
+    "F-C9": {
+      "entry": "scene_f_c9.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.63,
+        "front": 0.701,
+        "side": 0.593,
+        "top": 0.605,
+        "default_orbit": 0.685
+      }
+    },
+    "F-AO": {
+      "entry": "scene_f_ao.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.741,
+        "front": 0.539,
+        "side": 0.81,
+        "top": 0.736,
+        "default_orbit": 0.798
+      }
+    },
+    "F-AI": {
+      "entry": "scene_f_ai.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.628,
+        "front": 0.543,
+        "side": 0.646,
+        "top": 0.652,
+        "default_orbit": 0.676
+      }
+    },
+    "F-RO": {
+      "entry": "scene_f_ro.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.715,
+        "front": 0.683,
+        "side": 0.765,
+        "top": 0.666,
+        "default_orbit": 0.764
+      }
+    },
+    "F-RI": {
+      "entry": "scene_f_ri.xml",
+      "parts": 17,
+      "joint_location_sites": 16,
+      "static_steps": 1000,
+      "contacts": 0,
+      "warnings": 0,
+      "max_vertex_coordinate_error_m": 1.4021895977656129e-08,
+      "camera_max_abs_normalized_coordinate_square_aspect": {
+        "oblique": 0.626,
+        "front": 0.515,
+        "side": 0.648,
+        "top": 0.665,
+        "default_orbit": 0.674
+      }
+    }
+  }
+}
