@@ -8,15 +8,21 @@ description: The Design & Learning Research Group’s library of published robot
 
 ## Published research systems
 
-### asProSoRo
+### Sensing and manipulation
 
-Soft modules that estimate shape and load from internal motion. [Family guide](asprosoro.md)
+{% columns %}
+{% column %}
+#### [asProSoRo](asprosoro.md)
+
+Soft modules that sense their shape and load.
 
 ![Six ProSoRo prototype modules](assets/asprosoro-prototypes.jpg)
+{% endcolumn %}
 
-### asMagiClaw
+{% column %}
+#### [asMagiClaw](asmagiclaw.md)
 
-A two-finger tactile gripper for robot-mounted manipulation and handheld demonstrations. [Family guide](asmagiclaw.md)
+A tactile gripper for robots and handheld use.
 
 {% tabs %}
 {% tab title="End-effector" %}
@@ -31,10 +37,16 @@ A two-finger tactile gripper for robot-mounted manipulation and handheld demonst
 [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)
 {% endtab %}
 {% endtabs %}
+{% endcolumn %}
+{% endcolumns %}
 
-### asOverDog
+### Locomotion and balance
 
-Three leg linkages illustrate how mechanism geometry shapes a quadruped’s gait. [Family guide](asoverdog.md)
+{% columns %}
+{% column %}
+#### [asOverDog](asoverdog.md)
+
+Three leg linkages for comparing quadruped gaits.
 
 {% tabs %}
 {% tab title="Bennett" %}
@@ -55,14 +67,18 @@ Three leg linkages illustrate how mechanism geometry shapes a quadruped’s gait
 [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)
 {% endtab %}
 {% endtabs %}
+{% endcolumn %}
 
-### asRoBallet
+{% column %}
+#### [asRoBallet](asroballet.md)
 
-A humanoid that balances on a freely moving ball while tracking a velocity command. [Family guide](asroballet.md)
+A humanoid ballbot that balances and tracks velocity.
 
 ![asRoBallet balancing and rolling in Studio](assets/showcase/asroballet.webp)
 
 [Open in Studio](https://asimplemagic.com/?sample=asroballet)
+{% endcolumn %}
+{% endcolumns %}
 
 ## Research platforms and tools <a href="#research-tools" id="research-tools"></a>
 
