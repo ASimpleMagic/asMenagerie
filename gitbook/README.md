@@ -61,7 +61,7 @@ description: The Design & Learning Research Group’s library of published robot
       <td><strong>asMagic App</strong></td>
       <td>Capture and stream camera, depth, and motion data from an iPhone or iPad. Control supported robots from the app.</td>
       <td><a href="https://apps.apple.com/us/app/asmagic/id6661033548">asMagic on the App Store</a></td>
-      <td><a href="assets/showcase/asmagic-app.webp">The asMagic Capture and Stream screens</a></td>
+      <td><a href="assets/showcase/asmagic-app-in-use.webp">asMagic recording a MagiClaw trial in the lab’s CoRL 2025 demo</a></td>
     </tr>
     <tr>
       <td><strong>asMagicBrain Platform</strong></td>
@@ -73,7 +73,7 @@ description: The Design & Learning Research Group’s library of published robot
       <td><strong>ASimpleMagic Studio</strong></td>
       <td>Open a robot, edit its MJCF, and run experiments in the browser’s MuJoCo simulator.</td>
       <td><a href="https://asimplemagic.com/">Open ASimpleMagic Studio</a></td>
-      <td><a href="assets/showcase/asimplemagic-studio.jpg">The Studio simulator and model editor with asRoBallet open</a></td>
+      <td><a href="assets/showcase/asimplemagic-studio-in-use.webp">ASimpleMagic Studio running the asRoBallet velocity policy with the MJCF editor open</a></td>
     </tr>
   </tbody>
 </table>
