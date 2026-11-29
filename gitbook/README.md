@@ -67,7 +67,7 @@ description: The Design & Learning Research Group’s library of published robot
       <td><strong>asMagicBrain Platform</strong></td>
       <td>Connect asMagic to onboard robot controllers. Explore the reBot and LEAP Hand workbench in Studio.</td>
       <td><a href="asmagicbrain-platform.md">asMagicBrain Platform guide</a></td>
-      <td><a href="assets/asmagicbrain-rebot-leap.png">reBot arm and wrist-mounted LEAP Hand on the Studio workbench</a></td>
+      <td><a href="assets/showcase/asmagicbrain-rebot-leap.webp">reBot arm and wrist-mounted LEAP Hand on the Studio workbench</a></td>
     </tr>
     <tr>
       <td><strong>ASimpleMagic Studio</strong></td>
@@ -82,7 +82,7 @@ description: The Design & Learning Research Group’s library of published robot
 
 ## Under development
 
-These still previews link to the projects and their research materials.
+Open a card for the project guide and research links.
 
 <table data-view="cards" data-card-size="medium">
   <thead>
@@ -98,7 +98,7 @@ These still previews link to the projects and their research materials.
       <td><strong>asFinger</strong></td>
       <td>Compare six phone-equipped pushers and move the arm-mounted tool in the reBot simulation twin.</td>
       <td><a href="asfinger.md">asFinger guide</a></td>
-      <td><a href="assets/showcase/asfinger.jpg">asFinger simulation twin with a phone mounted on a reBot arm</a></td>
+      <td><a href="assets/showcase/asfinger-rebot-twin.webp">asFinger simulation twin with a phone mounted on a reBot arm</a></td>
     </tr>
     <tr>
       <td><strong>asMagicKnife System</strong></td>
