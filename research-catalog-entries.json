@@ -9,22 +9,6 @@
     "sample": "asroballet"
   },
   {
-    "system": "asFinger",
-    "configuration": "Parametric pusher",
-    "category": "Manipulation tools",
-    "availability": "External project",
-    "guide": "https://github.com/asEmbodiedAISyst/asFinger",
-    "url": "https://asembodiedaisyst.github.io/asFinger/editor/",
-    "action": "Open editor"
-  },
-  {
-    "system": "asFinger",
-    "configuration": "reBot B601-RS simulation twin",
-    "category": "Manipulation tools",
-    "availability": "External project",
-    "guide": "https://asembodiedaisyst.github.io/asFinger/docs/user/simulation-twin/"
-  },
-  {
     "system": "asMagicKnife System",
     "configuration": "Handheld",
     "category": "Manipulation tools",

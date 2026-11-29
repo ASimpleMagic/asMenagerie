@@ -1,0 +1,251 @@
+{
+  "mujoco_version": "4.0.1",
+  "source_revision": "d905870be3da33f383374f25625d633f6f16fc4b",
+  "variants": {
+    "round_pusher": {
+      "scene": "scene_round_pusher.xml",
+      "source_config": "hardware/configs/iphone17pro_default.json",
+      "source_overrides": {},
+      "export": {
+        "mass_g": 357.1,
+        "com_mm": [
+          -19.43,
+          -29.79,
+          60.38
+        ],
+        "frame": "F_mount",
+        "parts": [
+          "tool_body",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 13.247,
+        "max_carriage_travel_mm": 57.591,
+        "contacting_tool_geoms": [
+          "tool_body_c2"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 3,
+        "sites": 22
+      }
+    },
+    "square_pusher": {
+      "scene": "scene_square_pusher.xml",
+      "source_config": "hardware/configs/square_rod.json",
+      "source_overrides": {},
+      "export": {
+        "mass_g": 332.0,
+        "com_mm": [
+          -26.62,
+          -31.3,
+          54.57
+        ],
+        "frame": "F_mount",
+        "parts": [
+          "tool_body",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 17.258,
+        "max_carriage_travel_mm": 57.372,
+        "contacting_tool_geoms": [
+          "tool_body_c1"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 3,
+        "sites": 22
+      }
+    },
+    "pad_pusher": {
+      "scene": "scene_pad_pusher.xml",
+      "source_config": "hardware/configs/pad_finger.json",
+      "source_overrides": {},
+      "export": {
+        "mass_g": 427.4,
+        "com_mm": [
+          -8.31,
+          -24.96,
+          67.04
+        ],
+        "frame": "F_mount",
+        "parts": [
+          "tool_body",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 12.311,
+        "max_carriage_travel_mm": 57.268,
+        "contacting_tool_geoms": [
+          "tool_body_c4",
+          "tool_body_c7"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 3,
+        "sites": 25
+      }
+    },
+    "pad_tpu": {
+      "scene": "scene_pad_tpu.xml",
+      "source_config": "hardware/configs/pad_finger.json",
+      "source_overrides": {
+        "tip_split": 1,
+        "tactile": false
+      },
+      "export": {
+        "mass_g": 426.6,
+        "com_mm": [
+          -8.49,
+          -25.01,
+          66.87
+        ],
+        "frame": "F_mount",
+        "parts": [
+          "tool_body",
+          "tip_tpu",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 12.31,
+        "max_carriage_travel_mm": 57.268,
+        "contacting_tool_geoms": [
+          "tip_tpu_c1",
+          "tip_tpu_c4"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 4,
+        "sites": 25
+      }
+    },
+    "pad_tactile": {
+      "scene": "scene_pad_tactile.xml",
+      "source_config": "hardware/configs/pad_finger.json",
+      "source_overrides": {
+        "tip_split": 1,
+        "tactile": true
+      },
+      "export": {
+        "mass_g": 425.9,
+        "com_mm": [
+          -8.61,
+          -25.05,
+          66.9
+        ],
+        "frame": "F_mount",
+        "parts": [
+          "tool_body",
+          "tip_tpu",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 12.309,
+        "max_carriage_travel_mm": 57.268,
+        "contacting_tool_geoms": [
+          "tip_tpu_c1",
+          "tip_tpu_c4"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 4,
+        "sites": 29
+      }
+    },
+    "rebot_rs_flange": {
+      "scene": "scene_rebot_rs_flange.xml",
+      "source_config": "hardware/configs/rebot_rs_flange.json",
+      "source_overrides": {},
+      "export": {
+        "mass_g": 335.4,
+        "com_mm": [
+          31.63,
+          -20.69,
+          64.42
+        ],
+        "frame": "F_robot",
+        "parts": [
+          "tool_body",
+          "holder",
+          "phone"
+        ]
+      },
+      "source_checks": [],
+      "source_interference": [],
+      "source_warnings": [],
+      "contact_test": {
+        "duration_s": 2.5,
+        "repeat_runs": 2,
+        "position_target_m": 0.06,
+        "block_displacement_mm": 13.233,
+        "max_carriage_travel_mm": 57.582,
+        "contacting_tool_geoms": [
+          "tool_body_c2"
+        ],
+        "rear_cameras": [
+          "C_main",
+          "C_ultrawide",
+          "C_tele"
+        ],
+        "meshes": 3,
+        "sites": 21
+      }
+    }
+  }
+}

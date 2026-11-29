@@ -1,0 +1,166 @@
+<mujoco model="asFinger · reBot B601-RS simulation twin">
+  <compiler angle="radian" inertiafromgeom="false" />
+  <option timestep="0.00095238095238095238" />
+  <size nkey="1" />
+  <statistic extent="0.65" center="0.22 0 0.08" />
+  <visual>
+    <global azimuth="30" elevation="-35" offwidth="1920" offheight="1440" />
+    <headlight diffuse="0 0 0" specular="0 0 0" />
+  </visual>
+  <asset>
+    <texture type="2d" colorspace="linear" name="whiteboard_tag1" file="assets/textures/tag36h11_1.png" />
+    <texture type="2d" colorspace="linear" name="whiteboard_tag2" file="assets/textures/tag36h11_2.png" />
+    <texture type="cube" colorspace="auto" name="env" builtin="flat" rgb1="0.95 0.95 0.93" rgb2="0.93 0.76 0.58" width="64" height="384" />
+    <material name="silver_foil" emission="0.1" specular="0.4" shininess="0.3" metallic="0" roughness="0.45" rgba="0.4345 0.429 0.418 1" />
+    <material name="outside" emission="1" specular="0" rgba="0.13 0.12 0.115 1" />
+    <material name="cloth" emission="0.8" specular="0" />
+    <material name="strip" emission="1" />
+    <material name="arm_base_black" specular="0.3" shininess="0.3" metallic="0" roughness="0.55" rgba="0.055 0.065 0.06 1" />
+    <material name="arm_motor_black" specular="0.3" shininess="0.3" metallic="0" roughness="0.55" rgba="0.045 0.052 0.049 1" />
+    <material name="arm_pla_black" specular="0.3" shininess="0.3" metallic="0" roughness="0.55" rgba="0.09 0.106 0.102 1" />
+    <material name="arm_wordmark_black" specular="0.3" shininess="0.3" metallic="0" roughness="0.55" rgba="0.01 0.012 0.011 1" />
+    <material name="arm_silver" specular="0.3" shininess="0.3" metallic="0.9" roughness="0.45" rgba="0.72 0.76 0.73 1" />
+    <material name="arm_green" specular="0.3" shininess="0.3" metallic="0" roughness="0.6" rgba="0.725 0.835 0.118 1" />
+    <material name="whiteboard_tag1" texture="whiteboard_tag1" />
+    <material name="whiteboard_tag2" texture="whiteboard_tag2" />
+    <material name="pbr_floor" metallic="0" roughness="0.9" rgba="0.69 0.53 0.33 1" />
+    <material name="pbr_wall_back" metallic="0" roughness="0.9" rgba="0.69 0.53 0.33 1" />
+    <material name="pbr_whiteboard_body" metallic="0.8" roughness="0.4" rgba="0.8 0.81 0.82 1" />
+    <material name="pbr_whiteboard_top" metallic="0" roughness="0.2" rgba="0.86 0.87 0.88 1" />
+    <material name="pbr_whiteboard_white" metallic="0" roughness="0.2" rgba="0.97 0.97 0.97 1" />
+    <material name="pbr_cube" metallic="0" roughness="0.6" rgba="0.06 0.06 0.06 1" />
+    <mesh name="arm_base_link" content_type="model/stl" file="assets/seeed-b601-rs/base_link.STL" />
+    <mesh name="arm_link1" content_type="model/stl" file="assets/seeed-b601-rs/link1.STL" />
+    <mesh name="arm_motor_2_3" content_type="model/stl" file="assets/seeed-b601-rs/motor_2_3.STL" />
+    <mesh name="arm_cnc2" content_type="model/stl" file="assets/seeed-b601-rs/cnc2.STL" />
+    <mesh name="arm_pla2_black" content_type="model/stl" file="assets/seeed-b601-rs/pla2_black.STL" />
+    <mesh name="arm_pla2_green" content_type="model/stl" file="assets/seeed-b601-rs/pla2_green.STL" />
+    <mesh name="arm_cnc3" content_type="model/stl" file="assets/seeed-b601-rs/cnc3.STL" />
+    <mesh name="arm_motor_4" content_type="model/stl" file="assets/seeed-b601-rs/motor_4.STL" />
+    <mesh name="arm_pla3_black_without_seeed_badge" content_type="model/stl" file="assets/seeed-b601-rs/pla3_black_without_seeed_badge.STL" />
+    <mesh name="arm_pla3_seeed_badge_with_counters" content_type="model/stl" file="assets/seeed-b601-rs/pla3_seeed_badge_with_counters.STL" />
+    <mesh name="arm_pla3_seeed_wordmark_backing" content_type="model/stl" file="assets/seeed-b601-rs/pla3_seeed_wordmark_backing.STL" />
+    <mesh name="arm_pla3_green" content_type="model/stl" file="assets/seeed-b601-rs/pla3_green.STL" />
+    <mesh name="arm_motor_5" content_type="model/stl" file="assets/seeed-b601-rs/motor_5.STL" />
+    <mesh name="arm_cnc4" content_type="model/stl" file="assets/seeed-b601-rs/cnc4.STL" />
+    <mesh name="arm_motor_6" content_type="model/stl" file="assets/seeed-b601-rs/motor_6.STL" />
+    <mesh name="arm_cnc5" content_type="model/stl" file="assets/seeed-b601-rs/cnc5.STL" />
+    <mesh name="arm_pla5_green" content_type="model/stl" file="assets/seeed-b601-rs/pla5_green.STL" />
+    <mesh name="arm_link6" content_type="model/stl" file="assets/seeed-b601-rs/link6.STL" />
+    <mesh name="tool_mesh" content_type="model/stl" file="assets/tool/ipush_print.stl" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <geom name="floor" size="0.4 0.4 0.05" pos="0.25 0 0" type="plane" priority="1" friction="0.6" material="pbr_floor" />
+    <geom name="wall_back" size="0.4 0.404 0.002" pos="0.652 0 0.4" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" castshadow="false" material="pbr_wall_back" />
+    <geom name="wall_left" size="0.4 0.4 0.002" pos="0.25 0.402 0.4" quat="0.707107 -0.707107 0 0" type="box" contype="0" conaffinity="0" castshadow="false" material="silver_foil" />
+    <geom name="wall_right" size="0.4 0.4 0.002" pos="0.25 -0.402 0.4" quat="0.707107 -0.707107 0 0" type="box" contype="0" conaffinity="0" castshadow="false" material="silver_foil" />
+    <geom name="wall_top" size="0.404 0.404 0.002" pos="0.25 0 0.802" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="silver_foil" />
+    <geom name="wall_front_outside" size="0.71 0.425 0.002" pos="-0.55 -0.005 0.11" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="outside" />
+    <geom name="wall_front0" size="0.0625 0.4 0.002" pos="-0.152 0 0.0625" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="silver_foil" />
+    <geom name="wall_front1" size="0.09 0.4 0.002" pos="-0.152 0 0.71" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="silver_foil" />
+    <geom name="wall_front2" size="0.2475 0.085 0.002" pos="-0.152 -0.315 0.3725" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="silver_foil" />
+    <geom name="wall_front3" size="0.2475 0.09 0.002" pos="-0.152 0.31 0.3725" quat="0.707107 0 0.707107 0" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="silver_foil" />
+    <geom name="wall_top_cloth" size="0.4 0.4 0.002" pos="0.25 0 0.79" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="cloth" />
+    <geom name="wall_top_strip0" size="0.012 0.3 0.003" pos="0.117 0 0.795" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="strip" />
+    <geom name="wall_top_strip1" size="0.012 0.3 0.003" pos="0.383 0 0.795" type="box" contype="0" conaffinity="0" group="5" castshadow="false" material="strip" />
+    <geom name="arm_world_base_link" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_base_black" mesh="arm_base_link" />
+    <camera name="top" quat="0.935893 -0.00754359 0.352187 0.00329898" resolution="1920 1440" pos="0.54162 -0.1436 0.78305" sensorsize="1.92 1.44" focalpixel="766 766" principalpixel="2.9 -0.7" />
+    <camera name="operator" quat="0.768174 0.399886 -0.230874 -0.443505" pos="-0.489406 -0.409576 0.653576" />
+    <light name="strip0_0" pos="0.117 -0.1 0.785" bulbradius="0.15" intensity="20000" cutoff="55" exponent="2" diffuse="0.3 0.3 0.3" specular="0.1 0.1 0.1" />
+    <light name="strip0_1" castshadow="false" pos="0.117 0.1 0.785" bulbradius="0.15" intensity="20000" cutoff="55" exponent="2" diffuse="0.3 0.3 0.3" specular="0.1 0.1 0.1" />
+    <light name="strip1_0" pos="0.383 -0.1 0.785" bulbradius="0.15" intensity="20000" cutoff="55" exponent="2" diffuse="0.3 0.3 0.3" specular="0.1 0.1 0.1" />
+    <light name="strip1_1" castshadow="false" pos="0.383 0.1 0.785" bulbradius="0.15" intensity="20000" cutoff="55" exponent="2" diffuse="0.3 0.3 0.3" specular="0.1 0.1 0.1" />
+    <light name="fill_left" castshadow="false" pos="0.25 0.38 0.36" dir="-0.0950873 -0.722663 -0.684628" intensity="9000" cutoff="88" exponent="1" diffuse="0.16 0.16 0.16" specular="0 0 0" />
+    <light name="fill_right" castshadow="false" pos="0.25 -0.38 0.36" dir="-0.0950873 0.722663 -0.684628" intensity="9000" cutoff="88" exponent="1" diffuse="0.16 0.16 0.16" specular="0 0 0" />
+    <light name="fill_back" castshadow="false" pos="0.63 0 0.36" dir="-0.766758 0 -0.641937" intensity="9000" cutoff="88" exponent="1" diffuse="0.16 0.16 0.16" specular="0 0 0" />
+    <light name="environment" texture="env" castshadow="false" pos="0 0 1" intensity="9000" type="image" />
+    <body name="link1" pos="-0.00034283 -0.00098683 0.075" gravcomp="1">
+      <inertial pos="0.008177 0.001226 0.033142" quat="0.672066 0.672066 0.219836 -0.219836" mass="0.4655" diaginertia="0.000272817 0.000213413 0.00015464" />
+      <joint name="joint1" range="-2.8 2.8" actuatorfrcrange="-36 36" actuatorgravcomp="true" armature="0.02" damping="0.1" frictionloss="0.05" axis="0 0 -1" limited="true" actuatorfrclimited="true" ref="0" />
+      <geom size="0.02 0.0389092" pos="0.0101715 0.0136185 0.035" quat="0.22413 0.780812 -0.583179 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+      <geom name="arm_link1_link1" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_silver" mesh="arm_link1" />
+      <body name="link2" pos="0.020343 0.027237 0.07" quat="0.574229 -0.574231 0.412627 0.412625" gravcomp="1">
+        <inertial pos="-0.117179 -0.002599 -0.027155" quat="0.00176765 0.707354 0.00179467 0.706855" mass="1.552" diaginertia="0.0128139 0.0125599 0.000733734" />
+        <joint name="joint2" range="0 3.14" actuatorfrcrange="-36 36" actuatorgravcomp="true" ref="1.2461650859239515" armature="0.02" damping="0.1" frictionloss="0.05" axis="0 0 1" limited="true" actuatorfrclimited="true" />
+        <geom size="0.02 0.118" pos="-0.118 0 0" quat="0.707107 0 0.707107 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+        <geom name="arm_link2_motor_2_3" pos="9.4369e-16 -3.7405e-18 2.18575e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_motor_black" mesh="arm_motor_2_3" />
+        <geom name="arm_link2_cnc2" pos="6.80012e-16 1.95156e-17 1.52656e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_silver" mesh="arm_cnc2" />
+        <geom name="arm_link2_pla2_black" pos="6.80012e-16 3.64292e-17 1.45717e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_pla_black" mesh="arm_pla2_black" />
+        <geom name="arm_link2_pla2_green" pos="3.88578e-16 -3.1225e-17 8.32667e-17" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_green" mesh="arm_pla2_green" />
+        <body name="link3" pos="-0.236 0 0" quat="0.82462 0 0 -0.565687" gravcomp="1">
+          <inertial pos="0.121409 -0.05612 -0.028611" quat="-0.00138181 0.704593 0.00278372 0.709605" mass="1.18617" diaginertia="0.00648251 0.00632715 0.000467564" />
+          <joint name="joint3" range="0 3.14" actuatorfrcrange="-36 36" actuatorgravcomp="true" ref="1.2025318546240931" armature="0.02" damping="0.1" frictionloss="0.05" axis="0 0 -1" limited="true" actuatorfrclimited="true" />
+          <geom size="0.02 0.119683" pos="0.114 -0.036373 0.00225" quat="0.700429 -0.216946 -0.679952 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+          <geom name="arm_link3_cnc3" pos="-4.30211e-16 3.33067e-16 1.70003e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_silver" mesh="arm_cnc3" />
+          <geom name="arm_link3_motor_4" pos="-4.996e-16 1.80411e-16 6.93889e-17" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_motor_black" mesh="arm_motor_4" />
+          <geom name="arm_link3_pla3_black_without_seeed_badge" pos="-5.13478e-16 4.30211e-16 1.52656e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_pla_black" mesh="arm_pla3_black_without_seeed_badge" />
+          <geom name="arm_link3_pla3_seeed_badge_with_counters" pos="-3.88578e-16 2.77556e-16 1.04083e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_green" mesh="arm_pla3_seeed_badge_with_counters" />
+          <geom name="arm_link3_pla3_seeed_wordmark_backing" pos="-2.63678e-16 1.94289e-16 6.93889e-17" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_wordmark_black" mesh="arm_pla3_seeed_wordmark_backing" />
+          <geom name="arm_link3_pla3_green" pos="-3.33067e-16 2.22045e-16 6.93889e-17" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_green" mesh="arm_pla3_green" />
+          <body name="link4" pos="0.228 -0.072746 0.0045" quat="0.876307 0 0 0.481754" gravcomp="1">
+            <inertial pos="0.041619 -0.043024 -0.025327" quat="0.610598 0.610598 0.356609 0.356609" mass="0.570501" diaginertia="0.000889199 0.00066742 0.000323241" />
+            <joint name="joint4" range="-1.57 1.57" actuatorfrcrange="-14 14" actuatorgravcomp="true" ref="-1.0053096491487339" armature="0.005" damping="0.1" frictionloss="0.05" axis="0 0 -1" limited="true" actuatorfrclimited="true" />
+            <geom size="0.02 0.0520062" pos="0.0435 -0.024 -0.015375" quat="0.804872 -0.286681 -0.51961 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+            <geom name="arm_link4_motor_5" pos="-7.35523e-16 6.80012e-16 2.60209e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_motor_black" mesh="arm_motor_5" />
+            <geom name="arm_link4_cnc4" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_silver" mesh="arm_cnc4" />
+            <body name="link5" pos="0.087 -0.048 -0.03075" quat="0.707105 -0.707108 0 0" gravcomp="1">
+              <inertial pos="0.08555 -0.009641 0.026393" quat="0.999776 -0.00287901 0.0209486 0.000445922" mass="0.255828" diaginertia="7.34598e-05 5.51539e-05 5.2956e-05" />
+              <joint name="joint5" range="-1.57 1.57" actuatorfrcrange="-14 14" actuatorgravcomp="true" armature="0.005" damping="0.1" frictionloss="0.05" axis="0 0 -1" limited="true" actuatorfrclimited="true" ref="0" />
+              <geom size="0.02 0.0301507" pos="0.01825 0 0.024" quat="0.319373 0 -0.947629 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+              <geom name="arm_link5_motor_6" pos="-2.0383e-17 -1.15535e-18 -2.56739e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_motor_black" mesh="arm_motor_6" />
+              <geom name="arm_link5_cnc5" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_silver" mesh="arm_cnc5" />
+              <geom name="arm_link5_pla5_green" type="mesh" contype="0" conaffinity="0" material="arm_green" mesh="arm_pla5_green" />
+              <body name="link6" pos="0.0365 0 0.048" quat="0.707105 0 0.707108 0" gravcomp="1">
+                <inertial pos="0.0157623 0.0251344 0.0501188" quat="0.801114 -0.199066 0.363777 0.431573" mass="0.496117" diaginertia="0.000253626 0.000251297 6.1931e-06" />
+                <joint name="joint6" range="-3.14 3.14" actuatorfrcrange="-14 14" actuatorgravcomp="true" armature="0.005" damping="0.1" frictionloss="0.05" axis="0 0 -1" limited="true" actuatorfrclimited="true" ref="0" />
+                <geom size="0.006 0.1024" pos="-0.050045 0 0.0893375" quat="0.252548 0 0.967584 0" type="capsule" contype="0" conaffinity="0" group="5" rgba="0 0 0 0" castshadow="false" />
+                <geom name="arm_link6_link6" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" material="arm_motor_black" mesh="arm_link6" />
+                <geom name="tool_mesh" pos="0 0 0.00898" quat="0 0 0 1" type="mesh" contype="0" conaffinity="0" rgba="0.08 0.08 0.09 1" mesh="tool_mesh" />
+                <geom name="tool_rod" size="0.0075 0.08845" pos="-0.052115 0 0.09558" quat="0.258819 0 0.965926 0" type="capsule" group="5" priority="1" friction="0.4" rgba="0.9 0.4 0.2 0" castshadow="false" />
+                <geom name="tool_disc" size="0.0284 0.005" pos="0 0 0.01398" quat="0 0 0 1" type="cylinder" group="5" priority="1" friction="0.4" rgba="0.9 0.4 0.2 0" castshadow="false" />
+                <geom name="tool_phone" size="0.0392 0.0782 0.007625" pos="0.0376621 0.04139 0.0816486" quat="0 0.886446 0 0.462832" type="box" priority="1" friction="0.4" rgba="0.1 0.11 0.13 1" />
+                <site name="tcp" size="0.006" pos="-0.10009 0 0.178675" quat="0.965926 0 -0.258819 0" group="5" rgba="0 0 0 0" />
+                <camera name="wrist" quat="0.379008 0.624549 0.59532 0.334492" resolution="640 480" pos="0.03837 -0.02582 0.10714" sensorsize="0.64 0.48" focalpixel="255.9 255.9" principalpixel="0.6 -0.5" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="whiteboard" pos="0.3 0 0.00995">
+      <inertial pos="0 0 0" mass="0.9" diaginertia="0.011962 0.00674854 0.0186523" />
+      <joint type="free" />
+      <geom name="whiteboard_body" size="0.14966 0.19944 0.00935" pos="0 0 -0.0005" type="box" friction="0.6" material="pbr_whiteboard_body" />
+      <geom name="whiteboard_top" size="0.14966 0.19944 0.0005" pos="0 0 0.00935" type="box" priority="1" friction="0.4" material="pbr_whiteboard_top" />
+      <geom name="whiteboard_white" size="0.13466 0.18444 0.0002" pos="0 0 0.01005" type="box" contype="0" conaffinity="0" material="pbr_whiteboard_white" />
+      <geom name="whiteboard_cap-1-1" size="0.0125 0.0125 0.01085" pos="-0.13716 -0.18694 0.001" type="box" contype="0" conaffinity="0" rgba="0.42 0.43 0.45 1" />
+      <geom name="whiteboard_cap-11" size="0.0125 0.0125 0.01085" pos="-0.13716 0.18694 0.001" type="box" contype="0" conaffinity="0" rgba="0.42 0.43 0.45 1" />
+      <geom name="whiteboard_cap1-1" size="0.0125 0.0125 0.01085" pos="0.13716 -0.18694 0.001" type="box" contype="0" conaffinity="0" rgba="0.42 0.43 0.45 1" />
+      <geom name="whiteboard_cap11" size="0.0125 0.0125 0.01085" pos="0.13716 0.18694 0.001" type="box" contype="0" conaffinity="0" rgba="0.42 0.43 0.45 1" />
+      <geom name="whiteboard_tag1" size="0.03125 0.03125 0.0002" pos="0.0984 0.1451 0.01045" quat="0.714778 0 0 -0.699352" type="box" contype="0" conaffinity="0" material="whiteboard_tag1" />
+      <geom name="whiteboard_tag2" size="0.03125 0.03125 0.0002" pos="-0.093 -0.1482 0.01045" quat="0.701904 0 0 -0.712271" type="box" contype="0" conaffinity="0" material="whiteboard_tag2" />
+    </body>
+    <body name="cube" pos="0.3 0 0.0398">
+      <inertial pos="0 0 0" mass="0.01" diaginertia="2.66667e-06 2.66667e-06 2.66667e-06" />
+      <joint type="free" />
+      <geom name="cube" size="0.02 0.02 0.02" type="box" friction="0.4" material="pbr_cube" />
+    </body>
+  </worldbody>
+  <actuator>
+    <general name="joint1_offset_rad" joint="joint1" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="80" biasprm="0 -80 -4" />
+    <general name="joint2_offset_rad" joint="joint2" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="120" biasprm="149.53981031087417 -120 -4" />
+    <general name="joint3_offset_rad" joint="joint3" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="120" biasprm="144.30382255489116 -120 -4" />
+    <general name="joint4_offset_rad" joint="joint4" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="40" biasprm="-40.212385965949352 -40 -4" />
+    <general name="joint5_offset_rad" joint="joint5" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="40" biasprm="0 -40 -3.2" />
+    <general name="joint6_offset_rad" joint="joint6" ctrlrange="-0.12 0.12" ctrllimited="true" biastype="affine" gainprm="40" biasprm="0 -40 -3.2" />
+  </actuator>
+  <custom>
+    <numeric name="filament.cg.exposure" size="1" data="0" />
+    <text name="filament.shadows.type" data="pcss" />
+    <text name="filament.material.base_color_type" data="linear" />
+    <text name="filament.cg.tone_mapping" data="linear" />
+  </custom>
+  <keyframe>
+    <key name="home" />
+  </keyframe>
+</mujoco>

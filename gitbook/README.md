@@ -113,8 +113,8 @@ These still previews link to the projects and their research materials.
   <tbody>
     <tr>
       <td><strong>asFinger</strong></td>
-      <td>A parametric pusher with a phone as its wrist camera, for robot-mounted and handheld use.</td>
-      <td><a href="https://asembodiedaisyst.github.io/asFinger/editor/">asFinger</a></td>
+      <td>Compare six phone-equipped pushers and move the arm-mounted tool in the reBot simulation twin.</td>
+      <td><a href="asfinger.md">asFinger guide</a></td>
       <td><a href="assets/showcase/asfinger.jpg">asFinger simulation twin with a phone mounted on a reBot arm</a></td>
     </tr>
     <tr>
