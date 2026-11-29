@@ -180,7 +180,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](asmagicbrain-platform.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at 8b4759a](https://github.com/ASimpleMagic/asMenagerie/blob/8b4759adfcf5142e8b7fa0687c7faaa5b9396a4e/studio-samples.json)
+[View studio-samples.json at 23a5d16](https://github.com/ASimpleMagic/asMenagerie/blob/23a5d16954f76413fad9f9353795502f71f88f87/studio-samples.json)
 
 ## Run the research models
 
