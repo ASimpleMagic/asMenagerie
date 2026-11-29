@@ -9,20 +9,6 @@
     "sample": "asroballet"
   },
   {
-    "system": "asMagicKnife System",
-    "configuration": "Handheld",
-    "category": "Manipulation tools",
-    "availability": "Research materials",
-    "guide": "https://ancorasir.com/zhang2027asmagicknife/"
-  },
-  {
-    "system": "asMagicKnife System",
-    "configuration": "Robot-arm mounted",
-    "category": "Manipulation tools",
-    "availability": "Research materials",
-    "guide": "https://ancorasir.com/zhang2027asmagicknife/"
-  },
-  {
     "system": "ASimpleDog Series",
     "configuration": "Side-mounted",
     "category": "Quadrupeds",

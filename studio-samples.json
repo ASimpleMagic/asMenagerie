@@ -167,6 +167,32 @@
     "studio": "https://asimplemagic.com/?sample=asfinger-rebot-twin",
     "guide": "https://docs.asimplemagic.com/asmenagerie/asfinger/rebot-twin"
   },
+  "asmagicknife-handheld": {
+    "system": "asMagicKnife System",
+    "configuration": "Handheld",
+    "group": "End-effectors",
+    "package": "asmagicknife",
+    "projectName": "asMagicKnife System · Handheld",
+    "archive": "assets/asmagicknife-studio.zip",
+    "archiveRevision": "ec83738a63ce5f7f4c034ce7faf7849ddae3b0f9",
+    "entry": "scene_handheld.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicknife-handheld",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicknife/handheld",
+    "previewLabel": "Visual preview"
+  },
+  "asmagicknife-robot-arm-mounted": {
+    "system": "asMagicKnife System",
+    "configuration": "Robot-arm mounted",
+    "group": "End-effectors",
+    "package": "asmagicknife",
+    "projectName": "asMagicKnife System · Robot-arm mounted",
+    "archive": "assets/asmagicknife-studio.zip",
+    "archiveRevision": "ec83738a63ce5f7f4c034ce7faf7849ddae3b0f9",
+    "entry": "scene_arm_visual.xml",
+    "studio": "https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/asmagicknife/robot-arm-mounted",
+    "previewLabel": "Visual preview"
+  },
   "asprosoro-cylinder": {
     "system": "asProSoRo",
     "configuration": "Cylinder",

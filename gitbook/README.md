@@ -119,8 +119,8 @@ These still previews link to the projects and their research materials.
     </tr>
     <tr>
       <td><strong>asMagicKnife System</strong></td>
-      <td>Tactile sensing for food-cutting research with handheld and robot-arm experiments.</td>
-      <td><a href="https://ancorasir.com/zhang2027asmagicknife/">asMagicKnife System</a></td>
+      <td>Vision-based deformation sensing for handheld food-cutting demonstrations and a reBot-mounted setup.</td>
+      <td><a href="asmagicknife.md">asMagicKnife guide</a></td>
       <td><a href="assets/showcase/asmagicknife.webp">Lab overview of the asMagicKnife research prototype</a></td>
     </tr>
     <tr>

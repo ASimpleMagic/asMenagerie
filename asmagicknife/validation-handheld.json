@@ -1,0 +1,19 @@
+{
+  "model": "asMagicKnife Handheld V11 visual reference",
+  "mujoco_version": "4.0.1",
+  "stable_steps": 1000,
+  "simulated_seconds": 2.0,
+  "contacts": 0,
+  "warnings": 0,
+  "lab_display_meshes": [
+    "guide_frame",
+    "marker_base",
+    "support"
+  ],
+  "display_proxies": [
+    "blade_display",
+    "camera_body_display",
+    "camera_front_display",
+    "hand_grip_display"
+  ]
+}
