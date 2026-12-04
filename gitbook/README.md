@@ -8,7 +8,7 @@ description: >-
 
 asMenagerie is the Design & Learning Research Group’s library of robots and the parts we can build with again. Follow two research threads here. One brings contact sensing into tools for grasping, pushing, and food preparation. The other changes the mechanisms that support and move a robot, from four-bar legs to balancing on a sphere. [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
 
-[Platforms and tools](platforms-and-tools/where-the-platforms-are-used.md) · [Compare the systems](./#compare-the-systems) · [Research systems](./#research-systems) · [Find a Studio model](./#studio-configurations)
+[Platforms and tools](platforms-and-tools/where-the-platforms-are-used.md) · [Compare the systems](./#compare-the-systems) · [Research systems](./#research-systems) · [Find a Studio model](./#studio-configurations) · [Browse MuJoCo Menagerie](reference/mujoco-menagerie.md)
 
 ## Platforms and tools <a href="#research-tools" id="research-tools"></a>
 
@@ -132,6 +132,7 @@ Browse the ASimpleMagic model packages and the combined DeepMind catalog on GitH
 | GitHub collection                                                                          | Contents                                                                             |
 | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
 | [asMenagerie research models](https://github.com/ASimpleMagic/asMenagerie)                 | ASimpleMagic scenes, model sources, licenses, and Studio archives.                   |
+| [ASimpleMagic MuJoCo Menagerie](reference/mujoco-menagerie.md)                             | The Menagerie fork and ready-to-import LimX models for teaching and simulation.       |
 | [Full catalog preview](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog)      | The pinned DeepMind Menagerie catalog and the ASimpleMagic packages in one checkout. |
 | [DeepMind Menagerie](https://github.com/google-deepmind/mujoco_menagerie#menagerie-models) | The upstream catalog and development.                                                |
 

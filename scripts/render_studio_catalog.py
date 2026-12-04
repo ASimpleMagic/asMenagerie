@@ -1,5 +1,7 @@
 """Generate the README's Studio launch table from studio-samples.json."""
 
+from __future__ import annotations
+
 import argparse
 import json
 import re
@@ -11,11 +13,27 @@ ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- BEGIN STUDIO CATALOG -->"
 END = "<!-- END STUDIO CATALOG -->"
 PREVIEW = "https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/"
+MENAGERIE = "ASimpleMagic/mujoco_menagerie"
+MENAGERIE_SOURCE = f"https://github.com/{MENAGERIE}/"
 CAPABILITY_LABELS = {
     "visual-reference": "Visual reference",
     "interactive-controls": "Interactive controls",
     "published-policy": "Published policy",
 }
+
+
+def menagerie_revision(model: dict) -> str | None:
+    """Recognize models whose source lives in the ASimpleMagic Menagerie fork."""
+    source = model.get("source", "")
+    if not isinstance(source, str) or not source.startswith(MENAGERIE_SOURCE):
+        return None
+    match = re.fullmatch(
+        rf"{re.escape(MENAGERIE_SOURCE)}tree/([0-9a-f]{{40}})/{re.escape(model['package'])}",
+        source,
+    )
+    if not match:
+        raise ValueError(f"{model['package']} needs a pinned Menagerie source package URL")
+    return match[1]
 
 
 def read_catalog() -> dict:
@@ -39,13 +57,16 @@ def read_catalog() -> dict:
             raise ValueError(f"{sample} needs a full archive revision")
         if not re.fullmatch(r"[a-zA-Z0-9_-]+", model["package"]):
             raise ValueError(f"{sample} needs a model package directory")
+        entries = [model["entry"], *(scene["entry"] for scene in model.get("additionalScenes", []))]
+        external = menagerie_revision(model) is not None
         with ZipFile(ROOT / model["archive"]) as archive:
-            archive.getinfo(model["entry"])
-        for entry in [model["entry"], *(scene["entry"] for scene in model.get("additionalScenes", []))]:
-            if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.xml", entry):
-                raise ValueError(f"{sample} has an invalid scene path {entry!r}")
-            if not (ROOT / model["package"] / entry).is_file():
-                raise ValueError(f"Missing scene {model['package']}/{entry}")
+            for entry in entries:
+                if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.xml", entry):
+                    raise ValueError(f"{sample} has an invalid scene path {entry!r}")
+                if external or entry == model["entry"]:
+                    archive.getinfo(entry)
+                if not external and not (ROOT / model["package"] / entry).is_file():
+                    raise ValueError(f"Missing scene {model['package']}/{entry}")
     return samples
 
 
@@ -65,8 +86,15 @@ def render_readme(source: str, samples: dict) -> str:
         name = markdown_text(f"{model['system']} · {model['configuration']}")
         package = model["package"]
         capability = CAPABILITY_LABELS[model["capability"]]
+        revision = menagerie_revision(model)
+        package_link = file_root = f"{package}/"
+        preview_root = f"{PREVIEW}{package}/"
+        if revision:
+            package_link = model["source"]
+            file_root = f"{MENAGERIE_SOURCE}blob/{revision}/{package}/"
+            preview_root = f"https://live.mujoco.org/?model=github:{MENAGERIE}/{revision}/{package}/"
         if package not in linked_packages:
-            name = f"[{name}]({package}/)"
+            name = f"[{name}]({package_link})"
         linked_packages.add(package)
         scenes = [{
             "entry": model["entry"],
@@ -74,11 +102,11 @@ def render_readme(source: str, samples: dict) -> str:
             "previewLabel": model.get("previewLabel", "Preview"),
         }, *model.get("additionalScenes", [])]
         files = " · ".join(
-            f"[{markdown_text(scene['label'])}]({package}/{scene['entry']})"
+            f"[{markdown_text(scene['label'])}]({file_root}{scene['entry']})"
             for scene in scenes
         )
         previews = " · ".join(
-            f"[{markdown_text(scene['previewLabel'])}]({PREVIEW}{package}/{scene['entry']})"
+            f"[{markdown_text(scene['previewLabel'])}]({preview_root}{scene['entry']})"
             for scene in scenes
         )
         rows.append(

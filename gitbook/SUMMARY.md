@@ -66,6 +66,7 @@
 
 ## Reference
 
+* [ASimpleMagic MuJoCo Menagerie](reference/mujoco-menagerie.md)
 * [Model sources](reference/model-sources.md)
 * [Mechanism composition](reference/mechanism-composition.md)
 * [Component origins and reuse](reference/component-origins.md)
