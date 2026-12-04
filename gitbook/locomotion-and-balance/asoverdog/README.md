@@ -38,13 +38,9 @@ Select a card to open its guide.
 
 Each sample puts the front-right leg of one variant on the same fixed stand. To compare the toe paths, start at `home` and move `motor_calf_FR` between −0.08 and +0.08 rad while keeping the hip and thigh commands at zero.
 
-| Mechanism guide | Four-bar hinge axes | Lateral toe travel | Studio |
-| --- | --- | ---: | --- |
-| [Bennett leg mechanism](bennett-leg.md) | Adjacent axes are skew | 39.74 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg) |
-| [Planar leg mechanism](planar-leg.md) | Parallel | 4.75 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg) |
-| [Spherical leg mechanism](spherical-leg.md) | Meet at a common point | 6.28 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg) |
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3>Bennett leg mechanism</h3></td><td><img src="../../.gitbook/assets/asoverdog-bennett-leg.gif" alt="The Bennett linkage moves the toe through a spatial path on the stand" data-size="original"></td><td>Adjacent hinge axes are skew. Lateral toe travel is <strong>39.74 mm</strong>. <a href="https://asimplemagic.com/?sample=asoverdog-bennett-leg">Open in Studio</a></td><td><a href="bennett-leg.md">bennett-leg.md</a></td></tr><tr><td><h3>Planar leg mechanism</h3></td><td><img src="../../.gitbook/assets/asoverdog-planar-leg.gif" alt="The Planar linkage folds and extends in one plane on the stand" data-size="original"></td><td>Hinge axes are parallel. Lateral toe travel is <strong>4.75 mm</strong>. <a href="https://asimplemagic.com/?sample=asoverdog-planar-leg">Open in Studio</a></td><td><a href="planar-leg.md">planar-leg.md</a></td></tr><tr><td><h3>Spherical leg mechanism</h3></td><td><img src="../../.gitbook/assets/asoverdog-spherical-leg.gif" alt="The curved Spherical linkage moves the toe back and forth on the stand" data-size="original"></td><td>Hinge axes meet at a common point. Lateral toe travel is <strong>6.28 mm</strong>. <a href="https://asimplemagic.com/?sample=asoverdog-spherical-leg">Open in Studio</a></td><td><a href="spherical-leg.md">spherical-leg.md</a></td></tr></tbody></table>
 
-The table reports peak-to-peak travel along the lateral axis of the original chassis frame during a calf-only sinusoidal sweep of ±0.08 rad at 0.5 Hz in MuJoCo 4.0.1.
+The loops show the same calf-only sinusoidal sweep of ±0.08 rad at 0.5 Hz in MuJoCo 4.0.1. The measurements report peak-to-peak toe travel along the lateral axis of the original chassis frame.
 
 ## Compare the gaits
 

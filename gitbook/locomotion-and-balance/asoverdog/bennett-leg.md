@@ -8,6 +8,8 @@ description: Inspect the spatial motion of the Bennett four-bar linkage on a fix
 
 This sample mounts the front-right leg from the [full Bennett quadruped](bennett.md) on a fixed stand. Adjacent hinge axes in the four-bar loop are skew. With the hip command held at zero, move the thigh or calf to see how the Bennett geometry guides the toe through space.
 
+![The Bennett linkage moves the toe through a spatial path on the stand](../../.gitbook/assets/asoverdog-bennett-leg.gif)
+
 ## Run in Studio
 
 1. Confirm that **Entry model** is `legs/bennett.xml` and select `home` from the simulator’s **Keyframe** menu.

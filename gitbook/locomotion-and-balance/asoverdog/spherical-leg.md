@@ -8,6 +8,8 @@ description: Inspect the curved links of a four-bar mechanism whose hinge axes m
 
 This sample mounts the front-right leg from the [full Spherical quadruped](spherical.md) on a fixed stand. The four-bar hinge axes meet at a common point. Orbit the scene to inspect the curved links, then hold the hip command at zero and move the thigh or calf to watch the toe sweep.
 
+![The curved Spherical linkage moves the toe back and forth on the stand](../../.gitbook/assets/asoverdog-spherical-leg.gif)
+
 ## Run in Studio
 
 1. Confirm that **Entry model** is `legs/spherical.xml` and select `home` from the simulator’s **Keyframe** menu.

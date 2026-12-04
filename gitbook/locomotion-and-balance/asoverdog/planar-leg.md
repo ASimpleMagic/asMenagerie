@@ -8,6 +8,8 @@ description: Inspect how parallel hinge axes keep the Planar four-bar linkage in
 
 This sample mounts the front-right leg from the [full Planar quadruped](planar.md) on a fixed stand. The four-bar hinge axes are parallel. View the leg from the side and hold the hip command at zero while moving the thigh or calf. The links move in a plane. Moving the hip changes the orientation of that plane.
 
+![The Planar linkage folds and extends in one plane on the stand](../../.gitbook/assets/asoverdog-planar-leg.gif)
+
 ## Run in Studio
 
 1. Confirm that **Entry model** is `legs/planar.xml` and select `home` from the simulator’s **Keyframe** menu.
