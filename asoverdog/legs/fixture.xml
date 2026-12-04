@@ -1,0 +1,9 @@
+<mujocoinclude>
+  <!-- The support holds the original chassis mounting frame above the floor. -->
+  <geom name="stand_foot" type="box" pos="-0.055 0.025 -0.518" size="0.165 0.135 0.022"
+    material="stand_frame" contype="1" conaffinity="2"/>
+  <geom name="stand_column" type="box" pos="-0.055 0.025 -0.252" size="0.035 0.040 0.246"
+    material="stand_frame" contype="1" conaffinity="2"/>
+  <geom name="stand_clamp" type="box" pos="0.034 -0.022 0" size="0.108 0.060 0.029"
+    material="stand_clamp" contype="1" conaffinity="2"/>
+</mujocoinclude>
