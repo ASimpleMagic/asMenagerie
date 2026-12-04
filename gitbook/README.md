@@ -29,7 +29,7 @@ Shared parts are documented across projects. A dash marks where shared use is un
 | [asMagiClaw](contact-sensing-and-manipulation/asmagiclaw/)          | iPhone 12 Pro + **asMagic App**                    | **MetaFinger** version from the ProSoRo family                                  | Four-bar gripper with a handle or flange                                        |
 | [asFinger](contact-sensing-and-manipulation/asfinger/)              | **reBot B601-RS**, iPhone 17 Pro wrist camera      | Arm model also used in the workbench and asMagicKnife                           | Round, square, and pad pushers, plus the slide fixture                          |
 | [asMagicKnife](contact-sensing-and-manipulation/asmagicknife/)      | **reBot B601-RS**, iPhone 17 Pro + **asMagic App** | Arm model also used in the workbench and asFinger                               | Food-cutting tool, compliant sensing structure, and high-speed marker camera    |
-| [asOverDog](locomotion-and-balance/asoverdog/)                      | Onboard compute and mobile perception              | **Compute, perception, and selected RobStride 01 motors** carried to asRoBallet | Bennett, Planar, and Spherical legs with fixed toes                             |
+| [asOverDog](locomotion-and-balance/asoverdog/)                      | Onboard compute and mobile perception              | **Compute, perception, and selected RobStride 01 motors** carried to asRoBallet | [Bennett leg](locomotion-and-balance/asoverdog/bennett-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg)) · [Planar leg](locomotion-and-balance/asoverdog/planar-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg)) · [Spherical leg](locomotion-and-balance/asoverdog/spherical-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg)) |
 | [asRoBallet](locomotion-and-balance/asroballet/)                    | iPhone 12 Pro, **asMagic App**, onboard compute    | **Compute, perception, and selected RobStride 01 motors** from asOverDog        | [BallBot base with ballast](locomotion-and-balance/asroballet/ballbot-base.md) ([Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot)) · [Fixed-stand upper body](locomotion-and-balance/asroballet/upper-body.md) ([Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body)) |
 | [ASimpleDog Series](locomotion-and-balance/asimpledog/)             | Design atlas, RobStride 06 actuator test bench     | —                                                                               | Side-mounted and front-mounted hip layouts across 16 stances                    |
 
@@ -103,6 +103,9 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asOverDog · Bennett | Published policy | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-bennett) |
 | asOverDog · Planar | Published policy | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-planar) |
 | asOverDog · Spherical | Published policy | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-spherical) |
+| asOverDog · Bennett leg mechanism | Interactive controls | `legs/bennett.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg) | [Read guide](locomotion-and-balance/asoverdog/bennett-leg.md) |
+| asOverDog · Planar leg mechanism | Interactive controls | `legs/planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg) | [Read guide](locomotion-and-balance/asoverdog/planar-leg.md) |
+| asOverDog · Spherical leg mechanism | Interactive controls | `legs/spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg) | [Read guide](locomotion-and-balance/asoverdog/spherical-leg.md) |
 | ASimpleDog Series · Side-mounted | Visual reference | `scene_s_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted) | [Read guide](locomotion-and-balance/asimpledog/side-mounted.md) |
 | ASimpleDog Series · Front-mounted | Visual reference | `scene_f_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) | [Read guide](locomotion-and-balance/asimpledog/front-mounted.md) |
 
@@ -116,7 +119,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asRoBallet · Humanoid upper body on a fixed stand | Interactive controls | `upper_body/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) | [Read guide](locomotion-and-balance/asroballet/upper-body.md) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at aca78a3](https://github.com/ASimpleMagic/asMenagerie/blob/aca78a33503885f06d707b082785b1de87d3c13e/studio-samples.json)
+[View studio-samples.json at 96a9d8e](https://github.com/ASimpleMagic/asMenagerie/blob/96a9d8e7365aaae3550fa1d38a2d8c7096cb0b46/studio-samples.json)
 
 ## Run the research models
 

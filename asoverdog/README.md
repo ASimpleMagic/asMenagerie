@@ -31,6 +31,24 @@ convex hulls of the Spherical variant's collision meshes.
 The included position servos support interactive testing and small joint
 commands.
 
+## Standalone leg mechanisms
+
+Each scene isolates the corresponding front-right leg on a fixed stand. The
+two point constraints and passive hinges retain the original closed loop.
+Use the hip, thigh, and calf position controls to compare toe motion from
+the `home` keyframe.
+
+| Mechanism | Scene | Studio |
+| --- | --- | --- |
+| Bennett | [Bennett leg](legs/bennett.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg) |
+| Planar | [Planar leg](legs/planar.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg) |
+| Spherical | [Spherical leg](legs/spherical.xml) | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg) |
+
+In MuJoCo 4.0.1, separate sinusoidal sweeps of ±0.08 rad at 0.5 Hz stayed
+within 0.026 mm of closure at both loop anchors in all three variants. The
+combined phased ±0.35 rad sweep stayed within 0.922 mm. Both tests ran with
+zero contacts and no simulator warnings.
+
 ## Published gaits in Studio
 
 Choose **Open asOverDog**, select a scene under **Entry model**, and click

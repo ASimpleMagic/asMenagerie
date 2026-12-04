@@ -1,0 +1,266 @@
+{
+  "mujoco_version": "4.0.1",
+  "seconds_per_trial": 4,
+  "sweep_hz": 0.5,
+  "repeats": 2,
+  "variants": {
+    "bennett": {
+      "home_anchor_gap_mm": 5.222730514527037e-05,
+      "independent_dofs": 3,
+      "sweeps": {
+        "motor_hip_FR": {
+          "amplitudes_rad": [
+            0.08,
+            0.0,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.008503085599360692,
+          "tip_excursion_xyz_mm": [
+            0.6803097115520851,
+            37.54307662174738,
+            18.117208687719653
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "b5420be266932d6c8ac17cbcf8201f6ac09cbc325c8fb5706b014ff12d444b89"
+        },
+        "motor_thigh_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.08,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.00947550592042289,
+          "tip_excursion_xyz_mm": [
+            37.61336490262268,
+            3.076868037069469,
+            1.9919035126010343
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "5dfafe60df49e3b67d03af01f3fdbb77b067701b08d8540618e370900fb15ba8"
+        },
+        "motor_calf_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.0,
+            0.08
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.01503031554559145,
+          "tip_excursion_xyz_mm": [
+            21.954340958124735,
+            39.73889621916427,
+            17.41361121489904
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "0beaf7aa6198547af9d943050470865fd85d038e5e722aedf1d9da55de1d0fa4"
+        },
+        "combined_phased": {
+          "amplitudes_rad": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "phases_rad": [
+            0.0,
+            1.0471975511965976,
+            1.5707963267948966
+          ],
+          "peak_anchor_gap_mm": 0.8036747159344624,
+          "tip_excursion_xyz_mm": [
+            245.3606519127354,
+            216.53788750498566,
+            114.54365125800048
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "aa6f7bcb8eccc08150adf2fbf3e4b692203b647b342f42331cb950f5d5226c6c"
+        }
+      }
+    },
+    "planar": {
+      "home_anchor_gap_mm": 3.385331574631805e-05,
+      "independent_dofs": 3,
+      "sweeps": {
+        "motor_hip_FR": {
+          "amplitudes_rad": [
+            0.08,
+            0.0,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.014825376942813537,
+          "tip_excursion_xyz_mm": [
+            0.8238667365311481,
+            39.928947853951485,
+            18.554741015871954
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "d0c1075c6cf3f102352f5dd5546ecad95972b0cfeefc34ae618c1209e03fb656"
+        },
+        "motor_thigh_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.08,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.015455807022819639,
+          "tip_excursion_xyz_mm": [
+            42.4048661813235,
+            3.023096688801324,
+            2.191387811386558
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "7df32f3bb09687ede988cfe625b42c68836d20b6e1e4814f68305a36676f7f84"
+        },
+        "motor_calf_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.0,
+            0.08
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.012583893084371724,
+          "tip_excursion_xyz_mm": [
+            26.485512116451865,
+            4.754204981827826,
+            20.81251994484279
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "8eeda1d396211ed820382ea8b39d9cdabe122eb335fa96cdabb5091daf611ea8"
+        },
+        "combined_phased": {
+          "amplitudes_rad": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "phases_rad": [
+            0.0,
+            1.0471975511965976,
+            1.5707963267948966
+          ],
+          "peak_anchor_gap_mm": 0.9215570180392437,
+          "tip_excursion_xyz_mm": [
+            275.2953984070171,
+            170.35625168536285,
+            126.42618816576035
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "a91eda7b5793f1697325cdc2a3d22e97551fb7be4343a96d56871232d8d69515"
+        }
+      }
+    },
+    "spherical": {
+      "home_anchor_gap_mm": 3.3350675789525276e-05,
+      "independent_dofs": 3,
+      "sweeps": {
+        "motor_hip_FR": {
+          "amplitudes_rad": [
+            0.08,
+            0.0,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.025145885470363245,
+          "tip_excursion_xyz_mm": [
+            0.8954404582035558,
+            35.2245565568752,
+            16.462015705041523
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "dfb33c87f8449932b9369ef5eb7cd18ee9073b6ad111ac5771d49c766cf01971"
+        },
+        "motor_thigh_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.08,
+            0.0
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.0252305209447788,
+          "tip_excursion_xyz_mm": [
+            38.002374185039464,
+            3.9311059872925993,
+            2.3375215030100316
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "aea6a36f74de18814a3b916565429758987e5231bdbb7042160277ff6b7e9301"
+        },
+        "motor_calf_FR": {
+          "amplitudes_rad": [
+            0.0,
+            0.0,
+            0.08
+          ],
+          "phases_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_anchor_gap_mm": 0.021954502520120635,
+          "tip_excursion_xyz_mm": [
+            23.828056765373002,
+            6.284329749366574,
+            20.39702743516608
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "08fbd291810bb9ebe3374f8358710bbfb4b323c493f36811336aaa39cae589b4"
+        },
+        "combined_phased": {
+          "amplitudes_rad": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "phases_rad": [
+            0.0,
+            1.0471975511965976,
+            1.5707963267948966
+          ],
+          "peak_anchor_gap_mm": 0.8430411244581548,
+          "tip_excursion_xyz_mm": [
+            245.7202370764931,
+            154.12876200946388,
+            115.37431974043389
+          ],
+          "contact_count": 0,
+          "repeatable_state_sha256": "c624b3b0df99383302c8fcd1c1b9a236a438f07ac18601225e7a4efe5ec38e9d"
+        }
+      }
+    }
+  }
+}

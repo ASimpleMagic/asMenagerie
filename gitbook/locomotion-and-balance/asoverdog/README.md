@@ -34,6 +34,18 @@ Select a card to open its guide.
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3>asOverDog Bennett</h3></td><td><img src="../../.gitbook/assets/asoverdog-bennett.webp" alt="" data-size="original"></td><td>An overconstrained spatial four-bar linkage. Start with a straight-line run in the default variant. <a href="https://asimplemagic.com/?sample=asoverdog-bennett">Open in Studio</a></td><td><a href="bennett.md">bennett.md</a></td></tr><tr><td><h3>asOverDog Planar</h3></td><td><img src="../../.gitbook/assets/asoverdog-planar.webp" alt="" data-size="original"></td><td>A planar four-bar linkage with parallel joint axes. Inspect the straight leg links and try a lateral velocity command. <a href="https://asimplemagic.com/?sample=asoverdog-planar">Open in Studio</a></td><td><a href="planar.md">planar.md</a></td></tr><tr><td><h3>asOverDog Spherical</h3></td><td><img src="../../.gitbook/assets/asoverdog-spherical.webp" alt="" data-size="original"></td><td>A spherical four-bar linkage whose hinge axes meet at a common point. Inspect the curved links and apply a turning command. <a href="https://asimplemagic.com/?sample=asoverdog-spherical">Open in Studio</a></td><td><a href="spherical.md">spherical.md</a></td></tr></tbody></table>
 
+## Standalone leg mechanisms
+
+Each sample puts the front-right leg of one variant on the same fixed stand. To compare the toe paths, start at `home` and move `motor_calf_FR` between −0.08 and +0.08 rad while keeping the hip and thigh commands at zero.
+
+| Mechanism guide | Four-bar hinge axes | Lateral toe travel | Studio |
+| --- | --- | ---: | --- |
+| [Bennett leg mechanism](bennett-leg.md) | Adjacent axes are skew | 39.74 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg) |
+| [Planar leg mechanism](planar-leg.md) | Parallel | 4.75 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg) |
+| [Spherical leg mechanism](spherical-leg.md) | Meet at a common point | 6.28 mm | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg) |
+
+The table reports peak-to-peak travel along the lateral axis of the original chassis frame during a calf-only sinusoidal sweep of ±0.08 rad at 0.5 Hz in MuJoCo 4.0.1.
+
 ## Compare the gaits
 
 The launch link selects the entry scene and its gait, then pauses at `home`. Use **Reset home** before each trial. Start with the same forward command in all three scenes and compare the measured velocities after the same elapsed simulation time. The three previews show this forward run.

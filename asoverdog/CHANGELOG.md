@@ -1,5 +1,10 @@
 # asOverDog changelog
 
+## 2026-12-04
+
+- Added standalone Bennett, Planar, and Spherical front-right leg scenes with
+  a common fixed stand, the original loop constraints, and manual controls.
+
 ## 2026-11-23
 
 - Listed Bennett, Planar, and Spherical separately in the Quadrupeds gallery,
