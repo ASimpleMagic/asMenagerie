@@ -26,19 +26,21 @@ Compare point feet, articulated sole feet, and powered wheels on the same biped.
 
 Compare 27-actuator closed-loop dynamics with a serial model suited to pose inspection and retargeting. LimX provides an example trajectory for a motion-tracking lab.
 
-[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/f1be05026e147121a5dd0a752fbf9aba257f2cd1/assets/limx-luna-studio.zip) · [LimX motion example](https://github.com/limxdynamics/luna-beyondmimic/blob/main/motions/README.md)
+[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/a68a0ac7b32e9e381c6150dce824fd121f4ebc32/assets/limx-luna-studio.zip) · [LimX motion example](https://github.com/limxdynamics/luna-beyondmimic/blob/main/motions/README.md)
 
 ### LimX TRON 2B DACH
 
 Use the fixed-stand dual-arm model to study coordinated reaches and task-space control. Compare the base and grasper configurations.
 
-[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/f1be05026e147121a5dd0a752fbf9aba257f2cd1/assets/limx-tron2-dach-studio.zip)
+[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/a68a0ac7b32e9e381c6150dce824fd121f4ebc32/assets/limx-tron2-dach-studio.zip)
 
 ### LimX TRON 2B DASF
 
 Add a floating base and legs to the dual-arm system. Compare the fixed-stand and whole-body models to identify the extra balance and contact considerations that enter a reaching task.
 
-[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dasf) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/f1be05026e147121a5dd0a752fbf9aba257f2cd1/assets/limx-tron2-dasf-studio.zip)
+[Source package](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dasf) · [Download Studio ZIP](https://raw.githubusercontent.com/ASimpleMagic/asMenagerie/a68a0ac7b32e9e381c6150dce824fd121f4ebc32/assets/limx-tron2-dasf-studio.zip)
+
+The Luna and TRON 2 Studio ZIPs set a 64 MiB MuJoCo simulation memory arena for browser use. The pinned source packages retain the original model settings.
 
 ## Reuse and citation
 
