@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04
+
+- Added a standalone BallBot base with inertially equivalent ballast and a
+  standalone humanoid upper body on a fixed stand.
+- Validated the published balance and velocity policies on the BallBot sample
+  and ran actuator sweeps on the fixed-stand sample in MuJoCo 4.0.1.
+
 ## 2026-11-22
 
 - Added the `upright` reset keyframe to the floating-ball scene and validated

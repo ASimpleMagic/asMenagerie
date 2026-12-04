@@ -5,12 +5,14 @@ and an actuated upper body.
 
 ## Scene variants
 
-| Scene | Ball configuration |
+| Scene | Configuration |
 | --- | --- |
 | [`scene.xml`](scene.xml) | Default. An independent free joint lets contact couple the ball to the wheels and floor. This is the default configuration in the [Newton v1.6.0 example](https://github.com/newton-physics/newton/blob/v1.6.0/newton/examples/robot/example_robot_asroballet.py). |
 | [`scene_ball_joint.xml`](scene_ball_joint.xml) | A spherical joint connects the ball to the base and lets it rotate around the joint anchor. |
+| [`ballbot/scene.xml`](ballbot/scene.xml) | BallBot base with three driven omni-wheels and a fixed inertial payload. |
+| [`upper_body/scene.xml`](upper_body/scene.xml) | Original torso, dual arms, neck, and head on a fixed stand with ten position actuators. |
 
-The standalone robot entries are
+The full-robot model entries are
 [`asRoBallet_floating_ball.xml`](asRoBallet_floating_ball.xml) and
 [`asRoBallet.xml`](asRoBallet.xml). Load `scene.xml` in MuJoCo Studio to open the default scene.
 Balancing and tracking require a controller.
@@ -32,7 +34,7 @@ mujoco.mj_forward(model, data)
 
 ## Compatibility
 
-Both variants were tested in native MuJoCo 4.0.0 and 4.0.1. Set the contact
+Both full-robot variants were tested in native MuJoCo 4.0.0 and 4.0.1. Set the contact
 solver options at the scene level when combining robots. The supplied scenes use an elliptic friction cone,
 `impratio="10"`, and `noslip_iterations="1"`.
 
@@ -52,6 +54,21 @@ mapping from the [Newton v1.6.0 example](https://github.com/newton-physics/newto
 - Three repeats of each trial produced identical sampled states and controls
   on that host. Every sampled floor contact in the controlled trials was on
   the ball.
+
+### Standalone validation
+
+- **BallBot base with ballast.** A rigid 7.73 kg ballast matches the removed
+  upper body’s mass, center of mass, and inertia in `upright`. The original
+  policies held station for 20 s with at most 0.090 m drift and 0.87° absolute
+  roll or pitch. Four 10 s velocity trials stayed within 2.18° of upright.
+  See the [validation results](ballbot/validation.json) and [test script](ballbot/validate.py).
+- **Humanoid upper body on a fixed stand.** All ten position actuators were
+  tested from the `neutral` and `home` keyframes. Forty sweeps ran with zero
+  contacts and a maximum settled error of 0.92°. See the
+  [test script](upper_body/validate.py).
+
+Both standalone scenes were verified in MuJoCo 4.0.1 and the main Studio
+editor and simulator.
 
 ## Source and citation
 

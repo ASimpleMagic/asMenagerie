@@ -1,0 +1,131 @@
+<mujocoinclude>
+  <body name="torso_link" pos="-3.583106902738109e-08 -1.526772356719164e-07 0.4400003721030327" quat="1 0 0 0">
+    <geom class="visual" name="torso_link_geom" type="mesh" mesh="torso_link" pos="0 0 0" quat="1 0 0 0"/>
+    <geom class="collision" name="torso_link_collision_core" type="capsule" size="0.065" fromto="0 0 0.08 0 0 0.40"/>
+    <geom class="collision" name="torso_link_collision_shoulder" type="capsule" size="0.05"
+      fromto="0 -0.11 0.39 0 0.11 0.39"/>
+    <inertial mass="3.2042605310287064" pos="-1.6013326371601945e-05 -1.0744270105157319e-05 0.34937362535593"
+      fullinertia="0.06334146895523768 0.04663263530859074 0.02111375962377963 -1.1009513608811435e-05 0.00037934627063380277 5.775288224710326e-07"/>
+    <body name="neck_link" pos="3.5786065771099459e-08 1.5267673482892651e-07 0.47399962789696776" quat="1 0 0 0">
+      <joint class="torso_joint" name="neck_joint" type="hinge" axis="0 0 1" pos="0 0 0" limited="true"
+        range="-3.14 3.14"/>
+      <geom class="visual" name="neck_link_geom" type="mesh" mesh="neck_link"
+        pos="-3.5786067809667331e-08 -1.5267673565049155e-07 3.7210303283058933e-07" quat="1 0 0 0"/>
+      <inertial mass="0.6024876453871971" pos="-0.00060480919553463285 0.0053730549267241778 0.040723327282059421"
+        fullinertia="0.0005387498816373792 0.0006647047803757507 0.0003746653098801926 -1.2150198739273867e-06 1.964598514418685e-06 -6.496444910251773e-05"/>
+      <body name="head_link" pos="0 0 0.051999999999980936" quat="1 0 0 0">
+        <joint class="torso_joint" name="head_joint" type="hinge" axis="0 1 0" pos="0 0 0" limited="true"
+          range="-1.5 1.5"/>
+        <geom class="visual" name="head_link_geom" type="mesh" mesh="head_link" material="dark"
+          pos="-3.5786069164782536e-08 -1.5267673767263568e-07 3.7210305106963326e-07"
+          quat="0.70710678118654757 0.70710678118654746 0 0"/>
+        <geom class="collision" name="head_link_collision_geom" type="sphere" size="0.075" pos="0.048 0 0.096"/>
+        <inertial mass="0.41566857186457795" pos="0.051514790795471978 -0.0011640226491266836 0.097211574799783734"
+          fullinertia="0.0016807421181515014 0.0011870976231925469 0.00093857075057791808 -9.9204030959273882e-06 -0.00042160476073791619 -1.0995743528604207e-05"/>
+      </body>
+    </body>
+    <body name="right_shoulder_pitch_link" pos="3.5794041181005878e-08 -0.1589998473231766 0.38999962789679948"
+      quat="1 0 0 0">
+      <joint class="torso_joint" name="right_shoulder_pitch_joint" type="hinge" axis="0 1 0" pos="0 0 0" limited="true"
+        range="-3.0892 2.6704"/>
+      <geom class="visual" name="right_shoulder_pitch_link_geom" type="mesh" mesh="right_shoulder_pitch_link"
+        pos="-3.5715236021772017e-08 -1.5267682362857707e-07 3.7210246605834405e-07"
+        quat="3.3567501373576225e-11 3.3567540625905464e-11 -0.70710678118654746 0.70710678118654757"/>
+      <inertial mass="0.4285978598682473" pos="-0.0035057208004766771 -0.049736597388410762 0.00096531846039728947"
+        fullinertia="0.00038191367091916961 0.00027008837993292088 0.00028870719594374465 -7.1528100932659078e-06 2.5690410752563979e-07 -7.0382489936693843e-07"/>
+      <body name="right_shoulder_roll_link" pos="0 -0.052000000108387907 -4.2800429866929335e-11" quat="1 0 0 0">
+        <joint class="torso_joint" name="right_shoulder_roll_joint" type="hinge" axis="1 0 0" pos="0 0 0" limited="true"
+          range="-2.2515 1.5882"/>
+        <geom class="visual" name="right_shoulder_roll_link_geom" type="mesh" mesh="right_shoulder_roll_link"
+          pos="0.017999964284785789 -1.5256840146832766e-07 3.7214356220361883e-07"
+          quat="-0.50003640746222144 -0.49996358988655937 -0.50003640750970924 -0.49996358983910388"/>
+        <inertial mass="0.45915238056305535" pos="-0.00093467597444268219 -1.8557792167278597e-06 -0.10266809848019756"
+          fullinertia="0.00059089798158056071 0.00061572256647120206 0.00036958677226403444 -3.6403824235693168e-08 -1.6969692848193159e-06 -1.1767438479895389e-07"/>
+        <body name="right_shoulder_yaw_link" pos="0 0 -0.13399999985166935" quat="1 0 0 0">
+          <joint class="torso_joint" name="right_shoulder_yaw_joint" type="hinge" axis="0 0 1" pos="0 0 0"
+            limited="true" range="-2.618 2.618"/>
+          <geom class="visual" name="right_shoulder_yaw_link_geom" type="mesh" mesh="right_shoulder_yaw_link"
+            pos="-3.5727932942120739e-08 -1.9667691349028193e-05 3.7341798661816869e-07"
+            quat="-0.7120566338975578 5.185023842369527e-05 -5.1126891302655242e-05 -0.70212202986380734"/>
+          <geom class="collision" name="right_shoulder_yaw_collision_geom" type="capsule" size="0.046"
+            fromto="0 0 0.125 0 0 -0.125"/>
+          <inertial mass="0.4627321597115143" pos="-0.00094249854053423711 -0.0032554699830349689 -0.11620297190645895"
+            fullinertia="0.00055499218115315154 0.00064725882362421934 0.00027990205911210064 8.6746861908852219e-07 -2.302023423027624e-06 -1.6614430110767197e-05"/>
+          <body name="right_elbow_link" pos="0 0 -0.1250022425180706" quat="1 0 0 0">
+            <joint class="torso_joint" name="right_elbow_joint" type="hinge" axis="0 1 0" pos="0 0 0" limited="true"
+              range="-1.0472 2.0944"/>
+            <geom class="visual" name="right_elbow_link_geom" type="mesh" mesh="right_elbow_link"
+              pos="-0.000006476214810251235 -0.026535256362601938 -0.00037234232579722053"
+              quat="-0.49651140070870287 -0.5034634107626345 0.5035367380730256 -0.4964390963656208"/>
+            <geom class="collision" name="right_elbow_collision_geom" type="capsule" size="0.03"
+              fromto="0.01 -0.002539 0 0.20 -0.002564 0"/>
+            <inertial mass="0.08452681925222644"
+              pos="0.0817247211274807484 -0.000636168567746512453 6.10782539137696761e-05"
+              fullinertia="3.40896682719497591e-05 0.000414732705070502592 0.000427982108972241424 -1.01546075000519717e-06 -9.90927544715774212e-08 -1.8962270739502292e-07"/>
+            <body name="right_hand_link" pos="0.23799738020861633 0 0" quat="1 0 0 0">
+              <geom class="visual" name="right_hand_link_geom" type="mesh" mesh="hand_link" material="orange"
+                pos="0 -0.00007253328560589621 -0.00000003575144416384687"
+                quat="0.4964390963536736 0.5035367380612417 0.5034634107744209 -0.4965114007206475"/>
+              <geom class="collision" name="right_hand_link_collision_geom" type="sphere" size="0.038" pos="0.045 0 0"/>
+              <inertial mass="0.32306793312334026"
+                pos="0.0316743514334948614 -6.94904849407248381e-05 0.000125194224437857562"
+                fullinertia="0.000144476814680651868 0.000356172429346065514 0.00035730742394892562 1.08562371657191581e-08 1.43857784336359002e-06 -1.89394094532963684e-08"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="left_shoulder_pitch_link" pos="3.5794040894925615e-08 0.15900015267682377 0.38999962789713566"
+      quat="1 0 0 0">
+      <joint class="torso_joint" name="left_shoulder_pitch_joint" type="hinge" axis="0 1 0" pos="0 0 0" limited="true"
+        range="-3.0892 2.6704"/>
+      <geom class="visual" name="left_shoulder_pitch_link_geom" type="mesh" mesh="left_shoulder_pitch_link"
+        pos="-3.5715239929756209e-08 -1.526768238783764e-07 3.7210213154814462e-07"
+        quat="3.3567501373576225e-11 3.3567540625905464e-11 -0.70710678118654746 0.70710678118654757"/>
+      <inertial mass="0.4197959811631081" pos="-0.0035384563343647743 0.049690159959561352 0.00097270250547555615"
+        fullinertia="0.00037901241639056219 0.00026635451545675172 0.00028510209686776389 7.1885928166058237e-06 1.6519497314183736e-07 6.6335484628531857e-07"/>
+      <body name="left_shoulder_roll_link" pos="0 0.052000000000000469 1.7637211136012354e-12" quat="1 0 0 0">
+        <joint class="torso_joint" name="left_shoulder_roll_joint" type="hinge" axis="1 0 0" pos="0 0 0" limited="true"
+          range="-1.5882 2.2515"/>
+        <geom class="visual" name="left_shoulder_roll_link_geom" type="mesh" mesh="left_shoulder_roll_link"
+          pos="0.017999964284779502 -1.5267679057171533e-07 3.7209864789032561e-07"
+          quat="-0.5000000000237198 -0.49999999997626821 0.49999999997626016 0.50000000002375178"/>
+        <inertial mass="0.4591563607035851" pos="-0.0009345073695043761 -1.3401234253446193e-05 -0.10266776299162134"
+          fullinertia="0.00059090382108144073 0.00061573004982978081 0.00036958820941117288 3.6157425439448148e-08 -1.6999368537404614e-06 8.1821806279338986e-08"/>
+        <body name="left_shoulder_yaw_link" pos="1.272583080580425e-11 1.5251688800788088e-13 -0.13400000000171003"
+          quat="1 0 0 0">
+          <joint class="torso_joint" name="left_shoulder_yaw_joint" type="hinge" axis="0 0 1" pos="0 0 0" limited="true"
+            range="-2.618 2.618"/>
+          <geom class="visual" name="left_shoulder_yaw_link_geom" type="mesh" mesh="left_shoulder_yaw_link"
+            pos="-3.5740664565499949e-08 -1.5267693923057833e-07 3.7210206671110484e-07"
+            quat="-3.3552827183314093e-11 -0.70710678118653902 0.7071067811865559 3.3581193381593266e-11"/>
+          <geom class="collision" name="left_shoulder_yaw_collision_geom" type="capsule" size="0.046"
+            fromto="0 0 -0.125 0 0 0.125"/>
+          <inertial mass="0.4627321597109813" pos="-0.00089718252300088289 0.0032316495334986164 -0.11620344323692403"
+            fullinertia="0.00055498601229489225 0.00064726982398362006 0.00027989722761020508 4.287608615018633e-07 -2.0690003266194188e-06 1.6591634864177614e-05"/>
+          <body name="left_elbow_link" pos="0 0 -0.1250000000000209" quat="1 0 0 0">
+            <joint class="torso_joint" name="left_elbow_joint" type="hinge" axis="0 1 0" pos="0 0 0" limited="true"
+              range="-1.0472 2.0944"/>
+            <geom class="visual" name="left_elbow_link_geom" type="mesh" mesh="left_elbow_link"
+              pos="-0.00000037210209103549785 0.026499847323063392 -0.00000003575253178799553"
+              quat="-0.5000000000237195 -0.5000000000237516 0.49999999997626077 -0.4999999999762684"/>
+            <geom class="collision" name="left_elbow_collision_geom" type="capsule" size="0.03"
+              fromto="0.01 0.0025 0 0.20 0.0025 0"/>
+            <inertial mass="0.08453041843930957"
+              pos="0.0817265023945020902 0.000584473202392184893 6.9307682960720901e-05"
+              fullinertia="3.40913067465003345e-05 0.000414730294413144887 0.000427986785538598462 1.07125377928372783e-06 -8.40132449772244235e-08 3.42645699451018885e-09"/>
+            <body name="left_hand_link" pos="0.23799962789790821 0 0" quat="1 0 0 0">
+              <geom class="visual" name="left_hand_link_geom" type="mesh" mesh="hand_link" material="orange"
+                pos="0 -0.00000015267693125736728 -0.00000003577513125945958"
+                quat="-0.5000000000237533 0.5000000000237137 0.49999999997627426 0.4999999999762591"/>
+              <geom class="collision" name="left_hand_link_collision_geom" type="sphere" size="0.038" pos="0.045 0 0"/>
+              <inertial mass="0.32306793312334026"
+                pos="0.0316743506544253164 -9.56701813734795869e-06 -0.000125145841486184046"
+                fullinertia="0.000144476816007852208 0.000356172125814793348 0.00035730772615298861 -2.38922708301456332e-10 -1.43871917548607312e-06 -2.77817732354379815e-09"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </body>
+</mujocoinclude>

@@ -1,0 +1,90 @@
+<mujoco model="asRoBallet upper body on fixed stand">
+  <compiler angle="radian" meshdir="../assets/"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <statistic center="0 0 0.55" extent="1.18"/>
+  <visual>
+    <global azimuth="135" elevation="-17"/>
+  </visual>
+  <custom>
+    <numeric name="filament.clear_color" data="0.48 0.55 0.63 1"/>
+  </custom>
+  <default>
+    <default class="torso_joint">
+      <joint damping="0.01" frictionloss="0.1" armature="0.0"/>
+      <position kp="100" dampratio="1"/>
+    </default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" rgba="0.76 0.79 0.83 1"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh" rgba="0.2 0.6 0.2 0.3" contype="1" conaffinity="9"
+        friction="1 0.005 0.0001"/>
+    </default>
+    <default class="stand">
+      <geom type="box" contype="1" conaffinity="1" material="stand_frame"/>
+    </default>
+  </default>
+  <asset>
+    <texture name="studio_checker" type="2d" builtin="checker" width="256" height="256"
+      rgb1="0.25 0.32 0.36" rgb2="0.30 0.37 0.41"/>
+    <material name="studio_floor" texture="studio_checker" texrepeat="4 4" texuniform="true"/>
+    <material name="stand_frame" rgba="0.17 0.23 0.28 1"/>
+    <material name="stand_mount" rgba="0.47 0.55 0.62 1"/>
+    <material name="dark" rgba="0.2 0.2 0.2 1"/>
+    <material name="orange" rgba="0.7 0.2 0 1"/>
+    <mesh name="torso_link" file="torso_link.stl"/>
+    <mesh name="neck_link" file="neck_link.stl"/>
+    <mesh name="head_link" file="head_link.stl"/>
+    <mesh name="right_shoulder_pitch_link" file="right_shoulder_pitch_link.stl"/>
+    <mesh name="right_shoulder_roll_link" file="right_shoulder_roll_link.stl"/>
+    <mesh name="right_shoulder_yaw_link" file="right_shoulder_yaw_link.stl"/>
+    <mesh name="right_elbow_link" file="right_elbow_link.stl"/>
+    <mesh name="left_shoulder_pitch_link" file="left_shoulder_pitch_link.stl"/>
+    <mesh name="left_shoulder_roll_link" file="left_shoulder_roll_link.stl"/>
+    <mesh name="left_shoulder_yaw_link" file="left_shoulder_yaw_link.stl"/>
+    <mesh name="left_elbow_link" file="left_elbow_link.stl"/>
+    <mesh name="hand_link" file="hand_link.stl"/>
+  </asset>
+  <worldbody>
+    <light name="key" directional="true" pos="1.6 -1.2 2.8" dir="-0.45 0.34 -1"
+      ambient="0.32 0.32 0.32" diffuse="0.65 0.65 0.65"/>
+    <light name="fill" directional="true" pos="0 2 2.2" dir="0 -1 -1"
+      diffuse="0.26 0.29 0.32" castshadow="false"/>
+    <geom name="floor" type="plane" size="0 0 0.1" material="studio_floor" contype="8" conaffinity="15"/>
+    <camera name="inspection" mode="targetbody" target="torso_link" pos="1.6 -1.25 0.98" fovy="41"/>
+    <!-- With no joint on this body or torso_link, the stand and mounting frame are welded to the world. -->
+    <body name="upper_body_stand">
+      <geom name="stand_foot" class="stand" pos="-0.035 0 0.025" size="0.23 0.24 0.025"/>
+      <geom name="stand_column" class="stand" pos="-0.10 0 0.225" size="0.045 0.046 0.175"/>
+      <geom name="stand_mount" class="stand" pos="-0.020 0 0.42" size="0.093 0.035 0.02"
+        material="stand_mount"/>
+      <include file="torso.xml"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <position class="torso_joint" name="neck_joint" joint="neck_joint" ctrlrange="-3.14 3.14" forcerange="-17 17"/>
+    <position class="torso_joint" name="head_joint" joint="head_joint" ctrlrange="-1.5 1.5" forcerange="-17 17"/>
+    <position class="torso_joint" name="right_shoulder_pitch_joint" joint="right_shoulder_pitch_joint"
+      ctrlrange="-3.0892 2.6704" forcerange="-17 17"/>
+    <position class="torso_joint" name="right_shoulder_roll_joint" joint="right_shoulder_roll_joint"
+      ctrlrange="-2.2515 1.5882" forcerange="-17 17"/>
+    <position class="torso_joint" name="right_shoulder_yaw_joint" joint="right_shoulder_yaw_joint"
+      ctrlrange="-2.618 2.618" forcerange="-17 17"/>
+    <position class="torso_joint" name="right_elbow_joint" joint="right_elbow_joint" ctrlrange="-1.0472 2.0944"
+      forcerange="-17 17"/>
+    <position class="torso_joint" name="left_shoulder_pitch_joint" joint="left_shoulder_pitch_joint"
+      ctrlrange="-3.0892 2.6704" forcerange="-17 17"/>
+    <position class="torso_joint" name="left_shoulder_roll_joint" joint="left_shoulder_roll_joint"
+      ctrlrange="-1.5882 2.2515" forcerange="-17 17"/>
+    <position class="torso_joint" name="left_shoulder_yaw_joint" joint="left_shoulder_yaw_joint"
+      ctrlrange="-2.618 2.618" forcerange="-17 17"/>
+    <position class="torso_joint" name="left_elbow_joint" joint="left_elbow_joint" ctrlrange="-1.0472 2.0944"
+      forcerange="-17 17"/>
+  </actuator>
+  <keyframe>
+    <key name="neutral"/>
+    <!-- The arms-down pose and matching servo commands from the original upright keyframe. -->
+    <key name="home" qpos="0 0 0 0 0 1.5707963267948966 0 0 0 1.5707963267948966"
+      ctrl="0 0 0 0 0 1.5707963267948966 0 0 0 1.5707963267948966"/>
+  </keyframe>
+</mujoco>

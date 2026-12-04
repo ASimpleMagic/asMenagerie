@@ -1,0 +1,195 @@
+{
+  "mujoco": "4.0.1",
+  "onnxruntime": "1.32.0",
+  "policy_hz": 100,
+  "policy_sha256": {
+    "station_keeping": "e4e0d25c5d61219975c7de128e010ff32a550659a9b3a61d784c5f49f79a4a96",
+    "velocity_tracking": "3cad73632c4d142ddc7b30fcc13714f0b9d6cf0c0a4638c2865e354b920d8ed1"
+  },
+  "inertial_equivalence": {
+    "ballast_mass_kg": 7.7297767539391895,
+    "ballast_com_in_mount_frame_m": [
+      0.00211016185918241,
+      0.00010563169178439335,
+      0.3017300957363507
+    ],
+    "ballast_inertia_about_com_in_mount_frame_kg_m2": [
+      [
+        0.47174173273581693,
+        1.6336283206470442e-05,
+        -0.006732070859553014
+      ],
+      [
+        1.6336283206470442e-05,
+        0.29904622360199484,
+        -0.0004568221866551106
+      ],
+      [
+        -0.006732070859553014,
+        -0.0004568221866551106,
+        0.18241886886825406
+      ]
+    ],
+    "system_mass_with_ball_kg": 16.393017633070045,
+    "system_com_at_reset_m": [
+      0.0018177958031336133,
+      0.0001780423813016792,
+      0.5453455468063867
+    ],
+    "dimensions": {
+      "nq": 53,
+      "nv": 51,
+      "nu": 3,
+      "nbody": 43,
+      "nsensor": 15
+    }
+  },
+  "trial_repeats": 2,
+  "trials": [
+    {
+      "name": "uncontrolled",
+      "seconds": 3,
+      "policy": null,
+      "target_vx_vy_wz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_roll_deg": 177.9452295258514,
+      "max_abs_pitch_deg": 89.66269509132978,
+      "first_above_20_deg_s": 1.6000000000000012,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 83,
+      "warnings": {},
+      "repeated_trajectory_sha256": "ce4b144aaad231f40e131e449e9368ccdf857536d7803b56a4bb5ddcb529ac48"
+    },
+    {
+      "name": "station",
+      "seconds": 20,
+      "policy": "station_keeping",
+      "target_vx_vy_wz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_roll_deg": 0.574501761576628,
+      "max_abs_pitch_deg": 0.8647112361260372,
+      "first_above_20_deg_s": null,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 0,
+      "warnings": {},
+      "repeated_trajectory_sha256": "593632eb65ca8c94b93b22aad4b26a54d8a9d375167f6e1d8f0955cc8eadbbe8",
+      "max_station_drift_m": 0.0898254684039291,
+      "max_heading_error_deg": 2.260275211745318,
+      "settled_mean_speed_m_s": 0.03785819514782041
+    },
+    {
+      "name": "forward",
+      "seconds": 10,
+      "policy": "velocity_tracking",
+      "target_vx_vy_wz": [
+        0.3,
+        0.0,
+        0.0
+      ],
+      "max_abs_roll_deg": 0.6240452573670182,
+      "max_abs_pitch_deg": 2.1796715995595686,
+      "first_above_20_deg_s": null,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 0,
+      "warnings": {},
+      "repeated_trajectory_sha256": "5e67d77865b088ef0d85323017d5261ac28ad5f0354c6c73341cd38d34f3a17f",
+      "settled_mean_vx_vy_wz": [
+        0.31661060865258756,
+        0.06336502312077566,
+        -0.004076285509741102
+      ],
+      "settled_mae_vx_vy_wz": [
+        0.01777251762776092,
+        0.06336502312077566,
+        0.017971897340510988
+      ]
+    },
+    {
+      "name": "lateral",
+      "seconds": 10,
+      "policy": "velocity_tracking",
+      "target_vx_vy_wz": [
+        0.0,
+        -0.25,
+        0.0
+      ],
+      "max_abs_roll_deg": 1.872166292882061,
+      "max_abs_pitch_deg": 0.5697430579060782,
+      "first_above_20_deg_s": null,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 0,
+      "warnings": {},
+      "repeated_trajectory_sha256": "6766a7368ed003407ffaa57bd22a301a7465d2ab3559f30374c0808740d3ffe6",
+      "settled_mean_vx_vy_wz": [
+        -0.0065269437625807575,
+        -0.2631156180424074,
+        -0.006938709674630177
+      ],
+      "settled_mae_vx_vy_wz": [
+        0.012047978712472865,
+        0.01439933688641466,
+        0.016045437569011917
+      ]
+    },
+    {
+      "name": "turn",
+      "seconds": 10,
+      "policy": "velocity_tracking",
+      "target_vx_vy_wz": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "max_abs_roll_deg": 0.585065381503747,
+      "max_abs_pitch_deg": 0.818610884385742,
+      "first_above_20_deg_s": null,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 0,
+      "warnings": {},
+      "repeated_trajectory_sha256": "f68c21d2e5a9934949df23fe628f30d3e9c32432f5bfe883a1ba5d1039b34d70",
+      "settled_mean_vx_vy_wz": [
+        -0.0572712707604746,
+        -0.00805434585393916,
+        0.46402178639726704
+      ],
+      "settled_mae_vx_vy_wz": [
+        0.0572712707604746,
+        0.012528178704556156,
+        0.036064480222021654
+      ]
+    },
+    {
+      "name": "combined",
+      "seconds": 10,
+      "policy": "velocity_tracking",
+      "target_vx_vy_wz": [
+        0.3,
+        -0.2,
+        0.35
+      ],
+      "max_abs_roll_deg": 1.6692934236786527,
+      "max_abs_pitch_deg": 2.108461114904623,
+      "first_above_20_deg_s": null,
+      "settled_ball_floor_contact_fraction": 1.0,
+      "other_floor_contact_samples": 0,
+      "warnings": {},
+      "repeated_trajectory_sha256": "47a42e2dc22ead6cea7ae1184a9ebb12e24551b9ecd2e07d13f3318df9eb6661",
+      "settled_mean_vx_vy_wz": [
+        0.23829088266504214,
+        -0.2834450387284564,
+        0.3131666192815326
+      ],
+      "settled_mae_vx_vy_wz": [
+        0.061709117334957486,
+        0.08344503872845657,
+        0.037464904494072686
+      ]
+    }
+  ]
+}
