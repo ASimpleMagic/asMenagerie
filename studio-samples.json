@@ -101,6 +101,48 @@
     "requirePolicy": true,
     "capability": "published-policy"
   },
+  "asoverdog-bennett-leg": {
+    "system": "asOverDog",
+    "configuration": "Bennett leg mechanism",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog · Bennett leg mechanism",
+    "archive": "assets/asoverdog-bennett-leg-studio.zip",
+    "archiveRevision": "9402b1c98a5c46aae8e577ea6a1c1487fece4add",
+    "entry": "legs/bennett.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-bennett-leg",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asoverdog/bennett-leg",
+    "previewLabel": "Bennett leg",
+    "capability": "interactive-controls"
+  },
+  "asoverdog-planar-leg": {
+    "system": "asOverDog",
+    "configuration": "Planar leg mechanism",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog · Planar leg mechanism",
+    "archive": "assets/asoverdog-planar-leg-studio.zip",
+    "archiveRevision": "9402b1c98a5c46aae8e577ea6a1c1487fece4add",
+    "entry": "legs/planar.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-planar-leg",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asoverdog/planar-leg",
+    "previewLabel": "Planar leg",
+    "capability": "interactive-controls"
+  },
+  "asoverdog-spherical-leg": {
+    "system": "asOverDog",
+    "configuration": "Spherical leg mechanism",
+    "group": "Quadrupeds",
+    "package": "asoverdog",
+    "projectName": "asOverDog · Spherical leg mechanism",
+    "archive": "assets/asoverdog-spherical-leg-studio.zip",
+    "archiveRevision": "9402b1c98a5c46aae8e577ea6a1c1487fece4add",
+    "entry": "legs/spherical.xml",
+    "studio": "https://asimplemagic.com/?sample=asoverdog-spherical-leg",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asoverdog/spherical-leg",
+    "previewLabel": "Spherical leg",
+    "capability": "interactive-controls"
+  },
   "asimpledog-side-mounted": {
     "system": "ASimpleDog Series",
     "configuration": "Side-mounted",
