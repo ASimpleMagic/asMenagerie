@@ -29,6 +29,35 @@
     "previewLabel": "Ball joint",
     "capability": "interactive-controls"
   },
+  "asroballet-ballbot": {
+    "system": "asRoBallet",
+    "configuration": "BallBot base with ballast",
+    "group": "Humanoids",
+    "package": "asroballet",
+    "projectName": "asRoBallet · BallBot base with ballast",
+    "archive": "assets/asroballet-ballbot-studio.zip",
+    "archiveRevision": "8a94b138108e9082bef673dd4fff190d9bcf4fad",
+    "entry": "ballbot/scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asroballet-ballbot",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asroballet/ballbot-base",
+    "previewLabel": "BallBot base",
+    "capability": "published-policy",
+    "requirePolicy": true
+  },
+  "asroballet-upper-body": {
+    "system": "asRoBallet",
+    "configuration": "Humanoid upper body on a fixed stand",
+    "group": "Humanoids",
+    "package": "asroballet",
+    "projectName": "asRoBallet · Humanoid upper body on a fixed stand",
+    "archive": "assets/asroballet-upper-body-studio.zip",
+    "archiveRevision": "8a94b138108e9082bef673dd4fff190d9bcf4fad",
+    "entry": "upper_body/scene.xml",
+    "studio": "https://asimplemagic.com/?sample=asroballet-upper-body",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asroballet/upper-body",
+    "previewLabel": "Upper body",
+    "capability": "interactive-controls"
+  },
   "asoverdog-bennett": {
     "system": "asOverDog",
     "configuration": "Bennett",
