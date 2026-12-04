@@ -171,6 +171,34 @@
     "previewLabel": "Visual preview",
     "capability": "visual-reference"
   },
+  "asimpledog-side-leg": {
+    "system": "ASimpleDog Series",
+    "configuration": "Side-mounted leg",
+    "group": "Quadrupeds",
+    "package": "asimpledog",
+    "projectName": "ASimpleDog Series · Side-mounted leg",
+    "archive": "assets/asimpledog-side-leg-studio.zip",
+    "archiveRevision": "10eada6cfbd39470823529d778744478440c197b",
+    "entry": "legs/side-mounted.xml",
+    "studio": "https://asimplemagic.com/?sample=asimpledog-side-leg",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asimpledog/side-mounted-leg",
+    "previewLabel": "Side-mounted leg",
+    "capability": "interactive-controls"
+  },
+  "asimpledog-front-leg": {
+    "system": "ASimpleDog Series",
+    "configuration": "Front-mounted leg",
+    "group": "Quadrupeds",
+    "package": "asimpledog",
+    "projectName": "ASimpleDog Series · Front-mounted leg",
+    "archive": "assets/asimpledog-front-leg-studio.zip",
+    "archiveRevision": "10eada6cfbd39470823529d778744478440c197b",
+    "entry": "legs/front-mounted.xml",
+    "studio": "https://asimplemagic.com/?sample=asimpledog-front-leg",
+    "guide": "https://docs.asimplemagic.com/asmenagerie/locomotion-and-balance/asimpledog/front-mounted-leg",
+    "previewLabel": "Front-mounted leg",
+    "capability": "interactive-controls"
+  },
   "asmagiclaw": {
     "system": "asMagiClaw",
     "configuration": "End-effector",
