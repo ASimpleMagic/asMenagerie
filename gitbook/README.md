@@ -117,9 +117,29 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asRoBallet · Ball-joint variant | Interactive controls | `scene_ball_joint.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) | [Read guide](locomotion-and-balance/asroballet/ball-joint.md) |
 | asRoBallet · BallBot base with ballast | Published policy | `ballbot/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot) | [Read guide](locomotion-and-balance/asroballet/ballbot-base.md) |
 | asRoBallet · Humanoid upper body on a fixed stand | Interactive controls | `upper_body/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) | [Read guide](locomotion-and-balance/asroballet/upper-body.md) |
+| LimX Oli · Closed-loop dynamics | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-oli) | [Read guide](reference/mujoco-menagerie.md#limx-oli) |
+| LimX Oli · Serial visualization | Visual reference | `scene_serial.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-oli-serial) | [Read guide](reference/mujoco-menagerie.md#limx-oli) |
+| LimX Luna · Closed-loop dynamics | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-luna) | [Read guide](reference/mujoco-menagerie.md#limx-luna) |
+| LimX Luna · Serial visualization | Visual reference | `scene_serial.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-luna-serial) | [Read guide](reference/mujoco-menagerie.md#limx-luna) |
+| LimX TRON 2B DASF · Whole-body humanoid | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dasf) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dasf) |
+
+### Bipeds
+
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| LimX TRON 1 · Point-foot | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
+| LimX TRON 1 · Sole-foot | Interactive controls | `scene_sole.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-sole) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
+| LimX TRON 1 · Wheel-foot | Interactive controls | `scene_wheel.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-wheel) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
+
+### Manipulators
+
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| LimX TRON 2B DACH · Fixed-stand dual arms | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
+| LimX TRON 2B DACH · Fixed-stand dual arms with graspers | Interactive controls | `scene_grasper.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach-grasper) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at 96a9d8e](https://github.com/ASimpleMagic/asMenagerie/blob/96a9d8e7365aaae3550fa1d38a2d8c7096cb0b46/studio-samples.json)
+[View studio-samples.json at eaf15aa](https://github.com/ASimpleMagic/asMenagerie/blob/eaf15aae2120c71ca0aeaafe2eb017f2693a6e40/studio-samples.json)
 
 ## Run the research models
 
