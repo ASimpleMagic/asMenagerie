@@ -145,6 +145,8 @@ These tables are generated from the shared asMenagerie catalog.
 
 ## Run the research models
 
+In Studio, choose **asMenagerie** for the lab's research models or **MuJoCo Menagerie** for models from the fork, including LimX. [Guide to the Menagerie fork](reference/mujoco-menagerie.md)
+
 In a desktop browser, choose **Open in Studio** to load the matching scene as a guest. The main editor’s MuJoCo Live 4.0.1 WebAssembly simulator opens paused. For asRoBallet and asOverDog, click **Run policy** below **Entry model** to start the published ONNX policy.
 
 ## Browse and preview the catalogs

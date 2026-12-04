@@ -1,14 +1,16 @@
 ---
-description: Browse the ASimpleMagic MuJoCo Menagerie fork and open its LimX Dynamics robot models in Studio.
+description: Open models from the ASimpleMagic MuJoCo Menagerie fork in Studio, including LimX Dynamics robots.
 ---
 
 # ASimpleMagic MuJoCo Menagerie
 
-The ASimpleMagic fork contains the Google DeepMind MuJoCo Menagerie and ASimpleMagic additions. Browse its model folders for MJCF scenes, assets, documentation, and per-model licenses. Follow the folder import instructions to open any compatible scene in Studio. [Browse the full fork](https://github.com/ASimpleMagic/mujoco_menagerie) · [Open a Menagerie model folder in Studio](../#open-a-menagerie-model-folder)
+In ASimpleMagic Studio, click **MuJoCo Menagerie**, choose a model from the fork's gallery, then click **Open model**. Use **asMenagerie** for the lab's research models. [Open Studio](https://asimplemagic.com/)
+
+The fork includes Google DeepMind's model library and ASimpleMagic additions. Each model folder provides the MJCF scenes, assets, documentation, and license. If a model reaches a browser compatibility limit, open its source package and run the scene in desktop MuJoCo. [Browse the full fork](https://github.com/ASimpleMagic/mujoco_menagerie) · [Open a Menagerie model folder in Studio](../#open-a-menagerie-model-folder)
 
 ## LimX Dynamics models
 
-Open a linked sample from the [Studio configuration catalog](../#studio-configurations), or download a ZIP below and use **Open → Import ZIP** in [Studio](https://asimplemagic.com/). Use **Entry model** and **Apply** to switch between scenes in the same ZIP. The projects support model inspection and passive simulation. Dynamic scenes also expose manual actuator controls.
+Find LimX configurations under **MuJoCo Menagerie** or use their direct links in the configuration table. For offline use, download a Studio ZIP below and choose **Open → Import ZIP**. Use **Entry model** and **Apply** to switch between scenes in the same project. The projects support model inspection and passive simulation. Dynamic scenes also expose manual actuator controls. [Studio configuration links](../#studio-configurations)
 
 ### LimX Oli
 
