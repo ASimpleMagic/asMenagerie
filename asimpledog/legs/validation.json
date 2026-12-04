@@ -1,0 +1,237 @@
+{
+  "mujoco_version": "4.0.1",
+  "scope": "Kinematic comparison, synthetic inertias, no gravity or contacts",
+  "mount_frame": "+X forward, +Y robot left, +Z up. Displacement is measured from each leg's own home.",
+  "command_order": [
+    "hip_flexion",
+    "hip_abduction",
+    "knee_flexion"
+  ],
+  "servo_trial": {
+    "ramp_seconds": 0.6,
+    "hold_seconds": 0.8,
+    "repeats": 2
+  },
+  "variants": {
+    "side-mounted": {
+      "source_atlas_case": "S-C0",
+      "serial_order": [
+        "hip_flexion",
+        "hip_abduction",
+        "hip_rotation",
+        "knee_flexion"
+      ],
+      "home_joint_axes_mount_xyz": [
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.594441698077,
+          -0.0,
+          -0.804138711658
+        ],
+        [
+          -0.804120209254,
+          0.006783613595,
+          -0.594428020585
+        ],
+        [
+          -0.005454966297,
+          -0.999976991029,
+          -0.004032462785
+        ]
+      ],
+      "home_foot_mount_xyz_m": [
+        -0.029921511025199993,
+        -0.06850001764346,
+        0.2484999727999
+      ],
+      "trials": {
+        "home": {
+          "command_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "settled_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeatable_trajectory_sha256": "010928b46bb6bf8bb3cee61ac400e2d808ef5064a1eb9e6a83ceb008d68b80a7"
+        },
+        "flexion_only": {
+          "command_rad": [
+            0.25,
+            0.0,
+            0.0
+          ],
+          "settled_rad": [
+            0.24999999999999994,
+            1.1197404480806664e-30,
+            -3.5171844831129405e-19
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            82.9446065388185,
+            0.0,
+            2.9028327539941112
+          ],
+          "repeatable_trajectory_sha256": "76b7585fa82bdc6f6b779e4a84b6a6bc3072b6e5da9e52db01036187c7bfb0c9"
+        },
+        "matched_abduction": {
+          "command_rad": [
+            0.0,
+            0.2,
+            0.0
+          ],
+          "settled_rad": [
+            -3.390563920326513e-34,
+            0.19999999999999996,
+            -4.7324643570994223e-35
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            3.5443576433393242,
+            43.92946167552257,
+            2.620087735550669
+          ],
+          "repeatable_trajectory_sha256": "234f2d805bc0c68899beefb567322023cd42ad1a26840f7843681d03fce2509c"
+        },
+        "matched_hips": {
+          "command_rad": [
+            0.25,
+            0.25,
+            0.0
+          ],
+          "settled_rad": [
+            0.24999999999999983,
+            0.24999999999999994,
+            1.7270352251039924e-19
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            87.28949605258549,
+            54.70558905548141,
+            8.229583753617153
+          ],
+          "repeatable_trajectory_sha256": "9e3691928d3fe06d332f8ae43a17204c5d76fc5cd7206f40972d5c43ff24a452"
+        }
+      }
+    },
+    "front-mounted": {
+      "source_atlas_case": "F-C0",
+      "serial_order": [
+        "hip_abduction",
+        "hip_flexion",
+        "hip_rotation",
+        "knee_flexion"
+      ],
+      "home_joint_axes_mount_xyz": [
+        [
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.998776107043,
+          0.049459963601
+        ],
+        [
+          -0.815247342949,
+          -0.028642903761,
+          -0.578404144071
+        ],
+        [
+          -0.0,
+          -0.998776107043,
+          0.049459963601
+        ]
+      ],
+      "home_foot_mount_xyz_m": [
+        0.015160152256600001,
+        -0.08500000689820698,
+        0.24850003933319995
+      ],
+      "trials": {
+        "home": {
+          "command_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "settled_rad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeatable_trajectory_sha256": "010928b46bb6bf8bb3cee61ac400e2d808ef5064a1eb9e6a83ceb008d68b80a7"
+        },
+        "flexion_only": {
+          "command_rad": [
+            0.25,
+            0.0,
+            0.0
+          ],
+          "settled_rad": [
+            0.2499999999999999,
+            6.482476514432606e-20,
+            2.27775420115721e-19
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            84.30146712578045,
+            -0.014780447829154664,
+            -0.2984708654892032
+          ],
+          "repeatable_trajectory_sha256": "fa9bc06f7756ea28317e2476d5d86eab6773f5d676f105b0e6ced3f35a612bde"
+        },
+        "matched_abduction": {
+          "command_rad": [
+            0.0,
+            0.2,
+            0.0
+          ],
+          "settled_rad": [
+            1.1793588653662264e-19,
+            0.19999999999999996,
+            3.2257034496787766e-21
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            0.0,
+            67.55321636526158,
+            -10.278965826459292
+          ],
+          "repeatable_trajectory_sha256": "b2e91d99602a3eb203507592dfdf266c6a1384b34db7d512a2f10d7274a7bb47"
+        },
+        "matched_hips": {
+          "command_rad": [
+            0.25,
+            0.25,
+            0.0
+          ],
+          "settled_rad": [
+            0.24999999999999992,
+            0.2499999999999999,
+            -1.4662008758674455e-19
+          ],
+          "foot_displacement_mount_xyz_mm": [
+            84.30146712578046,
+            84.71636904507274,
+            -11.016656133534475
+          ],
+          "repeatable_trajectory_sha256": "82f0c1942000eb76854d255d7130a918b0731fb354269c558faf65666d2b52a0"
+        }
+      }
+    }
+  }
+}

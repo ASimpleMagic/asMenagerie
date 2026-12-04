@@ -26,3 +26,5 @@ The sample opens `scene_s_c0.xml` as a fixed visual scene. Choose another file i
 | S-RO   | Radial outward           | `scene_s_ro.xml` |
 
 Select the same suffix in the Front-mounted guide to compare joint order at the same hip-rotation arrangement. [Front-mounted](front-mounted.md) · [ASimpleDog Series](./)
+
+[Run the standalone side-mounted leg](side-mounted-leg.md)

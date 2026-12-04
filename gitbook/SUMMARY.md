@@ -63,6 +63,8 @@
 * [ASimpleDog Series](locomotion-and-balance/asimpledog/README.md)
   * [Side-mounted](locomotion-and-balance/asimpledog/side-mounted.md)
   * [Front-mounted](locomotion-and-balance/asimpledog/front-mounted.md)
+  * [Side-mounted leg](locomotion-and-balance/asimpledog/side-mounted-leg.md)
+  * [Front-mounted leg](locomotion-and-balance/asimpledog/front-mounted-leg.md)
 
 ## Reference
 

@@ -31,7 +31,7 @@ Shared parts are documented across projects. A dash marks where shared use is un
 | [asMagicKnife](contact-sensing-and-manipulation/asmagicknife/)      | **reBot B601-RS**, iPhone 17 Pro + **asMagic App** | Arm model also used in the workbench and asFinger                               | Food-cutting tool, compliant sensing structure, and high-speed marker camera    |
 | [asOverDog](locomotion-and-balance/asoverdog/)                      | Onboard compute and mobile perception              | **Compute, perception, and selected RobStride 01 motors** carried to asRoBallet | [Bennett leg](locomotion-and-balance/asoverdog/bennett-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett-leg)) · [Planar leg](locomotion-and-balance/asoverdog/planar-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar-leg)) · [Spherical leg](locomotion-and-balance/asoverdog/spherical-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg)) |
 | [asRoBallet](locomotion-and-balance/asroballet/)                    | iPhone 12 Pro, **asMagic App**, onboard compute    | **Compute, perception, and selected RobStride 01 motors** from asOverDog        | [BallBot base with ballast](locomotion-and-balance/asroballet/ballbot-base.md) ([Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot)) · [Fixed-stand upper body](locomotion-and-balance/asroballet/upper-body.md) ([Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body)) |
-| [ASimpleDog Series](locomotion-and-balance/asimpledog/)             | Design atlas, RobStride 06 actuator test bench     | —                                                                               | Side-mounted and front-mounted hip layouts across 16 stances                    |
+| [ASimpleDog Series](locomotion-and-balance/asimpledog/)             | Design atlas, RobStride 06 actuator test bench     | —                                                                               | [Side-mounted leg](locomotion-and-balance/asimpledog/side-mounted-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-leg)) · [Front-mounted leg](locomotion-and-balance/asimpledog/front-mounted-leg.md) ([Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-leg)) |
 
 [Trace the three reBot mounts](platforms-and-tools/where-the-platforms-are-used.md#rebot-b601-rs) · [Read the assembly breakdowns](robots-and-their-parts/robot-architecture.md) · [Explore the BallBot and upper-body split](locomotion-and-balance/asroballet/asroballet-architecture.md)
 
@@ -108,6 +108,8 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asOverDog · Spherical leg mechanism | Interactive controls | `legs/spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical-leg) | [Read guide](locomotion-and-balance/asoverdog/spherical-leg.md) |
 | ASimpleDog Series · Side-mounted | Visual reference | `scene_s_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted) | [Read guide](locomotion-and-balance/asimpledog/side-mounted.md) |
 | ASimpleDog Series · Front-mounted | Visual reference | `scene_f_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) | [Read guide](locomotion-and-balance/asimpledog/front-mounted.md) |
+| ASimpleDog Series · Side-mounted leg | Interactive controls | `legs/side-mounted.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-leg) | [Read guide](locomotion-and-balance/asimpledog/side-mounted-leg.md) |
+| ASimpleDog Series · Front-mounted leg | Interactive controls | `legs/front-mounted.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-leg) | [Read guide](locomotion-and-balance/asimpledog/front-mounted-leg.md) |
 
 ### Humanoids
 
@@ -139,7 +141,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | LimX TRON 2B DACH · Fixed-stand dual arms with graspers | Interactive controls | `scene_grasper.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach-grasper) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at aab695d](https://github.com/ASimpleMagic/asMenagerie/blob/aab695d7015c5467169c8a4371b98f51564ed9d4/studio-samples.json)
+[View studio-samples.json at bf21fa7](https://github.com/ASimpleMagic/asMenagerie/blob/bf21fa7a05331fac7625a6b983e1f0d71a03fe2c/studio-samples.json)
 
 ## Run the research models
 

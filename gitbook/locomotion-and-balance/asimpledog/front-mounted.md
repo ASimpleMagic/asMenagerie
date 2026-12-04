@@ -24,3 +24,5 @@ The sample opens `scene_f_c0.xml` as a fixed visual scene. Choose another file i
 | F-RO | Radial outward | `scene_f_ro.xml` |
 
 Use the Side-mounted guide for the corresponding stances. The evaluation explorer shows the original locomotion results. [Side-mounted](side-mounted.md) · [Evaluation explorer](https://asimpledog.pages.dev/evaluation/)
+
+[Run the standalone front-mounted leg](front-mounted-leg.md)

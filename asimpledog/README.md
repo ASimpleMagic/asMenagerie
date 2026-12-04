@@ -25,7 +25,18 @@ Open the entire project in Studio and choose an entry below. Orbit around the ro
 
 The meshes, colors, and assembled stance come from the project atlas. Sixteen MJCF sites preserve the atlas's joint-location markers, including the fixed hip-twist references. The sites belong to visualization group 3. [Project atlas](https://asimpledog.pages.dev/#configurations) · [Research project and manuscript](https://ancorasir.com/wei2027asimpledogexploring/)
 
-The conversion includes no dynamic model, collision response, or locomotion policy. See [validation.json](validation.json) for the MuJoCo 4.0.1 checks.
+The sixteen atlas scenes are fixed visual references. See [validation.json](validation.json) for the MuJoCo 4.0.1 checks.
+
+## Standalone legs
+
+| Leg | Atlas case and hip order | Studio entry |
+| --- | --- | --- |
+| Side-mounted | S-C0, flexion then abduction | `legs/side-mounted.xml` |
+| Front-mounted | F-C0, abduction then flexion | `legs/front-mounted.xml` |
+
+Each sample articulates the atlas’s front-right leg on a fixed stand. The hip flexion, hip abduction, and knee flexion targets use radians from the source pose. Hip rotation remains fixed at C0. Compare the `foot_reference` displacement from each leg’s own home pose, with +x forward, +y robot left, and +z up. The scenes use simplified inertias, zero gravity, and disabled contacts for kinematic inspection.
+
+In MuJoCo 4.0.1, both samples tracked the matched position targets within 1 microradian after a 0.6 s ramp and 0.8 s hold. Repeated trials gave identical results.
 
 ## Research credit
 
