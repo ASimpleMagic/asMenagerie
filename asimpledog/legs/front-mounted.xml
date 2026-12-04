@@ -1,0 +1,54 @@
+<mujoco model="ASimpleDog · Front-Mounted F-C0 front-right leg">
+  <!-- Source atlas geometry and RF URDF joint axes. Kinematic inspection stand with uncalibrated inertias. -->
+  <compiler angle="radian" meshdir="../meshes" />
+  <include file="../common/workbench.xml" />
+  <include file="fixture.xml" />
+  <option timestep="0.0025" gravity="0 0 0" integrator="implicitfast" />
+  <statistic center="-0.045 0.02 0.34" extent="0.85" />
+  <asset>
+    <mesh name="geometry_24" file="geometry_24.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_25" file="geometry_25.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_26" file="geometry_26.obj" scale="0.001 0.001 0.001" />
+    <mesh name="geometry_29" file="geometry_29.obj" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <body name="rf_roll_link" pos="0 0 0.58">
+      <inertial pos="0 0 0" mass="0.2" diaginertia="0.003 0.003 0.003" />
+      <joint name="hip_abduction" type="hinge" axis="1 0 0" range="-0.35 0.35" damping="0.15" armature="0.002" />
+      <geom name="part_07" type="mesh" mesh="geometry_24" pos="-0.0015 0 0" xyaxes="5.70418164073e-15 -0.0494599636013 -0.998776107043 1.40410250682e-13 0.998776107043 -0.0494599636013" rgba="0.929411764706 0.549019607843 0.517647058824 1" contype="0" conaffinity="0" group="1" density="0" />
+      <site name="joint_marker_05" pos="0 0 0" rgba="0.929411764706 0.549019607843 0.517647058824 1" group="3" type="sphere" size="0.006" />
+      <body name="rf_pitch_link" pos="0.0585 -0.0364553279068 0.001805288672">
+        <inertial pos="0 0 0" mass="0.2" diaginertia="0.003 0.003 0.003" />
+        <joint name="hip_flexion" type="hinge" axis="0 -0.9987761070433 0.04945996360129" range="-0.35 0.35" damping="0.15" armature="0.002" />
+        <geom name="part_08" type="mesh" mesh="geometry_25" pos="0.135512422412 0.1019281636203 -0.196049184729" xyaxes="-0.579112916291 0.0403221039083 0.814249567468 -2.19001790782e-14 -0.998776107043 0.0494599636013" rgba="0.462745098039 0.745098039216 0.525490196078 1" contype="0" conaffinity="0" group="1" density="0" />
+        <site name="joint_marker_06" pos="0 0 0" rgba="0.462745098039 0.745098039216 0.525490196078 1" group="3" type="sphere" size="0.006" />
+        <body name="rf_yaw_link" pos="0.039539496133 -0.047051460359 0.030451409222">
+          <!-- Welded at the zero-twist C0 reference. -->
+          <geom name="part_09" type="mesh" mesh="geometry_26" pos="-0.039539496133 -0.001389180833 -0.028052600988" xyaxes="-0.579112916291 0.0403221039083 0.814249567468 -4.74156258545e-14 0.998776107043 -0.0494599636013" rgba="0.439215686275 0.682352941176 0.890196078431 1" contype="0" conaffinity="0" group="1" density="0" />
+          <site name="joint_marker_07_fixed" pos="0 0 0" rgba="0.439215686275 0.682352941176 0.890196078431 1" group="3" type="sphere" size="0.006" />
+          <body name="rf_lower_leg" pos="-0.2025889647228 -0.007117761585 -0.143733429802">
+            <inertial pos="0 0 0" mass="0.2" diaginertia="0.003 0.003 0.003" />
+            <joint name="knee_flexion" type="hinge" axis="0 -0.9987761070433 0.04945996360129" range="-0.35 0.35" damping="0.15" armature="0.002" />
+            <geom name="part_12" type="mesh" mesh="geometry_29" pos="-0.153709295783 0.023454053106 0.142992234023" xyaxes="0.877903016756 0.023683333959 0.478252436338 1.47114490165e-13 0.998776107043 -0.0494599636012" rgba="0.913725490196 0.780392156863 0.411764705882 1" contype="0" conaffinity="0" group="1" density="0" />
+            <site name="joint_marker_08" pos="0 0 0" rgba="0.913725490196 0.780392156863 0.411764705882 1" group="3" type="sphere" size="0.006" />
+            <site name="foot_reference" type="sphere" pos="0.1197096208464 0.005624542952593 -0.2200232287588" size="0.006" rgba="0.95 0.75 0.24 1" group="3" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <camera name="oblique" pos="0.705 -1.13 0.82" xyaxes="0.8376105968386 0.5462677805469 0 -0.180281255334 0.2764312581788 0.9439726841794" fovy="39" />
+    <camera name="front" pos="1.255 0.02 0.49" xyaxes="0 1 0 -0.1146241079851 0 0.9934089358711" fovy="39" />
+    <camera name="side" pos="-0.045 -1.28 0.49" xyaxes="1 0 0 0 0.1146241079851 0.9934089358711" fovy="39" />
+  </worldbody>
+  <actuator>
+    <position name="hip_flexion" joint="hip_flexion" kp="95" dampratio="1" ctrlrange="-0.35 0.35" />
+    <position name="hip_abduction" joint="hip_abduction" kp="95" dampratio="1" ctrlrange="-0.35 0.35" />
+    <position name="knee_flexion" joint="knee_flexion" kp="95" dampratio="1" ctrlrange="-0.35 0.35" />
+  </actuator>
+  <keyframe>
+    <key name="home" qpos="0 0 0" ctrl="0 0 0" />
+    <key name="flexion_only" qpos="0 0.25 0" ctrl="0.25 0 0" />
+    <key name="matched_abduction" qpos="0.2 0 0" ctrl="0 0.2 0" />
+    <key name="matched_hips" qpos="0.25 0.25 0" ctrl="0.25 0.25 0" />
+  </keyframe>
+</mujoco>

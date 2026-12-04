@@ -1,0 +1,16 @@
+<mujocoinclude>
+  <asset>
+    <material name="stand_base" rgba="0.19 0.24 0.29 1" roughness="0.8"/>
+    <material name="stand_clamp" rgba="0.49 0.55 0.60 1" roughness="0.6"/>
+  </asset>
+  <worldbody>
+    <body name="stand">
+      <geom name="stand_foot" type="box" pos="-0.14 0.10 0.022" size="0.18 0.14 0.022"
+        material="stand_base" contype="0" conaffinity="0"/>
+      <geom name="stand_column" type="box" pos="-0.14 0.10 0.308" size="0.035 0.035 0.266"
+        material="stand_base" contype="0" conaffinity="0"/>
+      <geom name="mount_bracket" type="box" fromto="-0.14 0.10 0.58 -0.016 0.012 0.58" size="0.024 0.022"
+        material="stand_clamp" contype="0" conaffinity="0"/>
+    </body>
+  </worldbody>
+</mujocoinclude>
