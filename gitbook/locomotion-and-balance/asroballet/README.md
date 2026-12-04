@@ -1,7 +1,7 @@
 ---
 description: >-
-  Compare the two asRoBallet ball models and run the published balance and
-  velocity-tracking policies.
+  Compare the full asRoBallet configurations with the standalone BallBot base
+  and humanoid upper body.
 ---
 
 # asRoBallet
@@ -14,20 +14,11 @@ asRoBallet grew out of asOverDog. Wan et al. reused parts of the quadruped's act
 
 Select a card to open its guide.
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3>Floating-ball balance</h3></td><td><img src="../../.gitbook/assets/asroballet.webp" alt="" data-size="original"></td><td>The ball has its own free joint. Wheel and floor contacts couple it to the robot. Run the published station-keeping and velocity-tracking policies. <code>scene.xml</code> · <a href="https://asimplemagic.com/?sample=asroballet">Open in Studio</a></td><td><a href="floating-ball.md">floating-ball.md</a></td></tr><tr><td><h3>Ball-joint variant</h3></td><td><img src="../../.gitbook/assets/asroballet-ball-joint.webp" alt="" data-size="original"></td><td>A spherical joint connects the ball to the base. Inspect the joint and try the manual controls. <code>scene_ball_joint.xml</code> · <a href="https://asimplemagic.com/?sample=asroballet-ball-joint">Open in Studio</a></td><td><a href="ball-joint.md">ball-joint.md</a></td></tr></tbody></table>
-
-The two full-robot links use the same project and select the scene shown on the card. **Floating-ball balance** starts paused at `upright`.
-
-## Standalone assemblies
-
-| Sample | What the assembly isolates | Studio |
-| --- | --- | --- |
-| [BallBot base with ballast](ballbot-base.md) | The sphere, three driven omni-wheels, and an inertial payload that represents the upper body at its reference pose. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot) |
-| [Humanoid upper body on a fixed stand](upper-body.md) | The torso, dual arms, neck, and head fixed to a stand. Exercise the ten joint actuators individually. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) |
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3>Floating-ball balance</h3></td><td><img src="../../.gitbook/assets/asroballet.webp" alt="" data-size="original"></td><td>Balance the full robot on a free sphere using the published policies. <a href="https://asimplemagic.com/?sample=asroballet">Open in Studio</a></td><td><a href="floating-ball.md">floating-ball.md</a></td></tr><tr><td><h3>Ball-joint variant</h3></td><td><img src="../../.gitbook/assets/asroballet-ball-joint.webp" alt="" data-size="original"></td><td>Inspect the spherical joint that connects the ball to the robot’s base. <a href="https://asimplemagic.com/?sample=asroballet-ball-joint">Open in Studio</a></td><td><a href="ball-joint.md">ball-joint.md</a></td></tr><tr><td><h3>BallBot base with ballast</h3></td><td><img src="../../.gitbook/assets/asroballet-ballbot.gif" alt="BallBot balancing on its sphere" data-size="original"></td><td>Run the published policies on the sphere drive with ballast representing the upper body. <a href="https://asimplemagic.com/?sample=asroballet-ballbot">Open in Studio</a></td><td><a href="ballbot-base.md">ballbot-base.md</a></td></tr><tr><td><h3>Humanoid upper body on a fixed stand</h3></td><td><img src="../../.gitbook/assets/asroballet-upper-body.gif" alt="Arms and head moving on a fixed stand" data-size="original"></td><td>Move the arms and head using ten position actuators. <a href="https://asimplemagic.com/?sample=asroballet-upper-body">Open in Studio</a></td><td><a href="upper-body.md">upper-body.md</a></td></tr></tbody></table>
 
 ## Compare the models
 
-Start with the policy walkthrough so you can see how the three wheels stabilize the freely moving ball. Then open the ball-joint scene and inspect where the spherical joint appears in the MJCF. The published ONNX policies are configured for `scene.xml` and run at 100 Hz in Studio’s MuJoCo 4.0.1 simulator.
+The floating-ball and BallBot samples start paused at `upright`. Run the published station-keeping or velocity-tracking policy on either sample to compare the full robot with the isolated base in Studio’s MuJoCo 4.0.1 simulator.
 
 ## Sources and citation
 
