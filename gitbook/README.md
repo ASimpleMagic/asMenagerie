@@ -139,7 +139,7 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | LimX TRON 2B DACH · Fixed-stand dual arms with graspers | Interactive controls | `scene_grasper.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach-grasper) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at eaf15aa](https://github.com/ASimpleMagic/asMenagerie/blob/eaf15aae2120c71ca0aeaafe2eb017f2693a6e40/studio-samples.json)
+[View studio-samples.json at aab695d](https://github.com/ASimpleMagic/asMenagerie/blob/aab695d7015c5467169c8a4371b98f51564ed9d4/studio-samples.json)
 
 ## Run the research models
 
