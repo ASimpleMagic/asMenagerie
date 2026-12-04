@@ -55,6 +55,8 @@
   * [asRoBallet architecture](locomotion-and-balance/asroballet/asroballet-architecture.md "BallBot and humanoid upper body")
   * [Floating-ball balance](locomotion-and-balance/asroballet/floating-ball.md)
   * [Ball-joint variant](locomotion-and-balance/asroballet/ball-joint.md)
+  * [BallBot base with ballast](locomotion-and-balance/asroballet/ballbot-base.md)
+  * [Humanoid upper body on a fixed stand](locomotion-and-balance/asroballet/upper-body.md)
 * [ASimpleDog Series](locomotion-and-balance/asimpledog/README.md)
   * [Side-mounted](locomotion-and-balance/asimpledog/side-mounted.md)
   * [Front-mounted](locomotion-and-balance/asimpledog/front-mounted.md)

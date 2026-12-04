@@ -10,7 +10,7 @@ on:
       - 'scripts/test_render_gitbook_catalog.py'
       - 'gitbook/README.md'
       - 'gitbook/SUMMARY.md'
-      - 'gitbook/model-sources.md'
+      - 'gitbook/reference/model-sources.md'
       - '.github/workflows/sync-gitbook-catalog.yml'
   workflow_dispatch:
 
@@ -42,7 +42,7 @@ jobs:
         shell: bash
         run: |
           catalog=gitbook/README.md
-          sources=gitbook/model-sources.md
+          sources=gitbook/reference/model-sources.md
           for attempt in 1 2 3; do
             if [[ "$attempt" != 1 ]]; then
               git fetch --no-tags --depth=1 origin main

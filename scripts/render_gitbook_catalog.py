@@ -1,9 +1,12 @@
 """Refresh the published asMenagerie catalog and model-source index."""
 
+from __future__ import annotations
+
 import argparse
 import json
 import re
 from collections import defaultdict
+from os.path import relpath
 from pathlib import Path
 
 from render_studio_catalog import CAPABILITY_LABELS
@@ -17,27 +20,55 @@ SOURCE_URL = re.compile(r"https://[^\s<>(){}\\]+")
 GUIDE_URL = re.compile(
     r"https://docs\.asimplemagic\.com/asmenagerie/([a-z0-9-]+(?:/[a-z0-9-]+)*)/?(#[a-z0-9-]+)?"
 )
-GUIDE_LINK = re.compile(r"\[Read guide\]\(([a-z0-9-]+(?:/[a-z0-9-]+)*\.md)(#[a-z0-9-]+)?\)")
-SIDEBAR_PAGE = re.compile(r"^\* \[[^\]\n]+\]\(([a-z0-9-]+)\.md\)$", re.MULTILINE)
+PAGE_PATH = r"[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*"
+GUIDE_LINK = re.compile(rf"\[Read guide\]\(({PAGE_PATH}(?:\.md|/))(#[a-z0-9-]+)?\)")
+SIDEBAR_PAGE = re.compile(rf'^\* \[[^\]\n]+\]\(({PAGE_PATH}\.md)(?: "[^"\n]*")?\)$', re.MULTILINE)
 
 
 def markdown_text(value: str) -> str:
     return re.sub(r"([\\|[\]*_~<>#`])", r"\\\1", value)
 
 
-def guide_family(model: dict) -> str:
-    guide = GUIDE_URL.fullmatch(model.get("guide", ""))
-    return guide[1].partition("/")[0] if guide else ""
+def page_route(path: str) -> str:
+    return path.removesuffix("/README.md").removesuffix(".md").rstrip("/")
 
 
-def samples_in_sidebar_order(path: Path, samples: dict):
+def sidebar_pages(path: Path) -> list[str]:
     summary = path.with_name("SUMMARY.md")
     if not summary.is_file():
-        return samples.items()
+        return []
     pages = SIDEBAR_PAGE.findall(summary.read_text(encoding="utf-8"))
-    ranks = {page: index for index, page in enumerate(pages)}
+    return [page_route(page) for page in pages if page != "README.md"]
 
-    return sorted(samples.items(), key=lambda item: ranks.get(guide_family(item[1]), len(ranks)))
+
+def resolve_route(route: str, pages: list[str]) -> tuple[str, str]:
+    """Find the family and guide route from either a grouped path or an old alias."""
+    for page in pages:
+        if route == page or route.startswith(f"{page}/"):
+            return page, route
+    alias, separator, child = route.partition("/")
+    matches = [page for page in pages if page.rsplit("/", 1)[-1] == alias]
+    if len(matches) == 1:
+        return matches[0], matches[0] + separator + child
+    return alias, route
+
+
+def guide_family(model: dict, pages: list[str]) -> str:
+    guide = GUIDE_URL.fullmatch(model.get("guide", ""))
+    return resolve_route(guide[1], pages)[0] if guide else ""
+
+
+def guide_path(folder: Path, route: str) -> str:
+    if (folder / f"{route}.md").is_file():
+        return f"{route}.md"
+    if (folder / route / "README.md").is_file():
+        return f"{route}/"
+    return ""
+
+
+def samples_in_sidebar_order(samples: dict, pages: list[str]):
+    ranks = {page: index for index, page in enumerate(pages)}
+    return sorted(samples.items(), key=lambda item: ranks.get(guide_family(item[1], pages), len(ranks)))
 
 
 def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str:
@@ -58,7 +89,8 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
 
     groups = defaultdict(list)
     new_links = set()
-    for sample_id, model in samples_in_sidebar_order(path, samples):
+    pages = sidebar_pages(path)
+    for sample_id, model in samples_in_sidebar_order(samples, pages):
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", sample_id):
             raise ValueError(f"Invalid Studio sample ID {sample_id!r}")
         studio = model["studio"]
@@ -77,12 +109,17 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
         guide = "—"
         match = GUIDE_URL.fullmatch(model.get("guide", ""))
         if match:
-            filename = match[1] + ".md"
-            if (path.parent / filename).is_file():
-                previous_guide = existing_links.get(studio)
-                anchor = match[2] or ""
-                if not anchor and previous_guide and previous_guide[1] == filename:
-                    anchor = previous_guide[2] or ""
+            _, route = resolve_route(match[1], pages)
+            filename = guide_path(path.parent, route)
+            previous_guide = existing_links.get(studio)
+            anchor = match[2] or ""
+            if previous_guide and resolve_route(page_route(previous_guide[1]), pages)[1] == route:
+                anchor = anchor or previous_guide[2] or ""
+                old_filename = previous_guide[1]
+                old_file = old_filename + "README.md" if old_filename.endswith("/") else old_filename
+                if (path.parent / old_file).is_file():
+                    filename = old_filename
+            if filename:
                 guide = f"[Read guide]({filename}{anchor})"
 
         name = markdown_text(f"{model['system']} · {model['configuration']}")
@@ -120,9 +157,11 @@ def render_catalog(path: Path, source: str, samples: dict, revision: str) -> str
     return before + START + "\n".join(lines) + END + after
 
 
-def render_model_sources(catalog: Path, samples: dict) -> str:
+def render_model_sources(catalog: Path, samples: dict, *, sources: Path | None = None) -> str:
+    pages = sidebar_pages(catalog)
+    index_folder = (sources or catalog).parent
     families = defaultdict(list)
-    for _, model in samples_in_sidebar_order(catalog, samples):
+    for _, model in samples_in_sidebar_order(samples, pages):
         families[model["system"]].append(model)
 
     lines = [
@@ -138,21 +177,25 @@ def render_model_sources(catalog: Path, samples: dict) -> str:
     ]
     for system, members in families.items():
         packages = {model["package"] for model in members}
-        guides = {guide_family(model) for model in members}
-        sources = {model["source"] for model in members if "source" in model}
-        if len(packages) != 1 or len(guides) != 1 or len(sources) > 1:
+        guides = {guide_family(model, pages) for model in members}
+        source_urls = {model["source"] for model in members if "source" in model}
+        if len(packages) != 1 or len(guides) != 1 or len(source_urls) > 1:
             raise ValueError(f"{system} needs a consistent package, family guide, and source URL")
         package = next(iter(packages))
         family = next(iter(guides))
         if not re.fullmatch(r"[a-zA-Z0-9_-]+", package):
             raise ValueError(f"{system} has an invalid model package directory")
-        if not family or not (catalog.parent / f"{family}.md").is_file():
+        guide = guide_path(catalog.parent, family) if family else ""
+        if not guide:
             raise ValueError(f"{system} needs a local GitBook family guide")
-        url = next(iter(sources), PACKAGE_URL + package)
+        relative_guide = Path(relpath(catalog.parent / guide, index_folder)).as_posix()
+        if guide.endswith("/"):
+            relative_guide += "/"
+        url = next(iter(source_urls), PACKAGE_URL + package)
         if not isinstance(url, str) or not SOURCE_URL.fullmatch(url):
             raise ValueError(f"{system} needs a valid HTTPS source URL")
         title = markdown_text(system)
-        lines.append(f"| {title} | [Model package]({url}) | [{title} in Studio]({family}.md) |")
+        lines.append(f"| {title} | [Model package]({url}) | [{title} in Studio]({relative_guide}) |")
     return "\n".join(lines) + "\n"
 
 
@@ -173,7 +216,7 @@ def main() -> None:
             if args.sources.resolve() == args.catalog.resolve():
                 raise ValueError("The catalog and model-source index need different paths")
             index = args.sources.read_text(encoding="utf-8") if args.sources.is_file() else None
-            outputs[args.sources] = (index, render_model_sources(args.catalog, samples))
+            outputs[args.sources] = (index, render_model_sources(args.catalog, samples, sources=args.sources))
         stale = {path: generated for path, (current, generated) in outputs.items() if generated != current}
         if args.check and stale:
             raise ValueError("Regenerate: " + ", ".join(str(path) for path in stale))

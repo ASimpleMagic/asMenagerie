@@ -1,12 +1,12 @@
 ---
 description: >-
-  Break down asRoBallet into a proposed BallBot base, a dual-arm humanoid upper
+  Break down asRoBallet into a BallBot base, a dual-arm humanoid upper
   body, and shared infrastructure.
 ---
 
 # asRoBallet architecture
 
-**asRoBallet = BallBot base + humanoid upper body + sensing, compute, and power.** The BallBot base includes the ground-contact sphere, three driven omni-wheels, and the carrier that supports the payload. A standalone BallBot base is a proposed library entry. [asRoBallet hardware design](https://arxiv.org/html/2604.24916v1#S2)
+**asRoBallet = BallBot base + humanoid upper body + sensing, compute, and power.** The BallBot base includes the ground-contact sphere, three driven omni-wheels, and the carrier that supports the payload. Open either assembly on its own to study balance with a fixed payload or upper-body motion on a stand. [asRoBallet hardware design](https://arxiv.org/html/2604.24916v1#S2)
 
 ## Assemblies and interfaces
 
@@ -18,7 +18,7 @@ description: >-
 
 The published design grew out of asOverDog. The lab reused compute and perception infrastructure and reassigned some RobStride 01 actuators to the upper body. The spherical drive uses RobStride 05 actuators. Credit the lab for the integrated design and record the actuators, phone, and computer as individually sourced parts. [Design lineage and hardware](https://arxiv.org/html/2604.24916v1#S2) · [iOS sensing and interaction](https://arxiv.org/html/2604.24916v1#S4)
 
-In the current MJCF, the torso and wheel mounts share `base_link`. The sphere has its own body. A separate reusable base would need an explicit mounting boundary. The reference sites `imu_site`, `slam_site`, and `ball_site` give an existing starting point for documenting the frames. The arm-end spheres in these Studio models use rigid collision geometry. [MJCF assembly](https://github.com/ASimpleMagic/asMenagerie/blob/main/asroballet/common/base_contents.xml)
+In the full-robot MJCF, the torso and wheel mounts share `base_link`. The sphere has its own body. The reference sites `imu_site`, `slam_site`, and `ball_site` define the frames used by the model and its controller. The arm-end spheres in these Studio models use rigid collision geometry. [MJCF assembly](https://github.com/ASimpleMagic/asMenagerie/blob/main/asroballet/common/base_contents.xml)
 
 ## What we can run today
 
@@ -26,15 +26,17 @@ In the current MJCF, the torso and wheel mounts share `base_link`. The sphere ha
 | ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | [Floating-ball balance](floating-ball.md) | Full robot with a freely moving sphere. From `upright`, run the published 100 Hz station-keeping or velocity-tracking policy, which commands the three drive wheels. | [Open in Studio](https://asimplemagic.com/?sample=asroballet)            |
 | [Ball-joint variant](ball-joint.md)       | Full robot with a spherical joint connecting the ball and base. Inspect the constraint and use the manual controls.                                                  | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) |
+| [BallBot base with ballast](ballbot-base.md) | Freely moving sphere and the original three-wheel drive under a fixed inertial payload. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot) |
+| [Humanoid upper body on a fixed stand](upper-body.md) | The torso, two arms, and neck/head mounted on a stand with ten position actuators. | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) |
 
-The basis for comparison is the full system. The balance policies were developed for the original embodiment and observation/action mapping. The upper-body joints have their own position controls, and upper-body pose affects balance through its mass distribution. A BallBot base or upper body that can be loaded independently would be a new sample. [Policy and dynamics](https://arxiv.org/html/2604.24916v1#S3) · [MuJoCo validation](../../../asroballet#closed-loop-validation)
+The full floating-ball scene is the comparison baseline. Its balance policies were trained with the full robot and its observation and action mapping. The upper-body pose changes mass distribution on the full base. [Policy and dynamics](https://arxiv.org/html/2604.24916v1#S3) · [Full-robot MuJoCo validation](https://github.com/ASimpleMagic/asMenagerie/tree/main/asroballet#closed-loop-validation)
 
-## How to validate the split
+## Extend the tests
 
-1. **BallBot with ballast.** Extract the drive and sphere with the existing contacts. Match the reference payload mass, center of mass, and inertia with ballast in simulation. Compare upright hold, roll and pitch, velocity tracking, and wheel effort against the full model. Repeat with a representative instrument payload and tune control for that payload as needed.
-2. **Upper body on a fixed stand.** Hold the original torso mounting pose. Exercise both arms and the neck independently, check reachable poses and self-clearance, and record the tool frames. This gives the upper body a test independent of the ball drive.
+1. **BallBot with a new payload.** Use the reference ballast to repeat upright hold and velocity tracking. Then compare tilt and wheel effort with a representative instrument payload.
+2. **Upper-body reach.** Start from the stand’s `home` pose. Measure tool-frame reach and self-clearance during coordinated arm motions.
 3. **Integrate the two.** Reproduce the full-robot balance baseline with the arms held at the reference pose, then introduce measured arm motion. Compare balance, wheel effort, and reach as one trial. A mobile manipulation example would also need a coordinated controller and a task with explicit contact and load conditions.
 
-This would give the library three records. **BallBot** would document which payloads the base can carry, the **humanoid upper body** would have its own fixed-stand tests, and **asRoBallet** documents the integrated configuration already tested.
+Use the two standalone samples as baselines for new payload and reach tests. Record the revised mass properties and mounting frames when composing a new system.
 
 [Back to parts by robot](../../robots-and-their-parts/robot-architecture.md#locomotion-and-balance)

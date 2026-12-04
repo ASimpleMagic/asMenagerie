@@ -30,7 +30,7 @@ Shared parts are documented across projects. A dash marks where shared use is un
 | [asFinger](contact-sensing-and-manipulation/asfinger/)              | **reBot B601-RS**, iPhone 17 Pro wrist camera      | Arm model also used in the workbench and asMagicKnife                           | Round, square, and pad pushers, plus the slide fixture                          |
 | [asMagicKnife](contact-sensing-and-manipulation/asmagicknife/)      | **reBot B601-RS**, iPhone 17 Pro + **asMagic App** | Arm model also used in the workbench and asFinger                               | Food-cutting tool, compliant sensing structure, and high-speed marker camera    |
 | [asOverDog](locomotion-and-balance/asoverdog/)                      | Onboard compute and mobile perception              | **Compute, perception, and selected RobStride 01 motors** carried to asRoBallet | Bennett, Planar, and Spherical legs with fixed toes                             |
-| [asRoBallet](locomotion-and-balance/asroballet/)                    | iPhone 12 Pro, **asMagic App**, onboard compute    | **Compute, perception, and selected RobStride 01 motors** from asOverDog        | Spherical drive and dual-arm upper body. BallBot is a proposed standalone base. |
+| [asRoBallet](locomotion-and-balance/asroballet/)                    | iPhone 12 Pro, **asMagic App**, onboard compute    | **Compute, perception, and selected RobStride 01 motors** from asOverDog        | The spherical drive and dual-arm upper body are also available as standalone samples. |
 | [ASimpleDog Series](locomotion-and-balance/asimpledog/)             | Design atlas, RobStride 06 actuator test bench     | —                                                                               | Side-mounted and front-mounted hip layouts across 16 stances                    |
 
 [Trace the three reBot mounts](platforms-and-tools/where-the-platforms-are-used.md#rebot-b601-rs) · [Read the assembly breakdowns](robots-and-their-parts/robot-architecture.md) · [Explore the BallBot and upper-body split](locomotion-and-balance/asroballet/asroballet-architecture.md)
@@ -55,65 +55,68 @@ asOverDog tests how changes to a four-bar leg affect locomotion. asRoBallet reus
 
 Use **Visual reference** to inspect geometry and poses, **Interactive controls** to apply manual simulation inputs, and **Published policy** to run a released controller.
 
+### Workbenches
+
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| asMagicBrain Platform · Platform only | Visual reference | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform) | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
+| asMagicBrain Platform · reBot arm | Interactive controls | `scene_rebot.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
+| asMagicBrain Platform · Standalone LEAP Hand | Interactive controls | `scene_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
+| asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
+
 ### Soft robots
 
-| Configuration                       | Supported use        | Entry scene                            | Studio                                                                                  | Guide                                                                                  |
-| ----------------------------------- | -------------------- | -------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| asProSoRo · Cylinder                | Interactive controls | `scene_cylinder.xml`                   | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder)                   | [Read guide](contact-sensing-and-manipulation/asprosoro/cylinder.md)                   |
-| asProSoRo · Octagonal prism         | Interactive controls | `scene_octagonal_prism.xml`            | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism)            | [Read guide](contact-sensing-and-manipulation/asprosoro/octagonal-prism.md)            |
-| asProSoRo · Quadrangular prism      | Interactive controls | `scene_quadrangular_prism.xml`         | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism)         | [Read guide](contact-sensing-and-manipulation/asprosoro/quadrangular-prism.md)         |
-| asProSoRo · Origami                 | Interactive controls | `scene_origami.xml`                    | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami)                    | [Read guide](contact-sensing-and-manipulation/asprosoro/origami.md)                    |
-| asProSoRo · Dome                    | Interactive controls | `scene_dome.xml`                       | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome)                       | [Read guide](contact-sensing-and-manipulation/asprosoro/dome.md)                       |
-| asProSoRo · Original Omni-neck      | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](contact-sensing-and-manipulation/asprosoro/omnineck-original-hardware.md) |
-| asProSoRo · OmniNeck                | Interactive controls | `scene_omnineck.xml`                   | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck)                   | [Read guide](contact-sensing-and-manipulation/asprosoro/omnineck.md)                   |
-| asProSoRo · MetaFinger              | Interactive controls | `scene_metafinger.xml`                 | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger)                 | [Read guide](contact-sensing-and-manipulation/asprosoro/metafinger.md)                 |
-| asProSoRo · MetaFinger Surf         | Interactive controls | `scene_metafinger_surf.xml`            | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf)            | [Read guide](contact-sensing-and-manipulation/asprosoro/metafinger-surf.md)            |
-| asProSoRo · MetaBall                | Interactive controls | `scene_metaball.xml`                   | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball)                   | [Read guide](contact-sensing-and-manipulation/asprosoro/metaball.md)                   |
-| asProSoRo · MetaBall coarsened mesh | Interactive controls | `scene_metaball_coarsened.xml`         | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened)         | [Read guide](contact-sensing-and-manipulation/asprosoro/metaball-coarsened.md)         |
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| asProSoRo · Cylinder | Interactive controls | `scene_cylinder.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-cylinder) | [Read guide](contact-sensing-and-manipulation/asprosoro/cylinder.md) |
+| asProSoRo · Octagonal prism | Interactive controls | `scene_octagonal_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-octagonal-prism) | [Read guide](contact-sensing-and-manipulation/asprosoro/octagonal-prism.md) |
+| asProSoRo · Quadrangular prism | Interactive controls | `scene_quadrangular_prism.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-quadrangular-prism) | [Read guide](contact-sensing-and-manipulation/asprosoro/quadrangular-prism.md) |
+| asProSoRo · Origami | Interactive controls | `scene_origami.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-origami) | [Read guide](contact-sensing-and-manipulation/asprosoro/origami.md) |
+| asProSoRo · Dome | Interactive controls | `scene_dome.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-dome) | [Read guide](contact-sensing-and-manipulation/asprosoro/dome.md) |
+| asProSoRo · Original Omni-neck | Interactive controls | `scene_omnineck_original_hardware.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck-original-hardware) | [Read guide](contact-sensing-and-manipulation/asprosoro/omnineck-original-hardware.md) |
+| asProSoRo · OmniNeck | Interactive controls | `scene_omnineck.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-omnineck) | [Read guide](contact-sensing-and-manipulation/asprosoro/omnineck.md) |
+| asProSoRo · MetaFinger | Interactive controls | `scene_metafinger.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger) | [Read guide](contact-sensing-and-manipulation/asprosoro/metafinger.md) |
+| asProSoRo · MetaFinger Surf | Interactive controls | `scene_metafinger_surf.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metafinger-surf) | [Read guide](contact-sensing-and-manipulation/asprosoro/metafinger-surf.md) |
+| asProSoRo · MetaBall | Interactive controls | `scene_metaball.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball) | [Read guide](contact-sensing-and-manipulation/asprosoro/metaball.md) |
+| asProSoRo · MetaBall coarsened mesh | Interactive controls | `scene_metaball_coarsened.xml` | [Open in Studio](https://asimplemagic.com/?sample=asprosoro-metaball-coarsened) | [Read guide](contact-sensing-and-manipulation/asprosoro/metaball-coarsened.md) |
 
 ### End-effectors
 
-| Configuration                                        | Supported use        | Entry scene                 | Studio                                                                            | Guide                                                                              |
-| ---------------------------------------------------- | -------------------- | --------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| asMagiClaw · End-effector                            | Interactive controls | `scene.xml`                 | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw)                     | [Read guide](contact-sensing-and-manipulation/asmagiclaw/#asmagiclaw-end-effector) |
-| asMagiClaw · Handheld                                | Interactive controls | `scene_handheld_umi.xml`    | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld)            | [Read guide](contact-sensing-and-manipulation/asmagiclaw/#asmagiclaw-handheld)     |
-| asFinger · Round pusher                              | Interactive controls | `scene_round_pusher.xml`    | [Open in Studio](https://asimplemagic.com/?sample=asfinger-round-pusher)          | [Read guide](contact-sensing-and-manipulation/asfinger/round-pusher.md)            |
-| asFinger · Square pusher                             | Interactive controls | `scene_square_pusher.xml`   | [Open in Studio](https://asimplemagic.com/?sample=asfinger-square-pusher)         | [Read guide](contact-sensing-and-manipulation/asfinger/square-pusher.md)           |
-| asFinger · Pad pusher                                | Interactive controls | `scene_pad_pusher.xml`      | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-pusher)            | [Read guide](contact-sensing-and-manipulation/asfinger/pad-pusher.md)              |
-| asFinger · Pad pusher with TPU tip                   | Interactive controls | `scene_pad_tpu.xml`         | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tpu)               | [Read guide](contact-sensing-and-manipulation/asfinger/pad-tpu.md)                 |
-| asFinger · Pad pusher with TPU tip and e-skin pocket | Interactive controls | `scene_pad_tactile.xml`     | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tactile)           | [Read guide](contact-sensing-and-manipulation/asfinger/pad-tactile.md)             |
-| asFinger · Round pusher with reBot RS flange         | Interactive controls | `scene_rebot_rs_flange.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-rs-flange)       | [Read guide](contact-sensing-and-manipulation/asfinger/rebot-rs-flange.md)         |
-| asFinger · reBot B601-RS simulation twin             | Interactive controls | `twin/scene_rebot_twin.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-twin)            | [Read guide](contact-sensing-and-manipulation/asfinger/rebot-twin.md)              |
-| asMagicKnife System · Handheld                       | Visual reference     | `scene_handheld.xml`        | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-handheld)          | [Read guide](contact-sensing-and-manipulation/asmagicknife/handheld.md)            |
-| asMagicKnife System · Robot-arm mounted              | Visual reference     | `scene_arm_visual.xml`      | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted) | [Read guide](contact-sensing-and-manipulation/asmagicknife/robot-arm-mounted.md)   |
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| asMagiClaw · End-effector | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw) | [Read guide](contact-sensing-and-manipulation/asmagiclaw/#asmagiclaw-end-effector) |
+| asMagiClaw · Handheld | Interactive controls | `scene_handheld_umi.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagiclaw-handheld) | [Read guide](contact-sensing-and-manipulation/asmagiclaw/#asmagiclaw-handheld) |
+| asFinger · Round pusher | Interactive controls | `scene_round_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-round-pusher) | [Read guide](contact-sensing-and-manipulation/asfinger/round-pusher.md) |
+| asFinger · Square pusher | Interactive controls | `scene_square_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-square-pusher) | [Read guide](contact-sensing-and-manipulation/asfinger/square-pusher.md) |
+| asFinger · Pad pusher | Interactive controls | `scene_pad_pusher.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-pusher) | [Read guide](contact-sensing-and-manipulation/asfinger/pad-pusher.md) |
+| asFinger · Pad pusher with TPU tip | Interactive controls | `scene_pad_tpu.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tpu) | [Read guide](contact-sensing-and-manipulation/asfinger/pad-tpu.md) |
+| asFinger · Pad pusher with TPU tip and e-skin pocket | Interactive controls | `scene_pad_tactile.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-pad-tactile) | [Read guide](contact-sensing-and-manipulation/asfinger/pad-tactile.md) |
+| asFinger · Round pusher with reBot RS flange | Interactive controls | `scene_rebot_rs_flange.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-rs-flange) | [Read guide](contact-sensing-and-manipulation/asfinger/rebot-rs-flange.md) |
+| asFinger · reBot B601-RS simulation twin | Interactive controls | `twin/scene_rebot_twin.xml` | [Open in Studio](https://asimplemagic.com/?sample=asfinger-rebot-twin) | [Read guide](contact-sensing-and-manipulation/asfinger/rebot-twin.md) |
+| asMagicKnife System · Handheld | Visual reference | `scene_handheld.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-handheld) | [Read guide](contact-sensing-and-manipulation/asmagicknife/handheld.md) |
+| asMagicKnife System · Robot-arm mounted | Visual reference | `scene_arm_visual.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicknife-robot-arm-mounted) | [Read guide](contact-sensing-and-manipulation/asmagicknife/robot-arm-mounted.md) |
 
 ### Quadrupeds
 
-| Configuration                     | Supported use    | Entry scene           | Studio                                                                      | Guide                                                               |
-| --------------------------------- | ---------------- | --------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| asOverDog · Bennett               | Published policy | `scene.xml`           | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett)        | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-bennett)   |
-| asOverDog · Planar                | Published policy | `scene_planar.xml`    | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar)         | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-planar)    |
-| asOverDog · Spherical             | Published policy | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical)      | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-spherical) |
-| ASimpleDog Series · Side-mounted  | Visual reference | `scene_s_c0.xml`      | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted)  | [Read guide](locomotion-and-balance/asimpledog/side-mounted.md)     |
-| ASimpleDog Series · Front-mounted | Visual reference | `scene_f_c0.xml`      | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) | [Read guide](locomotion-and-balance/asimpledog/front-mounted.md)    |
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| asOverDog · Bennett | Published policy | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-bennett) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-bennett) |
+| asOverDog · Planar | Published policy | `scene_planar.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-planar) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-planar) |
+| asOverDog · Spherical | Published policy | `scene_spherical.xml` | [Open in Studio](https://asimplemagic.com/?sample=asoverdog-spherical) | [Read guide](locomotion-and-balance/asoverdog/#asoverdog-spherical) |
+| ASimpleDog Series · Side-mounted | Visual reference | `scene_s_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-side-mounted) | [Read guide](locomotion-and-balance/asimpledog/side-mounted.md) |
+| ASimpleDog Series · Front-mounted | Visual reference | `scene_f_c0.xml` | [Open in Studio](https://asimplemagic.com/?sample=asimpledog-front-mounted) | [Read guide](locomotion-and-balance/asimpledog/front-mounted.md) |
 
 ### Humanoids
 
-| Configuration                      | Supported use        | Entry scene            | Studio                                                                   | Guide                                                         |
-| ---------------------------------- | -------------------- | ---------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------- |
-| asRoBallet · Floating-ball balance | Published policy     | `scene.xml`            | [Open in Studio](https://asimplemagic.com/?sample=asroballet)            | [Read guide](locomotion-and-balance/asroballet/)              |
-| asRoBallet · Ball-joint variant    | Interactive controls | `scene_ball_joint.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) | [Read guide](locomotion-and-balance/asroballet/ball-joint.md) |
+| Configuration | Supported use | Entry scene | Studio | Guide |
+| --- | --- | --- | --- | --- |
+| asRoBallet · Floating-ball balance | Published policy | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet) | [Read guide](locomotion-and-balance/asroballet/) |
+| asRoBallet · Ball-joint variant | Interactive controls | `scene_ball_joint.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) | [Read guide](locomotion-and-balance/asroballet/ball-joint.md) |
+| asRoBallet · BallBot base with ballast | Published policy | `ballbot/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot) | [Read guide](locomotion-and-balance/asroballet/ballbot-base.md) |
+| asRoBallet · Humanoid upper body on a fixed stand | Interactive controls | `upper_body/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) | [Read guide](locomotion-and-balance/asroballet/upper-body.md) |
 
-### Workbenches
-
-| Configuration                                                  | Supported use        | Entry scene            | Studio                                                                     | Guide                                                    |
-| -------------------------------------------------------------- | -------------------- | ---------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------- |
-| asMagicBrain Platform · Platform only                          | Visual reference     | `scene.xml`            | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform)   | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
-| asMagicBrain Platform · reBot arm                              | Interactive controls | `scene_rebot.xml`      | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot)      | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
-| asMagicBrain Platform · Standalone LEAP Hand                   | Interactive controls | `scene_leap.xml`       | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap)       | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
-| asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | `scene_rebot_leap.xml` | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Read guide](platforms-and-tools/asmagicbrain-platform/) |
-
-These tables are generated from the shared asMenagerie catalog. [View studio-samples.json at 3565604](https://github.com/ASimpleMagic/asMenagerie/blob/356560449cf3ebe4b0d77bbfc15556df9343e976/studio-samples.json)
+These tables are generated from the shared asMenagerie catalog.
+[View studio-samples.json at aca78a3](https://github.com/ASimpleMagic/asMenagerie/blob/aca78a33503885f06d707b082785b1de87d3c13e/studio-samples.json)
 
 ## Run the research models
 

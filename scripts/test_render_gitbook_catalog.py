@@ -74,6 +74,57 @@ class GitBookCatalogTests(unittest.TestCase):
         self.assertNotIn("bench", result)
         self.assertIn("https://github.com/ASimpleMagic/asMenagerie/tree/main/example_cat", result)
 
+    def test_grouped_gitbook_export_resolves_aliases_and_preserves_links(self):
+        self.add_grouped_guide("platforms-and-tools/cat/README.md")
+        self.add_grouped_guide("locomotion-and-balance/dog/README.md")
+        self.add_grouped_guide("locomotion-and-balance/dog/bench.md")
+        self.add_grouped_guide("locomotion-and-balance/dog/fixed-stand.md")
+        (self.folder / "dog.md").unlink()
+        (self.folder / "SUMMARY.md").write_text(
+            "* [asMenagerie](README.md)\n"
+            "\n## Platforms and tools\n"
+            '* [Example Cat](platforms-and-tools/cat/README.md "Cat family")\n'
+            "\n## Locomotion and balance\n"
+            "* [Example Dog](locomotion-and-balance/dog/README.md)\n"
+            "  * [Bench](locomotion-and-balance/dog/bench.md)\n"
+            "  * [Fixed stand](locomotion-and-balance/dog/fixed-stand.md)\n",
+            encoding="utf-8",
+        )
+        self.samples["dog-manual"]["guide"] += "/bench#reset"
+        self.samples["dog-stand"] = sample(
+            "dog-stand", "Fixed stand", "interactive-controls", "locomotion-and-balance/dog/fixed-stand",
+        )
+        self.samples["cat"] = dict(
+            sample("cat", "Nominal", "visual-reference", "cat"), system="Example Cat", package="example_cat"
+        )
+        source = SOURCE.replace(
+            START,
+            START
+            + "| [Open in Studio](https://asimplemagic.com/?sample=dog-visual) | "
+            "[Read guide](locomotion-and-balance/dog/#view) |\n"
+            + "| [Open in Studio](https://asimplemagic.com/?sample=dog-policy) | "
+            "[Read guide](dog.md#tracking) |\n",
+        )
+        catalog = render_catalog(self.catalog, source, self.samples, REVISION)
+        self.assertLess(catalog.index("Example Cat ·"), catalog.index("Example Dog ·"))
+        self.assertIn("[Read guide](locomotion-and-balance/dog/#view)", catalog)
+        self.assertIn("[Read guide](locomotion-and-balance/dog/#tracking)", catalog)
+        self.assertIn("[Read guide](locomotion-and-balance/dog/bench.md#reset)", catalog)
+        self.assertIn("[Read guide](locomotion-and-balance/dog/fixed-stand.md)", catalog)
+        self.assertEqual(render_catalog(self.catalog, catalog, self.samples, REVISION), catalog)
+
+        sources = self.folder / "reference/model-sources.md"
+        index = render_model_sources(self.catalog, self.samples, sources=sources)
+        self.assertLess(index.index("| Example Cat |"), index.index("| Example Dog |"))
+        self.assertEqual(index.count("| Example Dog |"), 1)
+        self.assertIn("[Example Dog in Studio](../locomotion-and-balance/dog/)", index)
+        self.assertIn("[Example Cat in Studio](../platforms-and-tools/cat/)", index)
+
+    def add_grouped_guide(self, path):
+        guide = self.folder / path
+        guide.parent.mkdir(parents=True, exist_ok=True)
+        guide.write_text("# Guide\n", encoding="utf-8")
+
     def test_check_reports_stale_sources_without_writing(self):
         self.catalog.write_text(SOURCE, encoding="utf-8")
         sources = self.folder / "model-sources.md"
