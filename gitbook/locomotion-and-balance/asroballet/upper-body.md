@@ -4,6 +4,10 @@
 
 The original torso, two arms, neck, and head sit on a fixed stand. The scene retains the original joint ranges and ten position actuators. Each arm has shoulder pitch, roll, and yaw plus an elbow joint. The neck and head each have one joint.
 
+The preview shows both arms and the head moving on the fixed stand.
+
+![The humanoid torso stays on the stand as its arms sweep and its head turns](../../.gitbook/assets/asroballet-upper-body.gif)
+
 ## Run in Studio
 
 1. Open the sample. The main editor opens `upper_body/scene.xml`, and the simulator loads the assembly in the neutral pose.

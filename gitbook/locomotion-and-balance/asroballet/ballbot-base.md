@@ -4,6 +4,10 @@
 
 The BallBot base is the balancing drive from asRoBallet. Three driven omni-wheels act on the free sphere, which rolls on the floor. A rigid 7.73 kg ballast represents the mass, center of mass, and inertia of the original upper body in its upright reset pose. The ballast center is about 302 mm above the torso mount. The scene retains the original contact geometry, wheel actuators, and controller frames.
 
+The preview shows the BallBot rolling out and back under the published velocity-tracking policy.
+
+![The BallBot balances on its sphere as it rolls across the checkerboard floor and returns](../../.gitbook/assets/asroballet-ballbot.gif)
+
 ## Run in Studio
 
 1. Open the sample. The main editor opens `ballbot/scene.xml`, and the simulator loads the model paused.
