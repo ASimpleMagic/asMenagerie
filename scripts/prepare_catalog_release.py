@@ -136,13 +136,13 @@ def prepare(args) -> None:
                 studio_command.extend((flag, str(path.resolve())))
         subprocess.run(studio_command, cwd=editor.parent, env=env, check=True)
         subprocess.run([node, str(astro), "build", "--outDir", str(docs)], cwd=docs_source, env=env, check=True)
-        check_release(argparse.Namespace(
+        preserved = check_release(argparse.Namespace(
             catalog=manifest, baseline=old, readme=readme, studio=studio, docs=docs, node=node, catalog_root=ROOT,
         ))
         artifacts = package_release(output, studio, docs, revision)
         report = {
             "catalogCommit": revision, "baselineCommit": baseline_commit,
-            "existingLinksVerified": len(baseline), "catalogLinksVerified": len(json.loads(manifest.read_text())),
+            "existingLinksVerified": preserved, "catalogLinksVerified": len(json.loads(manifest.read_text())),
             **artifacts,
         }
         (output / "verified-release.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

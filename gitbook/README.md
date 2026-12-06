@@ -8,7 +8,7 @@ description: >-
 
 asMenagerie is the Design & Learning Research Group’s library of robots and the parts we can build with again. Follow two research threads here. One brings contact sensing into tools for grasping, pushing, and food preparation. The other changes the mechanisms that support and move a robot, from four-bar legs to balancing on a sphere. [Lab research overview](https://ancorasir.com/songcy/research/#rm-systems)
 
-[Platforms and tools](platforms-and-tools/where-the-platforms-are-used.md) · [Compare the systems](./#compare-the-systems) · [Research systems](./#research-systems) · [Find a Studio model](./#studio-configurations) · [Browse MuJoCo Menagerie](reference/mujoco-menagerie.md)
+[Platforms and tools](platforms-and-tools/where-the-platforms-are-used.md) · [Compare the systems](./#compare-the-systems) · [Research systems](./#research-systems) · [Find a Studio model](./#studio-configurations) · [MuJoCo course reference](https://docs.asimplemagic.com/reference/mujoco-menagerie)
 
 ## Platforms and tools <a href="#research-tools" id="research-tools"></a>
 
@@ -119,46 +119,19 @@ Use **Visual reference** to inspect geometry and poses, **Interactive controls**
 | asRoBallet · Ball-joint variant | Interactive controls | `scene_ball_joint.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ball-joint) | [Read guide](locomotion-and-balance/asroballet/ball-joint.md) |
 | asRoBallet · BallBot base with ballast | Published policy | `ballbot/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-ballbot) | [Read guide](locomotion-and-balance/asroballet/ballbot-base.md) |
 | asRoBallet · Humanoid upper body on a fixed stand | Interactive controls | `upper_body/scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=asroballet-upper-body) | [Read guide](locomotion-and-balance/asroballet/upper-body.md) |
-| LimX Oli · Closed-loop dynamics | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-oli) | [Read guide](reference/mujoco-menagerie.md#limx-oli) |
-| LimX Oli · Serial visualization | Visual reference | `scene_serial.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-oli-serial) | [Read guide](reference/mujoco-menagerie.md#limx-oli) |
-| LimX Luna · Closed-loop dynamics | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-luna) | [Read guide](reference/mujoco-menagerie.md#limx-luna) |
-| LimX Luna · Serial visualization | Visual reference | `scene_serial.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-luna-serial) | [Read guide](reference/mujoco-menagerie.md#limx-luna) |
-| LimX TRON 2B DASF · Whole-body humanoid | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dasf) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dasf) |
-
-### Bipeds
-
-| Configuration | Supported use | Entry scene | Studio | Guide |
-| --- | --- | --- | --- | --- |
-| LimX TRON 1 · Point-foot | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
-| LimX TRON 1 · Sole-foot | Interactive controls | `scene_sole.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-sole) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
-| LimX TRON 1 · Wheel-foot | Interactive controls | `scene_wheel.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-wheel) | [Read guide](reference/mujoco-menagerie.md#limx-tron-1) |
-
-### Manipulators
-
-| Configuration | Supported use | Entry scene | Studio | Guide |
-| --- | --- | --- | --- | --- |
-| LimX TRON 2B DACH · Fixed-stand dual arms | Interactive controls | `scene.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
-| LimX TRON 2B DACH · Fixed-stand dual arms with graspers | Interactive controls | `scene_grasper.xml` | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach-grasper) | [Read guide](reference/mujoco-menagerie.md#limx-tron-2b-dach) |
 
 These tables are generated from the shared asMenagerie catalog.
-[View studio-samples.json at bf21fa7](https://github.com/ASimpleMagic/asMenagerie/blob/bf21fa7a05331fac7625a6b983e1f0d71a03fe2c/studio-samples.json)
+[View studio-samples.json at 4abf20e](https://github.com/ASimpleMagic/asMenagerie/blob/4abf20e34c3f979b778055fe459f9782b6bf0bd0/studio-samples.json)
 
 ## Run the research models
 
-In Studio, choose **asMenagerie** for the lab's research models or **MuJoCo Menagerie** for models from the fork, including LimX. [Guide to the Menagerie fork](reference/mujoco-menagerie.md)
+In Studio, choose **asMenagerie** to browse the lab’s research models.
 
 In a desktop browser, choose **Open in Studio** to load the matching scene as a guest. The main editor’s MuJoCo Live 4.0.1 WebAssembly simulator opens paused. For asRoBallet and asOverDog, click **Run policy** below **Entry model** to start the published ONNX policy.
 
-## Browse and preview the catalogs
+## Browse and preview research models
 
-Browse the ASimpleMagic model packages and the combined DeepMind catalog on GitHub. Each ASimpleMagic model links to its guide, its MuJoCo Live scene, and its **Open in Studio** configuration.
-
-| GitHub collection                                                                          | Contents                                                                             |
-| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [asMenagerie research models](https://github.com/ASimpleMagic/asMenagerie)                 | ASimpleMagic scenes, model sources, licenses, and Studio archives.                   |
-| [ASimpleMagic MuJoCo Menagerie](reference/mujoco-menagerie.md)                             | The Menagerie fork and ready-to-import LimX models for teaching and simulation.       |
-| [Full catalog preview](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog)      | The pinned DeepMind Menagerie catalog and the ASimpleMagic packages in one checkout. |
-| [DeepMind Menagerie](https://github.com/google-deepmind/mujoco_menagerie#menagerie-models) | The upstream catalog and development.                                                |
+Browse the [asMenagerie repository](https://github.com/ASimpleMagic/asMenagerie) for source files, licenses, and Studio archives. The configuration tables above link to the guides and Studio launches.
 
 ## Open a Menagerie model folder
 

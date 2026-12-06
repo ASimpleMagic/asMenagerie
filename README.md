@@ -81,4 +81,4 @@ Use Node.js 22 or newer and install the Docs dependencies with `pnpm install --f
 
 The command regenerates the README, commits the catalog and table together locally, and builds both sites from that catalog commit. It compares the previous public URLs, checks the rendered Docs and README, and opens each launch through Studio's actual loader with the pinned ZIP. Successful runs produce the hosting bundles and `verified-release.json`. Use the staged Studio release URL in the built-in browser to check the simulator before promoting the Studio homepage and publishing Docs.
 
-GitHub checks the generated table and protects existing Studio URLs on pushes and pull requests. Run `python3 scripts/render_studio_catalog.py` to regenerate just the README.
+GitHub checks the generated table and protects existing research Studio URLs on pushes and pull requests. Run `python3 scripts/render_studio_catalog.py` to regenerate just the README.

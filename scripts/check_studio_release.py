@@ -6,7 +6,7 @@ import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
 
-from render_studio_catalog import ROOT, render_readme
+from render_studio_catalog import ROOT, menagerie_revision, render_readme
 
 
 STUDIO_URL = "https://asimplemagic.com/?sample="
@@ -22,9 +22,9 @@ const [studio, catalogPath, repository] = process.argv.slice(1);
 const catalog = JSON.parse(readFileSync(catalogPath, "utf8"));
 const {studioCatalog} = await import(pathToFileURL(join(studio, "studio-catalog.js")));
 assert.deepEqual(studioCatalog, catalog, "Built Studio catalog differs from the release manifest");
-const {catalogSamples, linkedSample, loadLinkedSample, policyProject} =
+const {asMenagerieSamples, linkedSample, loadLinkedSample, policyProject} =
   await import(pathToFileURL(join(studio, "policy-project.js")));
-assert.deepEqual([...catalogSamples.keys()], Object.keys(catalog), "Studio picker sample IDs differ");
+assert.deepEqual([...asMenagerieSamples.keys()], Object.keys(catalog), "asMenagerie picker sample IDs differ");
 
 for (const [id, expected] of Object.entries(catalog)) {
   const launch = linkedSample(new URL(expected.studio).searchParams);
@@ -53,7 +53,7 @@ for (const [id, expected] of Object.entries(catalog)) {
   assert.equal(Boolean(policyProject(files, expected.entry)), Boolean(expected.requirePolicy),
     id + " controller availability differs from the catalog");
 }
-console.log("Studio loader verified " + catalogSamples.size + " launch URLs and pinned project archives.");
+console.log("Studio loader verified " + asMenagerieSamples.size + " research launch URLs and pinned project archives.");
 """
 
 
@@ -108,21 +108,24 @@ class DocsCatalog(HTMLParser):
             self.container = None
 
 
-def ensure_existing_links(catalog: dict, baseline: dict) -> None:
+def ensure_existing_links(catalog: dict, baseline: dict) -> int:
     if not isinstance(catalog, dict) or not catalog or not isinstance(baseline, dict):
         raise ValueError("Expected a nonempty catalog and a baseline catalog keyed by sample ID")
-    for sample, previous in baseline.items():
+    # Historical releases kept course links here. Studio now handles them in its course catalog.
+    lab_baseline = {sample: model for sample, model in baseline.items() if menagerie_revision(model) is None}
+    for sample, previous in lab_baseline.items():
         if catalog.get(sample, {}).get("studio") != previous["studio"]:
             raise ValueError(f"Existing Open in Studio URL was removed or changed: {previous['studio']}")
     for sample, model in catalog.items():
         if model["studio"] != STUDIO_URL + sample:
             raise ValueError(f"{sample} must use its stable Open in Studio URL")
+    return len(lab_baseline)
 
 
-def check_release(args) -> None:
+def check_release(args) -> int:
     catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
     baseline = json.loads(args.baseline.read_text(encoding="utf-8"))
-    ensure_existing_links(catalog, baseline)
+    preserved = ensure_existing_links(catalog, baseline)
 
     readme = args.readme.read_text(encoding="utf-8")
     if render_readme(readme, catalog) != readme:
@@ -142,7 +145,8 @@ def check_release(args) -> None:
         args.node, "--input-type=module", "-e", STUDIO_CHECK,
         str(args.studio.resolve()), str(args.catalog.resolve()), str(args.catalog_root.resolve()),
     ], check=True)
-    print(f"Preserved {len(baseline)} existing launch URLs. README and Docs match all {len(catalog)} entries.")
+    print(f"Preserved {preserved} existing research launch URLs. README and Docs match all {len(catalog)} entries.")
+    return preserved
 
 
 def main() -> None:

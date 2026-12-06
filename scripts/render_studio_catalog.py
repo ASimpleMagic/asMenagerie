@@ -57,15 +57,16 @@ def read_catalog() -> dict:
             raise ValueError(f"{sample} needs a full archive revision")
         if not re.fullmatch(r"[a-zA-Z0-9_-]+", model["package"]):
             raise ValueError(f"{sample} needs a model package directory")
+        if menagerie_revision(model) is not None:
+            raise ValueError(f"{sample} belongs in Studio's MuJoCo Menagerie catalog")
         entries = [model["entry"], *(scene["entry"] for scene in model.get("additionalScenes", []))]
-        external = menagerie_revision(model) is not None
         with ZipFile(ROOT / model["archive"]) as archive:
             for entry in entries:
                 if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.xml", entry):
                     raise ValueError(f"{sample} has an invalid scene path {entry!r}")
-                if external or entry == model["entry"]:
+                if entry == model["entry"]:
                     archive.getinfo(entry)
-                if not external and not (ROOT / model["package"] / entry).is_file():
+                if not (ROOT / model["package"] / entry).is_file():
                     raise ValueError(f"Missing scene {model['package']}/{entry}")
     return samples
 
@@ -86,15 +87,10 @@ def render_readme(source: str, samples: dict) -> str:
         name = markdown_text(f"{model['system']} · {model['configuration']}")
         package = model["package"]
         capability = CAPABILITY_LABELS[model["capability"]]
-        revision = menagerie_revision(model)
-        package_link = file_root = f"{package}/"
+        file_root = f"{package}/"
         preview_root = f"{PREVIEW}{package}/"
-        if revision:
-            package_link = model["source"]
-            file_root = f"{MENAGERIE_SOURCE}blob/{revision}/{package}/"
-            preview_root = f"https://live.mujoco.org/?model=github:{MENAGERIE}/{revision}/{package}/"
         if package not in linked_packages:
-            name = f"[{name}]({package_link})"
+            name = f"[{name}]({file_root})"
         linked_packages.add(package)
         scenes = [{
             "entry": model["entry"],

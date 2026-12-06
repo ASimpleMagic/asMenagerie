@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from check_studio_release import ensure_existing_links
 from render_gitbook_catalog import END, START, render_catalog, render_model_sources
 
 
@@ -142,6 +143,18 @@ class GitBookCatalogTests(unittest.TestCase):
         self.assertNotEqual(check.returncode, 0)
         self.assertIn("model-sources.md", check.stderr)
         self.assertEqual(sources.read_text(encoding="utf-8"), "Outdated sources\n")
+
+    def test_historical_course_rows_do_not_exempt_lab_launches_from_the_check(self):
+        course = dict(
+            sample("course-arm", "Default", "interactive-controls", "reference/mujoco-menagerie"),
+            package="course_arm",
+            source=f"https://github.com/ASimpleMagic/mujoco_menagerie/tree/{REVISION}/course_arm",
+        )
+        baseline = {**self.samples, "course-arm": course}
+        self.assertEqual(ensure_existing_links(self.samples, baseline), len(self.samples))
+        missing = {key: value for key, value in self.samples.items() if key != "dog-manual"}
+        with self.assertRaisesRegex(ValueError, "dog-manual"):
+            ensure_existing_links(missing, baseline)
 
 
 if __name__ == "__main__":

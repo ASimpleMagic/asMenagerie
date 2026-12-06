@@ -33,6 +33,6 @@ jobs:
 
           baseline = json.loads((Path(os.environ["RUNNER_TEMP"]) / "studio-catalog-baseline.json").read_text())
           catalog = json.loads(Path("studio-samples.json").read_text())
-          ensure_existing_links(catalog, baseline)
-          print(f"Preserved {len(baseline)} existing Open in Studio URLs.")
+          preserved = ensure_existing_links(catalog, baseline)
+          print(f"Preserved {preserved} existing research Open in Studio URLs.")
           PY
