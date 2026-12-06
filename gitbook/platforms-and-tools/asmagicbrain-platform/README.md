@@ -1,12 +1,12 @@
 ---
 description: >-
-  Explore the course workbench from its mounting frames to an integrated reBot
+  Explore the research workbench from its mounting frames to an integrated reBot
   arm and LEAP Hand.
 ---
 
 # asMagicBrain Platform
 
-The asMagicBrain Platform is a workbench for the Embodied AI Systems course. Use it to attach independently modeled components to the same bench and observe how the arm and hand move together. The optical plate, fixtures, asBrain Box, and rear laptop use editable simulation geometry with mounting frames and home poses from the course robot viewer. [Course materials](https://github.com/asEmbodiedAISyst/2026Autumn)
+The asMagicBrain Platform is a modular workbench for research. Use it to attach independently modeled components to the same bench and observe how the arm and hand move together. The simulated optical plate, fixtures, asBrain Box, and rear laptop provide editable geometry with reference mounting frames and home poses.
 
 ## Open in Studio
 

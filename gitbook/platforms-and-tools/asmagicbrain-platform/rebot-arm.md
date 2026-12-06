@@ -1,7 +1,7 @@
 ---
 description: >-
-  Move the mounted reBot arm and its coupled parallel gripper on the course
-  workbench.
+  Move the mounted reBot arm and its coupled parallel gripper on the
+  asMagicBrain workbench.
 ---
 
 # reBot arm

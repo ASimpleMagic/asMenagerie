@@ -22,4 +22,4 @@ The floating-ball and BallBot samples start paused at `upright`. Run the publish
 
 ## Sources and citation
 
-Cite Wan et al. (2026) for the humanoid ballbot and its friction-aware reinforcement learning. Record the MJCF and controller revisions when reporting a simulation run. [asRoBallet paper](https://arxiv.org/abs/2604.24916) · [Model package](../../../asroballet/) · [MJCF and MIT license](https://github.com/ASimpleMagic/mujoco_menagerie/tree/084e70b302ddcad61a96c57c31a69ad944791e12/asroballet) · [Published policy revision and licenses](https://github.com/newton-physics/newton-assets/tree/f8fb7abcbeba2318814a74f3eeb02780ad7925d6/asroballet)
+Cite Wan et al. (2026) for the humanoid ballbot and its friction-aware reinforcement learning. Record the MJCF and controller revisions when reporting a simulation run. [asRoBallet paper](https://arxiv.org/abs/2604.24916) · [Model package and MIT license](../../../asroballet/) · [Published policy revision and licenses](https://github.com/newton-physics/newton-assets/tree/f8fb7abcbeba2318814a74f3eeb02780ad7925d6/asroballet)

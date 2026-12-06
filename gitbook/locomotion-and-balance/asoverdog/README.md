@@ -63,4 +63,4 @@ Select another scene under **Entry model** and click **Apply** to switch variant
 
 ## Sources and citation
 
-See Chen et al. (2024) for the three mechanisms and their locomotion study. Specify the leg variant, MJCF revision, and gait and actuator revisions when reporting results. [Leg design paper](https://arxiv.org/abs/2407.01050) · [Model package](../../../asoverdog/) · [MJCF and Apache 2.0 license](https://github.com/ASimpleMagic/mujoco_menagerie/tree/084e70b302ddcad61a96c57c31a69ad944791e12/asoverdog) · [Published Newton gaits and actuator](https://github.com/asOverDog/asoverdog_newton/tree/1944bea98439215e2ba64c969fb345c0e4c92d02)
+See Chen et al. (2024) for the three mechanisms and their locomotion study. Specify the leg variant, MJCF revision, and gait and actuator revisions when reporting results. [Leg design paper](https://arxiv.org/abs/2407.01050) · [Model package and Apache 2.0 license](../../../asoverdog/) · [Published Newton gaits and actuator](https://github.com/asOverDog/asoverdog_newton/tree/1944bea98439215e2ba64c969fb345c0e4c92d02)

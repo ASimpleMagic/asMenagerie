@@ -16,4 +16,4 @@ Select a card to open its guide.
 
 ## Sources and citation
 
-Cite the MagiClaw paper for the gripper design and its handheld and robot-mounted use. The workbench uses the pinned MJCF package with its BSD 3-Clause license notice. [MagiClaw paper](https://arxiv.org/abs/2509.19169) · [Model package](../../../asmagiclaw/) · [MJCF, validation, and license](https://github.com/ASimpleMagic/mujoco_menagerie/tree/67679147a8640d1035dfcd57d0628b17021111d1/asmagiclaw) · [Original model assets](https://github.com/asMagiClaw/magiclaw-model/tree/c71dbb9a5ab853d32190a52089064dc31c647f65)
+Cite the MagiClaw paper for the gripper design and its handheld and robot-mounted use. The workbench uses the pinned MJCF package with its BSD 3-Clause license notice. [MagiClaw paper](https://arxiv.org/abs/2509.19169) · [Model package, validation, and license](../../../asmagiclaw/) · [Original model assets](https://github.com/asMagiClaw/magiclaw-model/tree/c71dbb9a5ab853d32190a52089064dc31c647f65)

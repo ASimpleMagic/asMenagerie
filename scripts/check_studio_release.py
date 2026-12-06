@@ -111,7 +111,7 @@ class DocsCatalog(HTMLParser):
 def ensure_existing_links(catalog: dict, baseline: dict) -> int:
     if not isinstance(catalog, dict) or not catalog or not isinstance(baseline, dict):
         raise ValueError("Expected a nonempty catalog and a baseline catalog keyed by sample ID")
-    # Historical releases kept course links here. Studio now handles them in its course catalog.
+    # Ignore historical course entries when checking that lab launch URLs are preserved.
     lab_baseline = {sample: model for sample, model in baseline.items() if menagerie_revision(model) is None}
     for sample, previous in lab_baseline.items():
         if catalog.get(sample, {}).get("studio") != previous["studio"]:

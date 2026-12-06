@@ -2,7 +2,7 @@
 
 Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMagic Studio.
 
-[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [MuJoCo course reference](https://docs.asimplemagic.com/reference/mujoco-menagerie)
+[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/)
 
 ## Research models
 
@@ -60,7 +60,6 @@ Studio opens these links in the main editor and simulator. For asRoBallet and as
 | Location | Contents |
 | --- | --- |
 | [`main`](https://github.com/ASimpleMagic/asMenagerie/tree/main) | ASimpleMagic’s model packages, Studio archives, research material, and the pinned upstream revision. This is where model changes are developed. |
-| [ASimpleMagic MuJoCo Menagerie](https://github.com/ASimpleMagic/mujoco_menagerie) | The DeepMind Menagerie fork with ASimpleMagic additions, including the LimX source packages. [Browse and open the models](https://docs.asimplemagic.com/reference/mujoco-menagerie). |
 
 Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
 
