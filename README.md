@@ -2,7 +2,7 @@
 
 Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMagic Studio.
 
-[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [Full catalog](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) · [Catalog preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.2)
+[ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/) · [Studio](https://asimplemagic.com/) · [MuJoCo course reference](https://docs.asimplemagic.com/reference/mujoco-menagerie)
 
 ## Research models
 
@@ -50,16 +50,6 @@ Research robot models and workspaces from ASimpleMagic for MuJoCo and ASimpleMag
 | asMagicBrain Platform · reBot arm | Interactive controls | [scene_rebot.xml](asmagicbrain_platform/scene_rebot.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_rebot.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
 | asMagicBrain Platform · Standalone LEAP Hand | Interactive controls | [scene_leap.xml](asmagicbrain_platform/scene_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
 | asMagicBrain Platform · reBot arm with wrist-mounted LEAP Hand | Interactive controls | [scene_rebot_leap.xml](asmagicbrain_platform/scene_rebot_leap.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/asMenagerie/main/asmagicbrain_platform/scene_rebot_leap.xml) | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) | [Guide](https://docs.asimplemagic.com/asmenagerie/asmagicbrain-platform/) |
-| [LimX Oli · Closed-loop dynamics](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_oli) | Interactive controls | [scene.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_oli/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_oli/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-oli) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-oli) |
-| LimX Oli · Serial visualization | Visual reference | [scene_serial.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_oli/scene_serial.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_oli/scene_serial.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-oli-serial) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-oli) |
-| [LimX TRON 1 · Point-foot](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1) | Interactive controls | [scene.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-1) |
-| LimX TRON 1 · Sole-foot | Interactive controls | [scene_sole.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene_sole.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene_sole.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-sole) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-1) |
-| LimX TRON 1 · Wheel-foot | Interactive controls | [scene_wheel.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene_wheel.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron1/scene_wheel.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron1-wheel) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-1) |
-| [LimX Luna · Closed-loop dynamics](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna) | Interactive controls | [scene.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-luna) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-luna) |
-| LimX Luna · Serial visualization | Visual reference | [scene_serial.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna/scene_serial.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_luna/scene_serial.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-luna-serial) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-luna) |
-| [LimX TRON 2B DACH · Fixed-stand dual arms](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach) | Interactive controls | [scene.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-2b-dach) |
-| LimX TRON 2B DACH · Fixed-stand dual arms with graspers | Interactive controls | [scene_grasper.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach/scene_grasper.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dach/scene_grasper.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dach-grasper) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-2b-dach) |
-| [LimX TRON 2B DASF · Whole-body humanoid](https://github.com/ASimpleMagic/mujoco_menagerie/tree/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dasf) | Interactive controls | [scene.xml](https://github.com/ASimpleMagic/mujoco_menagerie/blob/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dasf/scene.xml) | [Preview](https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/f9c5a3e629d31c9db8a745674d1478fd13aa7c3b/limx_tron2_dasf/scene.xml) | [Open in Studio](https://asimplemagic.com/?sample=limx-tron2-dasf) | [Guide](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie#limx-tron-2b-dasf) |
 
 <!-- END STUDIO CATALOG -->
 
@@ -70,10 +60,9 @@ Studio opens these links in the main editor and simulator. For asRoBallet and as
 | Location | Contents |
 | --- | --- |
 | [`main`](https://github.com/ASimpleMagic/asMenagerie/tree/main) | ASimpleMagic’s model packages, Studio archives, research material, and the pinned upstream revision. This is where model changes are developed. |
-| [`full-catalog`](https://github.com/ASimpleMagic/asMenagerie/tree/full-catalog) | The complete [DeepMind Menagerie `v2026.11.4`](https://github.com/google-deepmind/mujoco_menagerie/tree/v2026.11.4) tree and its Git history, plus the ASimpleMagic packages. |
-| [ASimpleMagic MuJoCo Menagerie](https://github.com/ASimpleMagic/mujoco_menagerie) | The DeepMind Menagerie fork with ASimpleMagic additions, including the LimX source packages. [Browse and open the models](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie). |
+| [ASimpleMagic MuJoCo Menagerie](https://github.com/ASimpleMagic/mujoco_menagerie) | The DeepMind Menagerie fork with ASimpleMagic additions, including the LimX source packages. [Browse and open the models](https://docs.asimplemagic.com/reference/mujoco-menagerie). |
 
-The [preview release](https://github.com/ASimpleMagic/asMenagerie/releases/tag/v0.1.0-preview.2) pins the combined source tree. Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
+Model directories carry their own source credits and licenses. The catalog uses Menagerie’s MJCF folder layout and license aggregation.
 
 ## Update the Studio catalog
 
@@ -93,14 +82,3 @@ Use Node.js 22 or newer and install the Docs dependencies with `pnpm install --f
 The command regenerates the README, commits the catalog and table together locally, and builds both sites from that catalog commit. It compares the previous public URLs, checks the rendered Docs and README, and opens each launch through Studio's actual loader with the pinned ZIP. Successful runs produce the hosting bundles and `verified-release.json`. Use the staged Studio release URL in the built-in browser to check the simulator before promoting the Studio homepage and publishing Docs.
 
 GitHub checks the generated table and protects existing Studio URLs on pushes and pull requests. Run `python3 scripts/render_studio_catalog.py` to regenerate just the README.
-
-## Build the full catalog
-
-Use Git and [uv](https://docs.astral.sh/uv/). Create a fresh checkout of the upstream revision recorded in [`upstream.lock`](upstream.lock), then run the assembler from this repository.
-
-```sh
-git clone --branch v2026.11.4 --single-branch https://github.com/google-deepmind/mujoco_menagerie.git menagerie-full
-uv run --no-project scripts/assemble_full_catalog.py menagerie-full
-```
-
-The assembler adds the ASimpleMagic files, registers their default scenes, and regenerates the combined license. The original upstream model directories and gallery remain available in the resulting checkout.
